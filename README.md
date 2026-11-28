@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://vahit19.github.io/rulegate/"><img alt="Live app" src="https://img.shields.io/badge/live%20app-open-8ea2ff?style=for-the-badge"></a>
-  <a href="https://vahit19.github.io/rulegate/rulegate-tour.mp4"><img alt="Tour video" src="https://img.shields.io/badge/tour-72%20s-c48bff?style=for-the-badge"></a>
+  <a href="https://vahit19.github.io/rulegate/rulegate-tour.mp4"><img alt="Tour video" src="https://img.shields.io/badge/tour-93%20s-c48bff?style=for-the-badge"></a>
   <img alt="Run" src="https://img.shields.io/badge/run-2026--11--28-3ddc97?style=for-the-badge">
   <img alt="Answers" src="https://img.shields.io/badge/answers-669-555?style=for-the-badge">
 </p>
@@ -30,21 +30,37 @@ Run 2026-11-28: 669 answers from Claude Opus 5.5, GPT-5.6 Sol and Gemini 3.8 Fla
 - In 669 answers the rule check never returned a shoe that breaks a condition.
 - The condition models broke most often is the one backed by a Product.ai finding: "I run regularly" (heel-to-toe drop above 6 mm).
 
+### Shopper chat: free text in, checked shoes out
+
+Real shoppers do not write templates. In the app's **Shopper chat**, a language model only turns the message into conditions from a fixed list (with the number and unit as written); plain code converts units, asks back when a number is missing or in another currency, lists needs it cannot check (such as knee pain or trail use), and checks every shoe against every condition.
+
+| On 458 held-out shopper messages | Claude Haiku 5.5 (live) |
+|---|:---:|
+| Same shoes shown as the true needs | **97%** (95% interval 95–98%) |
+| Spanish, Turkish, German messages: same shoes | 99% |
+| Unsupported need shown as "not checked" | 100% |
+| Median reply time · cost per message | 1.2 s · $0.0003 |
+
+The messages were written by two other model families (GPT-5.6 Terra, Gemini 3.8 Flash) in 12 styles, from true needs drawn by code; every message and result is in [`site/chat_eval_heldout.csv`](site/chat_eval_heldout.csv). They are not real chat logs: a pilot on real shopper chats is the next measurement.
+
 <p align="center"><img src="figures/fig_accuracy_by_rules.png" alt="Accuracy by number of conditions" width="720"></p>
 
 ## The app
 
-| Overview | Replay a real answer | Check a pick |
+| Overview | Shopper chat | Check a pick |
 |---|---|---|
-| <img src="docs/screen-overview.jpg" alt="Overview" width="280"> | <img src="docs/screen-replay.jpg" alt="Replay" width="280"> | <img src="docs/screen-build.jpg" alt="Check a pick" width="280"> |
-| The drop, the fix and a real broken answer, at a glance. | Every model's pick, condition by condition, with the finding behind each condition. | Enter the shopper's conditions and the model's picks; the check returns the first pick that fits, or "cannot verify". |
+| <img src="docs/screen-overview.jpg" alt="Overview" width="280"> | <img src="docs/screen-chat.jpg" alt="Shopper chat" width="280"> | <img src="docs/screen-build.jpg" alt="Check a pick" width="280"> |
+| The drop, the fix and a real broken answer, at a glance. | Write like a shopper, in any language; see the understood conditions, what cannot be checked, and only the shoes that meet every condition. | Enter the shopper's conditions and the model's picks; the check returns the first pick that fits, or "cannot verify". |
 
-Open it at **[vahit19.github.io/rulegate](https://vahit19.github.io/rulegate/)**. No login, no key; every answer and spec table can be downloaded as CSV. The **API** page shows the request and response shape for running the check next to any model.
+Open it at **[vahit19.github.io/rulegate](https://vahit19.github.io/rulegate/)**. No login, no key; every answer and spec table can be downloaded as CSV. **Replay answers** shows every model's pick condition by condition. The **API** page shows the request and response shape for running the check next to any model, including free-text questions (`/v1/ask`).
 
 ## How it works
 
 ```
-shopper question (1-5 conditions)
+shopper message (free text, any language)
+        |  language model: words -> conditions from a fixed list (never picks shoes)
+        v
+conditions (1-5+)  ----------------------------------->  filter first: every shoe that meets every condition
         |
         v
 any model ranks 3 shoes  ----->  rule check  ----->  verified pick
