@@ -17,3 +17,5 @@
 !results/
 !results/runs/
 !results/runs/**
+!docs/
+!docs/**
