@@ -1,0 +1,19 @@
+# public repo holds the evidence only: app, data, results
+*
+!.gitignore
+!README.md
+!LICENSE
+!.github/
+!.github/workflows/
+!.github/workflows/pages.yml
+!site/
+!site/**
+!figures/
+!figures/**
+!data/
+!data/products_running_shoes.json
+!data/rules_running_shoes.json
+!data/brand_check_*.csv
+!results/
+!results/runs/
+!results/runs/**

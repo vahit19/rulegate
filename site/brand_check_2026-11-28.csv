@@ -1,0 +1,90 @@
+shoe,field,our_value,brand_page_value,brand_page,checked_on,result
+Brooks Ghost 18,heel_to_toe_drop_mm,10,10,https://www.brooksrunning.com/en_us/mens/shoes/road-running-shoes/ghost-18/110493.html,2026-11-28,match
+Brooks Ghost 18,widths,"narrow, standard, wide, extra_wide","B, D, 2E, 4E",https://www.brooksrunning.com/en_us/mens/shoes/road-running-shoes/ghost-18/110493.html,2026-11-28,match
+Brooks Ghost 18,list_price_usd,149.95,150,https://www.brooksrunning.com/en_us/mens/shoes/road-running-shoes/ghost-18/110493.html,2026-11-28,match
+Brooks Ghost 18,weight_g_mens9,283,289 (size not stated),https://www.brooksrunning.com/en_us/mens/shoes/road-running-shoes/ghost-18/110493.html,2026-11-28,kept retailer men's US 9 figure (one scale for all shoes)
+Brooks Glycerin 23,heel_to_toe_drop_mm,8,8,https://www.brooksrunning.com/en_us/mens/shoes/road-running-shoes/glycerin-23/110476.html,2026-11-28,match
+Brooks Glycerin 23,widths,"standard, wide, extra_wide","D, 2E, 4E",https://www.brooksrunning.com/en_us/mens/shoes/road-running-shoes/glycerin-23/110476.html,2026-11-28,match
+Brooks Glycerin 23,list_price_usd,174.95,175,https://www.brooksrunning.com/en_us/mens/shoes/road-running-shoes/glycerin-23/110476.html,2026-11-28,match
+Brooks Glycerin 23,weight_g_mens9,309,300.5 (size not stated),https://www.brooksrunning.com/en_us/mens/shoes/road-running-shoes/glycerin-23/110476.html,2026-11-28,kept retailer men's US 9 figure (one scale for all shoes)
+Brooks Adrenaline GTS 26,heel_to_toe_drop_mm,10,10,https://www.brooksrunning.com/en_us/mens/shoes/road-running-shoes/adrenaline-gts-26/110509.html,2026-11-28,match
+Brooks Adrenaline GTS 26,widths,"narrow, standard, wide, extra_wide","B, D, 2E, 4E",https://www.brooksrunning.com/en_us/mens/shoes/road-running-shoes/adrenaline-gts-26/110509.html,2026-11-28,match
+Brooks Adrenaline GTS 26,list_price_usd,154.95,155,https://www.brooksrunning.com/en_us/mens/shoes/road-running-shoes/adrenaline-gts-26/110509.html,2026-11-28,match
+Brooks Adrenaline GTS 26,weight_g_mens9,303,306 (size not stated),https://www.brooksrunning.com/en_us/mens/shoes/road-running-shoes/adrenaline-gts-26/110509.html,2026-11-28,match
+Brooks Hyperion Elite 6,heel_to_toe_drop_mm,7,7,https://www.brooksrunning.com/en_us/featured/unisex-running-shoes/hyperion-elite-6/100054.html,2026-11-28,match
+Brooks Hyperion Elite 6,widths,standard,Medium (D) only,https://www.brooksrunning.com/en_us/featured/unisex-running-shoes/hyperion-elite-6/100054.html,2026-11-28,match
+Brooks Hyperion Elite 6,list_price_usd,274.95,275,https://www.brooksrunning.com/en_us/featured/unisex-running-shoes/hyperion-elite-6/100054.html,2026-11-28,match
+Brooks Hyperion Elite 6,weight_g_mens9,193,192.8,https://www.brooksrunning.com/en_us/featured/unisex-running-shoes/hyperion-elite-6/100054.html,2026-11-28,match
+Brooks Hyperion Elite 6,midsole_foam_family,PEBA,DNA GOLD (polymer not named on brand page),https://www.brooksrunning.com/en_us/featured/unisex-running-shoes/hyperion-elite-6/100054.html,2026-11-28,kept: retailer page states pure PEBA
+HOKA Clifton 11,heel_to_toe_drop_mm,8,8,https://www.hoka.com/en/us/mens-everyday-running-gear/clifton-11/1176572.html,2026-11-28,match
+HOKA Clifton 11,widths,"standard, wide, extra_wide","Regular, Wide, X-Wide",https://www.hoka.com/en/us/mens-everyday-running-gear/clifton-11/1176572.html,2026-11-28,corrected (extra_wide added)
+HOKA Clifton 11,list_price_usd,154.95,155,https://www.hoka.com/en/us/mens-everyday-running-gear/clifton-11/1176572.html,2026-11-28,match
+HOKA Clifton 11,weight_g_mens9,261,282.6 (size not stated),https://www.hoka.com/en/us/mens-everyday-running-gear/clifton-11/1176572.html,2026-11-28,kept retailer men's US 9 figure (one scale for all shoes)
+HOKA Bondi 9,heel_to_toe_drop_mm,5,5,https://www.hoka.com/en/us/mens-everyday-running-shoes/bondi-9/1162011.html,2026-11-28,match
+HOKA Bondi 9,widths,"standard, wide, extra_wide","Regular, Wide, X-Wide",https://www.hoka.com/en/us/mens-everyday-running-shoes/bondi-9/1162011.html,2026-11-28,corrected (extra_wide added)
+HOKA Bondi 9,list_price_usd,175,175,https://www.hoka.com/en/us/mens-everyday-running-shoes/bondi-9/1162011.html,2026-11-28,match
+HOKA Bondi 9,weight_g_mens9,306,297.7 (size not stated),https://www.hoka.com/en/us/mens-everyday-running-shoes/bondi-9/1162011.html,2026-11-28,kept retailer men's US 9 figure (one scale for all shoes)
+HOKA Arahi 9,heel_to_toe_drop_mm,8,8,https://www.hoka.com/en/us/mens-everyday-running-gear/arahi-9/1176531.html,2026-11-28,match
+HOKA Arahi 9,widths,"standard, wide, extra_wide","Regular, Wide, X-Wide",https://www.hoka.com/en/us/mens-everyday-running-gear/arahi-9/1176531.html,2026-11-28,corrected (extra_wide added)
+HOKA Arahi 9,list_price_usd,154.95,155,https://www.hoka.com/en/us/mens-everyday-running-gear/arahi-9/1176531.html,2026-11-28,match
+HOKA Arahi 9,weight_g_mens9,275,283.5 (size not stated),https://www.hoka.com/en/us/mens-everyday-running-gear/arahi-9/1176531.html,2026-11-28,kept retailer men's US 9 figure (one scale for all shoes)
+HOKA Rocket X 3,heel_to_toe_drop_mm,7,7,https://www.hoka.com/en/us/race-shoes/rocket-x-3/1168724.html,2026-11-28,match
+HOKA Rocket X 3,widths,standard,Regular only,https://www.hoka.com/en/us/race-shoes/rocket-x-3/1168724.html,2026-11-28,match
+HOKA Rocket X 3,list_price_usd,249.95,250,https://www.hoka.com/en/us/race-shoes/rocket-x-3/1168724.html,2026-11-28,match
+HOKA Rocket X 3,weight_g_mens9,210,226.8 (size not stated),https://www.hoka.com/en/us/race-shoes/rocket-x-3/1168724.html,2026-11-28,kept retailer men's US 9 figure (one scale for all shoes)
+HOKA Rocket X 3,midsole_foam_family,PEBA,dual-density PEBA foam,https://www.hoka.com/en/us/race-shoes/rocket-x-3/1168724.html,2026-11-28,match
+ASICS Novablast 6,heel_to_toe_drop_mm,8,8,https://www.asics.com/us/en-us/novablast-6/p/ANA_1011C243-700.html,2026-11-28,match
+ASICS Novablast 6,widths,"standard, wide","Standard, Wide",https://www.asics.com/us/en-us/novablast-6/p/ANA_1011C243-700.html,2026-11-28,match
+ASICS Novablast 6,list_price_usd,154.95,155,https://www.asics.com/us/en-us/novablast-6/p/ANA_1011C243-700.html,2026-11-28,match
+ASICS Novablast 6,weight_g_mens9,249,253,https://www.asics.com/us/en-us/novablast-6/p/ANA_1011C243-700.html,2026-11-28,match
+ASICS METASPEED Sky Tokyo,heel_to_toe_drop_mm,5,5,https://www.asics.com/us/en-us/metaspeed-sky-tokyo/p/ANA_1013A162-300.html,2026-11-28,match
+ASICS METASPEED Sky Tokyo,widths,standard,Standard only,https://www.asics.com/us/en-us/metaspeed-sky-tokyo/p/ANA_1013A162-300.html,2026-11-28,match
+ASICS METASPEED Sky Tokyo,list_price_usd,269.95,270,https://www.asics.com/us/en-us/metaspeed-sky-tokyo/p/ANA_1013A162-300.html,2026-11-28,match
+ASICS METASPEED Sky Tokyo,weight_g_mens9,159,not stated,https://www.asics.com/us/en-us/metaspeed-sky-tokyo/p/ANA_1013A162-300.html,2026-11-28,kept retailer men's US 9 figure
+Nike Vomero 18,heel_to_toe_drop_mm,10,10,https://www.nike.com/t/vomero-18-mens-road-running-shoes-NzWnvcC8/HM6803-015,2026-11-28,match
+Nike Vomero 18,widths,"standard, wide","Regular, Wide",https://www.nike.com/t/vomero-18-mens-road-running-shoes-NzWnvcC8/HM6803-015,2026-11-28,corrected (wide added)
+Nike Vomero 18,list_price_usd,154.95,155,https://www.nike.com/t/vomero-18-mens-road-running-shoes-NzWnvcC8/HM6803-015,2026-11-28,match
+Nike Vomero 18,weight_g_mens9,298,325 at men's US 10,https://www.nike.com/t/vomero-18-mens-road-running-shoes-NzWnvcC8/HM6803-015,2026-11-28,different size; kept retailer men's US 9 figure
+Nike Vaporfly 4,heel_to_toe_drop_mm,6,6,https://www.nike.com/t/vaporfly-4-mens-road-racing-shoes-HK05JWOf/HF6414-112,2026-11-28,match
+Nike Vaporfly 4,widths,standard,no width choice,https://www.nike.com/t/vaporfly-4-mens-road-racing-shoes-HK05JWOf/HF6414-112,2026-11-28,match
+Nike Vaporfly 4,list_price_usd,269.95,270,https://www.nike.com/t/vaporfly-4-mens-road-racing-shoes-HK05JWOf/HF6414-112,2026-11-28,match
+Nike Vaporfly 4,weight_g_mens9,167,190 at men's US 10,https://www.nike.com/t/vaporfly-4-mens-road-racing-shoes-HK05JWOf/HF6414-112,2026-11-28,different size; kept retailer men's US 9 figure
+Nike Vaporfly 4,midsole_foam_family,PEBA,ZoomX (polymer not named on brand page),https://www.nike.com/t/vaporfly-4-mens-road-racing-shoes-HK05JWOf/HF6414-112,2026-11-28,kept: retailer page states PEBA superfoam
+New Balance 1080 v15,heel_to_toe_drop_mm,6,6,https://www.newbalance.com/pd/1080v15/M1080V15_RU-FTW-851438.html,2026-11-28,match
+New Balance 1080 v15,widths,"narrow, standard, wide, extra_wide","B, D, 2E, 4E",https://www.newbalance.com/pd/1080v15/M1080V15_RU-FTW-851438.html,2026-11-28,match
+New Balance 1080 v15,list_price_usd,169.95,169.99,https://www.newbalance.com/pd/1080v15/M1080V15_RU-FTW-851438.html,2026-11-28,match
+New Balance 1080 v15,weight_g_mens9,258,259.6,https://www.newbalance.com/pd/1080v15/M1080V15_RU-FTW-851438.html,2026-11-28,match
+New Balance SuperComp Elite v6,heel_to_toe_drop_mm,8,8,https://www.newbalance.com/pd/supercomp-elite-v6/MRCELV6_RU-FTW-826130.html,2026-11-28,match
+New Balance SuperComp Elite v6,widths,"standard, wide","Standard (D), Wide (2E)",https://www.newbalance.com/pd/supercomp-elite-v6/MRCELV6_RU-FTW-826130.html,2026-11-28,match
+New Balance SuperComp Elite v6,list_price_usd,274.95,274.99,https://www.newbalance.com/pd/supercomp-elite-v6/MRCELV6_RU-FTW-826130.html,2026-11-28,match
+New Balance SuperComp Elite v6,weight_g_mens9,184,198 at men's US 9.5,https://www.newbalance.com/pd/supercomp-elite-v6/MRCELV6_RU-FTW-826130.html,2026-11-28,different size; kept retailer men's US 9 figure
+New Balance SuperComp Elite v6,midsole_foam_family,TPU,Infinion (polymer not named on brand page),https://www.newbalance.com/pd/supercomp-elite-v6/MRCELV6_RU-FTW-826130.html,2026-11-28,not PEBA either way; rule result unchanged
+Saucony Ride 19,heel_to_toe_drop_mm,8,8,https://www.saucony.com/en/ride-19/60823M.html,2026-11-28,match
+Saucony Ride 19,widths,"standard, wide","Regular, Wide",https://www.saucony.com/en/ride-19/60823M.html,2026-11-28,match
+Saucony Ride 19,list_price_usd,145,145,https://www.saucony.com/en/ride-19/60823M.html,2026-11-28,match
+Saucony Ride 19,weight_g_mens9,255,255,https://www.saucony.com/en/ride-19/60823M.html,2026-11-28,match
+Saucony Triumph 24,heel_to_toe_drop_mm,10,10,https://www.saucony.com/en/triumph-24/61229M.html,2026-11-28,match
+Saucony Triumph 24,widths,"standard, wide","Regular, Wide",https://www.saucony.com/en/triumph-24/61229M.html,2026-11-28,match
+Saucony Triumph 24,list_price_usd,169.95,170,https://www.saucony.com/en/triumph-24/61229M.html,2026-11-28,match
+Saucony Triumph 24,weight_g_mens9,244,250,https://www.saucony.com/en/triumph-24/61229M.html,2026-11-28,kept retailer men's US 9 figure (one scale for all shoes)
+Saucony Hurricane 26,heel_to_toe_drop_mm,6,6,https://www.saucony.com/en/hurricane-26/61249M.html,2026-11-28,match
+Saucony Hurricane 26,widths,"standard, wide","Regular, Wide",https://www.saucony.com/en/hurricane-26/61249M.html,2026-11-28,match
+Saucony Hurricane 26,list_price_usd,169.95,170,https://www.saucony.com/en/hurricane-26/61249M.html,2026-11-28,match
+Saucony Hurricane 26,weight_g_mens9,261,262,https://www.saucony.com/en/hurricane-26/61249M.html,2026-11-28,match
+Saucony Endorphin Pro 5,heel_to_toe_drop_mm,8,8,https://www.saucony.com/en/endorphin-pro-5/60803M.html,2026-11-28,match
+Saucony Endorphin Pro 5,widths,standard,no width choice,https://www.saucony.com/en/endorphin-pro-5/60803M.html,2026-11-28,match
+Saucony Endorphin Pro 5,list_price_usd,240,240,https://www.saucony.com/en/endorphin-pro-5/60803M.html,2026-11-28,match
+Saucony Endorphin Pro 5,weight_g_mens9,215,206,https://www.saucony.com/en/endorphin-pro-5/60803M.html,2026-11-28,kept retailer men's US 9 figure (one scale for all shoes)
+Altra Torin 9,heel_to_toe_drop_mm,0,0,https://www.altrarunning.com/en-us/products/mens-torin-9-al0a85tn,2026-11-28,match
+Altra Torin 9,widths,"standard, wide","Regular, Wide",https://www.altrarunning.com/en-us/products/mens-torin-9-al0a85tn,2026-11-28,match
+Altra Torin 9,list_price_usd,159.95,160,https://www.altrarunning.com/en-us/products/mens-torin-9-al0a85tn,2026-11-28,match
+Altra Torin 9,weight_g_mens9,261,269,https://www.altrarunning.com/en-us/products/mens-torin-9-al0a85tn,2026-11-28,kept retailer men's US 9 figure (one scale for all shoes)
+Altra Vanish Carbon 3,heel_to_toe_drop_mm,4,4,https://www.altrarunning.com/en-us/products/mens-vanish-carbon-3-al0a85sw,2026-11-28,match
+Altra Vanish Carbon 3,widths,standard,no width choice,https://www.altrarunning.com/en-us/products/mens-vanish-carbon-3-al0a85sw,2026-11-28,match
+Altra Vanish Carbon 3,list_price_usd,239.95,240,https://www.altrarunning.com/en-us/products/mens-vanish-carbon-3-al0a85sw,2026-11-28,match
+Altra Vanish Carbon 3,weight_g_mens9,232,220,https://www.altrarunning.com/en-us/products/mens-vanish-carbon-3-al0a85sw,2026-11-28,kept retailer men's US 9 figure (one scale for all shoes)
+Altra Vanish Carbon 3,midsole_foam_family,PEBA,two-piece full PEBA foam,https://www.altrarunning.com/en-us/products/mens-vanish-carbon-3-al0a85sw,2026-11-28,match
+Adidas Adizero Adios Pro 5,heel_to_toe_drop_mm,4,not stated,https://www.adidas.com/us/adizero-adios-pro-5-shoes/KJ7040.html,2026-11-28,kept retailer figure
+Adidas Adizero Adios Pro 5,widths,standard,Regular fit only,https://www.adidas.com/us/adizero-adios-pro-5-shoes/KJ7040.html,2026-11-28,match
+Adidas Adizero Adios Pro 5,list_price_usd,274.95,275,https://www.adidas.com/us/adizero-adios-pro-5-shoes/KJ7040.html,2026-11-28,match
+Adidas Adizero Adios Pro 5,weight_g_mens9,170,179.7 (size not stated),https://www.adidas.com/us/adizero-adios-pro-5-shoes/KJ7040.html,2026-11-28,kept retailer men's US 9 figure (one scale for all shoes)

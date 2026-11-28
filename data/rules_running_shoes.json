@@ -1,0 +1,89 @@
+{
+  "category": "running-shoes",
+  "evidence_source": "https://product.ai/guides/running-shoes/",
+  "read_on": "2026-11-28",
+  "note": "Shopper conditions as data. Evidence text is quoted from the Product.ai Buying Guide evidence table (checked by Product.ai on 2026-11-02). Preference rules (budget, weight) rest on the product's published price and weight instead.",
+  "rules": [
+    {
+      "id": "regular_runner",
+      "shopper_says": "I run regularly, several times a week.",
+      "field": "heel_to_toe_drop_mm",
+      "op": ">",
+      "value": 6,
+      "evidence_id": "RS.L3.Altra.1.1.RD.1",
+      "evidence": "In a 2016 American Journal of Sports Medicine study of 553 leisure-time runners observed for 6 months after receiving shoes with a heel-to-toe drop of 10 mm, 6 mm, or 0 mm, Malisoux and colleagues found that low-drop shoes (6 mm and 0 mm) were associated with lower injury risk in occasional runners (hazard ratio 0.48; 95% CI 0.23 to 0.98) but higher injury risk in regular runners (HR 1.67; 95% CI 1.07 to 2.62).",
+      "evidence_source": "The American Journal of Sports Medicine (Malisoux and colleagues) (2016)"
+    },
+    {
+      "id": "wide_feet",
+      "shopper_says": "My feet are wide.",
+      "field": "widths",
+      "op": "any_of",
+      "value": [
+        "wide",
+        "extra_wide"
+      ],
+      "evidence_id": "RS.L2.FitMorph.1.2.RD.1",
+      "evidence": "In a 2019 Scientific Reports study, Jurca and colleagues concluded that shoes should be developed separately for each group, region, and sex, and that at least 3 shoe widths per length class are required to provide a proper fit for 90% of customers.",
+      "evidence_source": "Scientific Reports (Jurca and colleagues) (2019-12-16)"
+    },
+    {
+      "id": "lasting_economy",
+      "shopper_says": "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+      "field": "midsole_foam_family",
+      "op": "!=",
+      "value": "PEBA",
+      "evidence_id": "RS.L3.Nike.2.1.RD.1",
+      "evidence": "In a 2024 Scandinavian Journal of Medicine and Science in Sports randomized crossover study across four 4-minute trials at 13 km/h, Rodrigo-Carranza and colleagues found that energy cost in PEBA advanced footwear increased significantly after 450 km of wear compared with new (15.21 vs 14.87 W/kg, p < 0.05), whereas EVA shoes showed no significant difference between worn and new (15.13 vs 15.15 W/kg).",
+      "evidence_source": "Scandinavian Journal of Medicine and Science in Sports (Rodrigo-Carranza and colleagues) (2024)"
+    },
+    {
+      "id": "budget",
+      "shopper_says": "My budget is at most ${value}.",
+      "field": "list_price_usd",
+      "op": "<=",
+      "values": [
+        120,
+        130,
+        140,
+        150,
+        160,
+        170,
+        180,
+        200
+      ],
+      "evidence_id": null,
+      "evidence": "Preference rule; checked against the published list price."
+    },
+    {
+      "id": "light",
+      "shopper_says": "I want a light shoe, under {value} g in a men's US 9.",
+      "field": "weight_g_mens9",
+      "op": "<",
+      "values": [
+        230,
+        245,
+        260,
+        275,
+        290,
+        305,
+        320
+      ],
+      "evidence_id": null,
+      "evidence": "Preference rule; checked against the published weight."
+    },
+    {
+      "id": "new_to_minimal",
+      "shopper_says": "I have never run in minimalist or zero-drop shoes.",
+      "field": "heel_to_toe_drop_mm",
+      "op": ">",
+      "value": 0,
+      "evidence_id": "RS.L3.Altra.1.1.RD.2",
+      "evidence": "A 2026 Gait and Posture meta-analysis found that transitioning to minimalist footwear was associated with a moderate increase in injury risk (overall effect size 3.529; 95% CI 2.41 to 4.646), and noted that supervised retraining programs of at least 12 weeks may support progressive adaptation.",
+      "tags": [
+        "reserve"
+      ],
+      "evidence_source": "Gait and Posture (2026 Minimalist Transition Meta-Analysis) (2026-08-10)"
+    }
+  ]
+}

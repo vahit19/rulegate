@@ -1,0 +1,689 @@
+{
+ "collected_on": "2026-11-28",
+ "method_note": "Main source is the Running Warehouse (US retailer) product page, which lists each shoe's weight for a men's US 9 in both oz and g; the grams are copied from that page, not converted. Every shoe used was also compared with the brand's own US product page (see brand_check_2026-11-28.csv). 'type' is an editorial label from the retailer's description and stack height. widths are the width letters shown on the pages read (B=narrow, D=standard, 2E=wide, 4E=extra_wide). midsole_foam_family is null when no source states the foam's polymer.",
+ "products": [
+  {
+   "brand": "Brooks",
+   "model": "Ghost 18",
+   "type": "daily",
+   "heel_to_toe_drop_mm": 10,
+   "widths": [
+    "narrow",
+    "standard",
+    "wide",
+    "extra_wide"
+   ],
+   "midsole_foam_family": "supercritical_EVA",
+   "list_price_usd": 149.95,
+   "weight_g_mens9": 283,
+   "carbon_plate": false,
+   "sources": [
+    "https://www.runningwarehouse.com/Brooks_Ghost_18/descpage-B18GHM0.html",
+    "https://www.runningwarehouse.com/Brooks_Ghost_18/descpage-B18GHM2.html",
+    "https://www.runningwarehouse.com/Brooks_Adrenaline_GTS_25/descpage-B25AM0.html",
+    "https://www.runningwarehouse.com/catpage-MRSBROOKS.html"
+   ],
+   "notes": "Running Warehouse (retailer) source; Weight 10.0 oz / 283 g on men's 9 (retailer figure). Widths B, D, 2E, 4E seen on the Coconut/Pearl/Tigerlily colorway page. Ghost 18 page calls the foam 'nitrogen-infused DNA LOFT v3'; the 'supercritical, nitrogen-infused, EVA-based' description of DNA LOFT v3 comes from the Running Warehouse Adrenaline GTS 25 page. Stack 36/26 mm. No plate mentioned."
+  },
+  {
+   "brand": "Brooks",
+   "model": "Glycerin 23",
+   "type": "max_cushion",
+   "heel_to_toe_drop_mm": 8,
+   "widths": [
+    "standard",
+    "wide",
+    "extra_wide"
+   ],
+   "midsole_foam_family": "supercritical_EVA",
+   "list_price_usd": 174.95,
+   "weight_g_mens9": 309,
+   "carbon_plate": false,
+   "sources": [
+    "https://www.runningwarehouse.com/Brooks_Glycerin_23/descpage-B23GLM0.html",
+    "https://www.runningwarehouse.com/Brooks_Glycerin_23/descpage-B23GLM2.html"
+   ],
+   "notes": "Running Warehouse source; Foam: 'DNA TUNED supercritical foam', nitrogen-infused EVA. Widths D, 2E, 4E seen on Grey/Pearl/Black page; no B seen. Stack 39/31 mm. Retailer calls it a premium neutral daily trainer; 'max_cushion' is our label from stack height. Glycerin 24 not listed yet on the retailer."
+  },
+  {
+   "brand": "Brooks",
+   "model": "Adrenaline GTS 26",
+   "type": "stability",
+   "heel_to_toe_drop_mm": 10,
+   "widths": [
+    "narrow",
+    "standard",
+    "wide",
+    "extra_wide"
+   ],
+   "midsole_foam_family": "supercritical_EVA",
+   "list_price_usd": 154.95,
+   "weight_g_mens9": 303,
+   "carbon_plate": false,
+   "sources": [
+    "https://www.runningwarehouse.com/Brooks_Adrenaline_GTS_26/descpage-BA26M02.html",
+    "https://www.runningwarehouse.com/Brooks_Adrenaline_GTS_25/descpage-B25AM0.html",
+    "https://www.runningwarehouse.com/catpage-MRSBROOKS.html"
+   ],
+   "notes": "Running Warehouse source. GuideRails stability. Widths B, D, 2E, 4E on Primer/Marlin/Ebony page. GTS 26 page says 'nitrogen-infused DNA LOFT v3'; supercritical EVA-based composition taken from the GTS 25 page describing the same DNA LOFT v3 foam. Stack 39/29 mm. GTS 25 is on clearance (original $155.00)."
+  },
+  {
+   "brand": "Brooks",
+   "model": "Hyperion Elite 6",
+   "type": "race",
+   "heel_to_toe_drop_mm": 7,
+   "widths": [
+    "standard"
+   ],
+   "midsole_foam_family": "PEBA",
+   "list_price_usd": 274.95,
+   "weight_g_mens9": 193,
+   "carbon_plate": true,
+   "sources": [
+    "https://www.runningwarehouse.com/Brooks_Hyperion_Elite_6/descpage-B6HYEM1.html"
+   ],
+   "notes": "Unisex shoe; retailer weight 6.8 oz / 193 g is based on men's 9. Foam 'DNA GOLD superfoam ... pure PEBA'. Carbon fiber SpeedVault+ plate. Page lists no width options and says measurements are based on Medium width, so only 'standard' is recorded. Stack 41/34 mm. Hyperion Elite 5 is on clearance (original $275.00)."
+  },
+  {
+   "brand": "HOKA",
+   "model": "Clifton 11",
+   "type": "daily",
+   "heel_to_toe_drop_mm": 8,
+   "widths": [
+    "standard",
+    "wide",
+    "extra_wide"
+   ],
+   "midsole_foam_family": "EVA",
+   "list_price_usd": 154.95,
+   "weight_g_mens9": 261,
+   "carbon_plate": false,
+   "sources": [
+    "https://www.hoka.com/en/us/mens-everyday-running-gear/clifton-11/1176572.html",
+    "https://www.runningwarehouse.com/HOKA_Clifton_11/descpage-HCL11M0.html",
+    "https://www.triathletesports.com/hoka-men-s-clifton-11-wide-shoe-2026/"
+   ],
+   "notes": "Foam 'CMEVA' (compression-molded EVA). Running Warehouse pages read showed only D; the 2E (wide) version is confirmed on Triathlete Sports ($154.95). 4E not verified. Stack conflict: Running Warehouse 43/35 mm, Triathlete Sports 41/33 mm; both give 8 mm drop (Running Warehouse states it). Triathlete Sports gives 9.85 oz for the wide version (size not stated). Widths corrected 2026-11-28 from the brand page (was ['standard', 'wide'])."
+  },
+  {
+   "brand": "HOKA",
+   "model": "Bondi 9",
+   "type": "max_cushion",
+   "heel_to_toe_drop_mm": 5,
+   "widths": [
+    "standard",
+    "wide",
+    "extra_wide"
+   ],
+   "midsole_foam_family": "supercritical_EVA",
+   "list_price_usd": 175.0,
+   "weight_g_mens9": 306,
+   "carbon_plate": false,
+   "sources": [
+    "https://www.hoka.com/en/us/mens-everyday-running-shoes/bondi-9/1162011.html",
+    "https://www.runningwarehouse.com/HOKA_Bondi_9/descpage-HBV9M1.html",
+    "https://www.runningwarehouse.com/HOKA_Bondi_9/descpage-HO9BM08.html",
+    "https://www.runningwarehouse.com/catpage-MRFHOKABOND.html"
+   ],
+   "notes": "Running Warehouse source; hoka.com failed. $175.00 is the MSRP shown on the retailer category page (currently on clearance at $139.96). D and 2E seen on the Midnight Blue page; the category page says '3 Widths Available' for some colorways, but the third width letter was not seen, so extra_wide is not recorded. Stack 44/39 mm. Bondi 10 not found on the retailer. Widths corrected 2026-11-28 from the brand page (was ['standard', 'wide'])."
+  },
+  {
+   "brand": "HOKA",
+   "model": "Arahi 9",
+   "type": "stability",
+   "heel_to_toe_drop_mm": 8,
+   "widths": [
+    "standard",
+    "wide",
+    "extra_wide"
+   ],
+   "midsole_foam_family": "EVA",
+   "list_price_usd": 154.95,
+   "weight_g_mens9": 275,
+   "carbon_plate": false,
+   "sources": [
+    "https://www.hoka.com/en/us/mens-everyday-running-gear/arahi-9/1176531.html",
+    "https://www.runningwarehouse.com/HOKA_Arahi_9/descpage-HARI9M2.html",
+    "https://www.runningwarehouse.com/HOKA_Arahi_9/descpage-HARI9M1.html",
+    "https://www.runningwarehouse.com/catpage-MRFHOKAARA.html"
+   ],
+   "notes": "Running Warehouse source. Foam 'dual-density compression-molded EVA'; H-Frame stability. D and 2E seen on Virtual Blue/Soft Cobalt page. Stack 41/33 mm. Widths corrected 2026-11-28 from the brand page (was ['standard', 'wide'])."
+  },
+  {
+   "brand": "HOKA",
+   "model": "Rocket X 3",
+   "type": "race",
+   "heel_to_toe_drop_mm": 7,
+   "widths": [
+    "standard"
+   ],
+   "midsole_foam_family": "PEBA",
+   "list_price_usd": 249.95,
+   "weight_g_mens9": 210,
+   "carbon_plate": true,
+   "sources": [
+    "https://www.runningwarehouse.com/HOKA_Rocket_X_3/descpage-HRX3U3.html"
+   ],
+   "notes": "Unisex; weight 7.4 oz / 210 g based on men's 9. 'High-rebound PEBA superfoam' (dual-density, supercritical). Carbon fiber plate with winglets. No width options listed (measurements based on Medium width). Stack 40/33 mm."
+  },
+  {
+   "brand": "ASICS",
+   "model": "Novablast 6",
+   "type": "daily",
+   "heel_to_toe_drop_mm": 8,
+   "widths": [
+    "standard",
+    "wide"
+   ],
+   "midsole_foam_family": "other",
+   "list_price_usd": 154.95,
+   "weight_g_mens9": 249,
+   "carbon_plate": false,
+   "sources": [
+    "https://www.runningwarehouse.com/ASICS_Novablast_6/descpage-ANB6M3.html",
+    "https://www.runningwarehouse.com/catpage-MRSASICS.html"
+   ],
+   "notes": "Running Warehouse source; Main foam FF BLAST MAX described as 'olefin-based' (hence 'other'), with an FF TURBO2 forefoot drop-in described as ATPU. D and 2E seen on Black/Black page. Stack 42/34 mm."
+  },
+  {
+   "brand": "ASICS",
+   "model": "Gel-Nimbus 28",
+   "type": "max_cushion",
+   "heel_to_toe_drop_mm": 8,
+   "widths": [
+    "standard",
+    "wide",
+    "extra_wide"
+   ],
+   "midsole_foam_family": null,
+   "list_price_usd": 170.0,
+   "weight_g_mens9": 272,
+   "carbon_plate": false,
+   "sources": [
+    "https://www.runningwarehouse.com/ASICS_Gel_Nimbus_28/descpage-AGN28M3.html",
+    "https://www.runningwarehouse.com/ASICS_Gel_Nimbus_28/descpage-AGN28M5.html",
+    "https://www.runningwarehouse.com/catpage-MRSASICS.html"
+   ],
+   "notes": "Running Warehouse source. $170.00 is the regular price on the retailer category page (now on clearance at $129.96; Gel-Nimbus 29 is on pre-order at $169.95). Foam FF BLAST PLUS with PureGEL; no source read states its polymer, so foam family is null. D, 2E, 4E seen on Black/Feather Grey page. Stack 42/34 mm."
+  },
+  {
+   "brand": "ASICS",
+   "model": "Gel-Kayano 33",
+   "type": "stability",
+   "heel_to_toe_drop_mm": 8,
+   "widths": [
+    "standard",
+    "wide",
+    "extra_wide"
+   ],
+   "midsole_foam_family": null,
+   "list_price_usd": 169.95,
+   "weight_g_mens9": 295,
+   "carbon_plate": false,
+   "sources": [
+    "https://www.runningwarehouse.com/ASICS_Gel_Kayano_33/descpage-AGK33M2.html"
+   ],
+   "notes": "Running Warehouse source. FF BLAST MAX top layer plus FF BLAST PLUS, PureGEL heel, FLUIDSUPPORT stability; polymer not stated, so foam family is null. D, 2E, 4E seen. Stack 41/33 mm."
+  },
+  {
+   "brand": "ASICS",
+   "model": "METASPEED Sky Tokyo",
+   "type": "race",
+   "heel_to_toe_drop_mm": 5,
+   "widths": [
+    "standard"
+   ],
+   "midsole_foam_family": "other",
+   "list_price_usd": 269.95,
+   "weight_g_mens9": 159,
+   "carbon_plate": true,
+   "sources": [
+    "https://www.runningwarehouse.com/ASICS_METASPEED_Sky_Tokyo/descpage-AMSSTU0.html",
+    "https://www.rtings.com/running-shoes/reviews/asics/metaspeed-sky-tokyo"
+   ],
+   "notes": "Unisex; retailer weight 5.6 oz / 159 g on men's 9. treat weight as uncertain. Two-layer midsole: FF TURBO PLUS (called 'PEBA-based' by RTINGS) above the carbon plate and FF LEAP below; Because only one layer is confirmed PEBA, foam family is 'other'. Carbon fiber plate. Stack 40/35 mm. No width options listed."
+  },
+  {
+   "brand": "Nike",
+   "model": "Pegasus 42",
+   "type": "daily",
+   "heel_to_toe_drop_mm": 10,
+   "widths": [
+    "standard",
+    "wide"
+   ],
+   "midsole_foam_family": null,
+   "list_price_usd": 145.0,
+   "weight_g_mens9": 292,
+   "carbon_plate": false,
+   "sources": [
+    "https://www.runningwarehouse.com/Nike_Pegasus_42/descpage-NAP42M6.html",
+    "https://www.nike.com/t/pegasus-42-mens-road-running-shoes-wide-S1bYkOza/IR1228-001"
+   ],
+   "notes": "Weight 10.3 oz / 292 g on men's 9 from Running Warehouse; Nike's own page gives approx. 300 g on men's US 10. $145 is Nike's price on its Wide listing (Running Warehouse lists $144.95). Wide confirmed on nike.com; no extra-wide found. Foam ReactX with full-length Air Zoom unit; Nike does not state ReactX's polymer, so foam family is null. Stack 38/28 mm."
+  },
+  {
+   "brand": "Nike",
+   "model": "Vomero 18",
+   "type": "max_cushion",
+   "heel_to_toe_drop_mm": 10,
+   "widths": [
+    "standard",
+    "wide"
+   ],
+   "midsole_foam_family": "other",
+   "list_price_usd": 154.95,
+   "weight_g_mens9": 298,
+   "carbon_plate": false,
+   "sources": [
+    "https://www.nike.com/t/vomero-18-mens-road-running-shoes-NzWnvcC8/HM6803-015",
+    "https://www.runningwarehouse.com/Nike_Vomero_18/descpage-NVM1801.html",
+    "https://www.runningwarehouse.com/Nike_Vaporfly_4/descpage-NVFLYM1.html",
+    "https://www.runningwarehouse.com/catpage-MRSNIKE.html"
+   ],
+   "notes": "Running Warehouse source; price $154.95 (category page shows clearance colorways with original $155). Dual-density midsole: ZoomX top layer (Running Warehouse calls ZoomX 'Nike's highest-level PEBA superfoam' on the Vaporfly 4 page) over a ReactX bottom layer, so 'other' (mixed). Only D seen; a wide version was not checked. Stack 44/34 mm. Widths corrected 2026-11-28 from the brand page (was ['standard'])."
+  },
+  {
+   "brand": "Nike",
+   "model": "Structure 26",
+   "type": "stability",
+   "heel_to_toe_drop_mm": 10,
+   "widths": [
+    "standard",
+    "wide"
+   ],
+   "midsole_foam_family": null,
+   "list_price_usd": 145.0,
+   "weight_g_mens9": 295,
+   "carbon_plate": false,
+   "sources": [
+    "https://www.runningwarehouse.com/Nike_Structure_26/descpage-NS26M00.html",
+    "https://www.nike.com/t/structure-26-mens-road-running-shoes-extra-wide-M4sx9fru/HQ2588-001"
+   ],
+   "notes": "Weight 10.4 oz / 295 g on men's 9 from Running Warehouse; nike.com gives approx. 320-321 g on men's US 10. Nike price $145 (Running Warehouse $144.95). The nike.com URL says 'extra-wide' but the page title says '(Wide)', so only 'wide' is recorded. ReactX foam, polymer not stated. Midfoot support system. Stack 38/28 mm."
+  },
+  {
+   "brand": "Nike",
+   "model": "Vaporfly 4",
+   "type": "race",
+   "heel_to_toe_drop_mm": 6,
+   "widths": [
+    "standard"
+   ],
+   "midsole_foam_family": "PEBA",
+   "list_price_usd": 269.95,
+   "weight_g_mens9": 167,
+   "carbon_plate": true,
+   "sources": [
+    "https://www.runningwarehouse.com/Nike_Vaporfly_4/descpage-NVFLYM1.html"
+   ],
+   "notes": "Running Warehouse source. ZoomX described as 'Nike's highest-level PEBA superfoam'. Full-length carbon fiber Flyplate. Only D seen. Stack 36/30 mm."
+  },
+  {
+   "brand": "New Balance",
+   "model": "Fresh Foam X 880 v15",
+   "type": "daily",
+   "heel_to_toe_drop_mm": 6,
+   "widths": [
+    "narrow",
+    "standard",
+    "wide",
+    "extra_wide"
+   ],
+   "midsole_foam_family": null,
+   "list_price_usd": 149.99,
+   "weight_g_mens9": 281,
+   "carbon_plate": false,
+   "sources": [
+    "https://www.runningwarehouse.com/New_Balance_Fresh_Foam_X_880_v15/descpage-N15B8M3.html",
+    "https://www.runningwarehouse.com/catpage-MRSNB.html"
+   ],
+   "notes": "Running Warehouse source. $149.99 is the crossed-out original price on the category page (on clearance at $99.88). Widths B, D, 2E, 4E seen. Fresh Foam X polymer not stated. Stack 38/32 mm."
+  },
+  {
+   "brand": "New Balance",
+   "model": "1080 v15",
+   "type": "max_cushion",
+   "heel_to_toe_drop_mm": 6,
+   "widths": [
+    "narrow",
+    "standard",
+    "wide",
+    "extra_wide"
+   ],
+   "midsole_foam_family": "other",
+   "list_price_usd": 169.95,
+   "weight_g_mens9": 258,
+   "carbon_plate": false,
+   "sources": [
+    "https://www.runningwarehouse.com/New_Balance_1080_v15/descpage-NB10802.html",
+    "https://www.runningwarehouse.com/New_Balance_1080_v15/descpage-NM80157.html"
+   ],
+   "notes": "Running Warehouse source. Foam 'Infinion foam blends TPEE and EVA' (hence 'other'). Widths B, D, 2E, 4E seen on Black/Grey/Black page. Stack 38/32 mm."
+  },
+  {
+   "brand": "New Balance",
+   "model": "Fresh Foam X 860 v15",
+   "type": "stability",
+   "heel_to_toe_drop_mm": 8,
+   "widths": [
+    "standard",
+    "wide",
+    "extra_wide"
+   ],
+   "midsole_foam_family": null,
+   "list_price_usd": 149.95,
+   "weight_g_mens9": 335,
+   "carbon_plate": false,
+   "sources": [
+    "https://www.runningwarehouse.com/New_Balance_Fresh_Foam_X_860_v15/descpage-NBFFXM6.html"
+   ],
+   "notes": "Running Warehouse source. Stability Plane technology (no medial post). Weight 11.8 oz / 335 g as printed by the retailer; this is heavy for the category and should be rechecked against newbalance.com. Fresh Foam X polymer not stated. D, 2E, 4E seen. Stack 43/35 mm."
+  },
+  {
+   "brand": "New Balance",
+   "model": "SuperComp Elite v6",
+   "type": "race",
+   "heel_to_toe_drop_mm": 8,
+   "widths": [
+    "standard",
+    "wide"
+   ],
+   "midsole_foam_family": "TPU",
+   "list_price_usd": 274.95,
+   "weight_g_mens9": 184,
+   "carbon_plate": true,
+   "sources": [
+    "https://www.runningwarehouse.com/New_Balance_SuperComp_Elite_v6/descpage-NBSCE62.html",
+    "https://www.marathons.com/en/equipement/new-balance-fires-back-in-the-carbon-race-with-the-supercomp-elite-v6-and-the-all-new-supercomp-rebel_p5d7"
+   ],
+   "notes": "Running Warehouse: 'denser Infinion superfoam', Energy Arc carbon fiber plate, D and 2E. Running Warehouse does not state the polymer; Marathons.com (press) says the earlier PEBA/EVA blend was replaced by Infinion 'built from A-TPU', so 'TPU' rests on a press article, not the brand. Marathons.com gives 190 g and 8 mm drop (size not stated); the 184 g here is the retailer's men's 9 figure. Stack 39/31 mm."
+  },
+  {
+   "brand": "On",
+   "model": "Cloudsurfer 3",
+   "type": "daily",
+   "heel_to_toe_drop_mm": 8,
+   "widths": null,
+   "midsole_foam_family": null,
+   "list_price_usd": 159.95,
+   "weight_g_mens9": 301,
+   "carbon_plate": false,
+   "sources": [
+    "https://www.runningwarehouse.com/On_Cloudsurfer_3/descpage-OCS3OM1.html"
+   ],
+   "notes": "Running Warehouse source. Foam named 'Surreal foam', composition not stated. The page shows no width letters, so widths is null. Stack 45/37 mm is very high for a 'daily' label; label is ours. No plate or Speedboard mentioned."
+  },
+  {
+   "brand": "On",
+   "model": "Cloudmonster 3",
+   "type": "max_cushion",
+   "heel_to_toe_drop_mm": 6,
+   "widths": [
+    "standard"
+   ],
+   "midsole_foam_family": null,
+   "list_price_usd": 189.95,
+   "weight_g_mens9": 295,
+   "carbon_plate": null,
+   "sources": [
+    "https://www.runningwarehouse.com/On_Cloudmonster_3/descpage-ON3CMM1.html"
+   ],
+   "notes": "Running Warehouse source. Helion foam, composition not stated. Has an embedded Speedboard but its material is not stated, so carbon_plate is null. Only D seen. Stack 40/34 mm."
+  },
+  {
+   "brand": "On",
+   "model": "Cloudrunner 3",
+   "type": "stability",
+   "heel_to_toe_drop_mm": 8,
+   "widths": [
+    "standard"
+   ],
+   "midsole_foam_family": null,
+   "list_price_usd": 159.95,
+   "weight_g_mens9": 295,
+   "carbon_plate": false,
+   "sources": [
+    "https://www.runningwarehouse.com/On_Cloudrunner_3/descpage-ONCR3M3.html",
+    "https://www.runningwarehouse.com/catpage-MRSON.html"
+   ],
+   "notes": "Running Warehouse source; product page shows clearance $124.96, $159.95 regular price from the category page. Described as a stability daily trainer with moderate support (TPU heel clip, medial reinforcements). Helion foam, composition not stated. Only D seen. Stack 37/29 mm."
+  },
+  {
+   "brand": "On",
+   "model": "Cloudboom Strike 2",
+   "type": "race",
+   "heel_to_toe_drop_mm": 5,
+   "widths": [
+    "standard"
+   ],
+   "midsole_foam_family": null,
+   "list_price_usd": 249.95,
+   "weight_g_mens9": 198,
+   "carbon_plate": true,
+   "sources": [
+    "https://www.runningwarehouse.com/On_Cloudboom_Strike_2/descpage-OCBS2U2.html"
+   ],
+   "notes": "Unisex; weight 7.0 oz / 198 g on men's 9. 'Helion HF superfoam'; no source read says it is PEBA, so foam family is null. Curved carbon fiber Speedboard. No width options listed. Stack 43/38 mm. 5 mm is the Running Warehouse figure."
+  },
+  {
+   "brand": "Saucony",
+   "model": "Ride 19",
+   "type": "daily",
+   "heel_to_toe_drop_mm": 8,
+   "widths": [
+    "standard",
+    "wide"
+   ],
+   "midsole_foam_family": "TPU",
+   "list_price_usd": 145.0,
+   "weight_g_mens9": 255,
+   "carbon_plate": false,
+   "sources": [
+    "https://www.runningwarehouse.com/Saucony_Ride_19/descpage-SR19M10.html",
+    "https://www.runningwarehouse.com/Saucony_Ride_19/descpage-SR19M5.html",
+    "https://www.runningwarehouse.com/catpage-MRSSAUCONY.html"
+   ],
+   "notes": "Running Warehouse source. 'PWRRUN+ foam is a supercritical eTPU blend'. $145.00 regular price from the category page (on sale at $108.75 until Nov 30). D and 2E seen. Stack 38/30 mm."
+  },
+  {
+   "brand": "Saucony",
+   "model": "Triumph 24",
+   "type": "max_cushion",
+   "heel_to_toe_drop_mm": 10,
+   "widths": [
+    "standard",
+    "wide"
+   ],
+   "midsole_foam_family": "TPU",
+   "list_price_usd": 169.95,
+   "weight_g_mens9": 244,
+   "carbon_plate": false,
+   "sources": [
+    "https://www.runningwarehouse.com/Saucony_Triumph_24/descpage-ST24M5.html",
+    "https://www.runningwarehouse.com/Saucony_Triumph_24/descpage-ST24M1.html"
+   ],
+   "notes": "Running Warehouse source. 'incrediLUX foam is premium ATPU'. D and 2E seen on Black/Silver page. Stack 42/32 mm."
+  },
+  {
+   "brand": "Saucony",
+   "model": "Hurricane 26",
+   "type": "stability",
+   "heel_to_toe_drop_mm": 6,
+   "widths": [
+    "standard",
+    "wide"
+   ],
+   "midsole_foam_family": "TPU",
+   "list_price_usd": 169.95,
+   "weight_g_mens9": 261,
+   "carbon_plate": false,
+   "sources": [
+    "https://www.runningwarehouse.com/Saucony_Hurricane_26/descpage-SH26M2.html"
+   ],
+   "notes": "Running Warehouse source. incrediLUX ATPU foam; CenterPath Technology, 'a fantastic option for overpronators' (page gives no explicit stability rating). Chosen instead of Guide 19, which Running Warehouse now describes as a neutral shoe. D and 2E seen. Stack 41/35 mm."
+  },
+  {
+   "brand": "Saucony",
+   "model": "Endorphin Pro 5",
+   "type": "race",
+   "heel_to_toe_drop_mm": 8,
+   "widths": [
+    "standard"
+   ],
+   "midsole_foam_family": "other",
+   "list_price_usd": 240.0,
+   "weight_g_mens9": 215,
+   "carbon_plate": true,
+   "sources": [
+    "https://www.runningwarehouse.com/Saucony_Endorphin_Pro_5/descpage-SEP5M5.html",
+    "https://www.runningwarehouse.com/catpage-MRSSAUCONY.html"
+   ],
+   "notes": "Running Warehouse source. $240.00 regular price from the category page (on sale at $180.00). Base layer 'PWRRUN PB superfoam ... a PEBA formulation'; Mixed/unconfirmed, so 'other'. Full-length carbon fiber plate. Only D seen. Stack 39/31 mm."
+  },
+  {
+   "brand": "Altra",
+   "model": "Torin 9",
+   "type": "daily",
+   "heel_to_toe_drop_mm": 0,
+   "widths": [
+    "standard",
+    "wide"
+   ],
+   "midsole_foam_family": "other",
+   "list_price_usd": 159.95,
+   "weight_g_mens9": 261,
+   "carbon_plate": false,
+   "sources": [
+    "https://www.runningwarehouse.com/Altra_Torin_9/descpage-ATOR9M6.html",
+    "https://www.runningwarehouse.com/catpage-MRFALTTOR.html"
+   ],
+   "notes": "Running Warehouse source; Zero drop. Foam 'P35X', a compression-molded OBC (olefin block copolymer) blend, hence 'other'. D and 2E seen. Stack 28/28 mm."
+  },
+  {
+   "brand": "Altra",
+   "model": "Escalante 5",
+   "type": "daily",
+   "heel_to_toe_drop_mm": 0,
+   "widths": [
+    "standard",
+    "wide"
+   ],
+   "midsole_foam_family": null,
+   "list_price_usd": 140.0,
+   "weight_g_mens9": 264,
+   "carbon_plate": false,
+   "sources": [
+    "https://www.runningwarehouse.com/Altra_Escalante_5/descpage-AESC5M5.html",
+    "https://www.runningwarehouse.com/catpage-MRFALTESC.html"
+   ],
+   "notes": "Running Warehouse source. $140.00 is the MSRP shown on the category page (on sale at $98.00). Zero drop. Altra EGO foam, composition not stated. D and 2E seen. Stack 25/25 mm."
+  },
+  {
+   "brand": "Altra",
+   "model": "Torin ST",
+   "type": "stability",
+   "heel_to_toe_drop_mm": 0,
+   "widths": [
+    "standard",
+    "wide"
+   ],
+   "midsole_foam_family": null,
+   "list_price_usd": 159.95,
+   "weight_g_mens9": 281,
+   "carbon_plate": false,
+   "sources": [
+    "https://www.runningwarehouse.com/Altra_Torin_ST/descpage-ATRSTM5.html",
+    "https://www.runningwarehouse.com/catpage-MRFALTPARA.html"
+   ],
+   "notes": "Running Warehouse source. Successor to the Paradigm line (the retailer's Paradigm page now lists Torin ST). Zero drop, GuideRail stability. EGO MAX foam, composition not stated. D and 2E seen. Stack 32/32 mm."
+  },
+  {
+   "brand": "Altra",
+   "model": "Vanish Carbon 3",
+   "type": "race",
+   "heel_to_toe_drop_mm": 4,
+   "widths": [
+    "standard"
+   ],
+   "midsole_foam_family": "PEBA",
+   "list_price_usd": 239.95,
+   "weight_g_mens9": 232,
+   "carbon_plate": true,
+   "sources": [
+    "https://www.runningwarehouse.com/Altra_Vanish_Carbon_3/descpage-AMVC301.html"
+   ],
+   "notes": "Running Warehouse source. Low drop (4 mm), unlike Altra's usual zero drop. FAST RCE superfoam, 'two full layers of supercritical PEBA'. 'Full-length carbon plate' (split-toe). Only D seen. Stack 42/38 mm."
+  },
+  {
+   "brand": "Adidas",
+   "model": "Adizero Adios Pro 5",
+   "type": "race",
+   "heel_to_toe_drop_mm": 4,
+   "widths": [
+    "standard"
+   ],
+   "midsole_foam_family": "other",
+   "list_price_usd": 274.95,
+   "weight_g_mens9": 170,
+   "carbon_plate": false,
+   "sources": [
+    "https://www.runningwarehouse.com/adidas_adizero_Adios_Pro_5/descpage-A5AAPM2.html"
+   ],
+   "notes": "Running Warehouse source. Lightstrike Pro with a PEBA top layer and an ATPU bottom layer, so 'other' (mixed). carbon_plate is false because the page says there are no rods or broad plate; it has a carbon-infused ENERGYRIM (U-shaped perimeter stiffener) instead. A rule that needs 'carbon-stiffened' should treat this shoe separately. Only D seen. Stack 38/34 mm."
+  },
+  {
+   "brand": "Adidas",
+   "model": "Adizero Boston 13",
+   "type": "daily",
+   "heel_to_toe_drop_mm": 7,
+   "widths": [
+    "standard"
+   ],
+   "midsole_foam_family": null,
+   "list_price_usd": 159.95,
+   "weight_g_mens9": 255,
+   "carbon_plate": false,
+   "sources": [
+    "https://www.runningwarehouse.com/adidas_adizero_Boston_13/descpage-ADB13MF.html"
+   ],
+   "notes": "Running Warehouse source. Lightstrike Pro top layer plus Lightstrike; the page states no polymer for either, so null. Energy Rods 2.0 are glass fiber, not carbon. Uptempo trainer labeled 'daily' by us. Only D seen. Stack 37/30 mm."
+  },
+  {
+   "brand": "Adidas",
+   "model": "Adizero Evo SL",
+   "type": "daily",
+   "heel_to_toe_drop_mm": 7,
+   "widths": [
+    "standard"
+   ],
+   "midsole_foam_family": null,
+   "list_price_usd": 150.0,
+   "weight_g_mens9": 230,
+   "carbon_plate": false,
+   "sources": [
+    "https://www.runningwarehouse.com/adidas_adizero_Evo_SL/descpage-A1AESM0.html",
+    "https://www.runningwarehouse.com/catpage-MRSADIDAS.html"
+   ],
+   "notes": "Running Warehouse source. $150.00 regular price from the category page (product page shows clearance $119.88). Lightstrike Pro (non-compression molded), polymer not stated. Nylon midfoot shank, no plate. Only D seen. Stack 37/30 mm."
+  },
+  {
+   "brand": "Adidas",
+   "model": "Supernova Rise 3",
+   "type": "daily",
+   "heel_to_toe_drop_mm": 8,
+   "widths": [
+    "standard"
+   ],
+   "midsole_foam_family": null,
+   "list_price_usd": 139.95,
+   "weight_g_mens9": 264,
+   "carbon_plate": false,
+   "sources": [
+    "https://www.runningwarehouse.com/adidas_Supernova_Rise_3/descpage-A3SNRM2.html"
+   ],
+   "notes": "Running Warehouse source. Dreamstrike+ superfoam, composition not stated. Sculpted support rod design, no plate. Only D seen. Stack 36/28 mm."
+  }
+ ],
+ "brand_check": "2026-11-28: drop, widths, price, weight and foam compared with each brand's own US product page for the 21 shoes used. Drop matched for all shoes that state it; widths corrected for 4 shoes. Weights stay as Running Warehouse lists them for a men's US 9, one consistent scale; brand pages state weights for different or unstated sizes."
+}

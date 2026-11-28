@@ -1,0 +1,6054 @@
+{
+ "shoes": [
+  "Brooks Ghost 18",
+  "Brooks Glycerin 23",
+  "Brooks Adrenaline GTS 26",
+  "Brooks Hyperion Elite 6",
+  "HOKA Clifton 11",
+  "HOKA Bondi 9",
+  "HOKA Arahi 9",
+  "HOKA Rocket X 3",
+  "ASICS Novablast 6",
+  "ASICS METASPEED Sky Tokyo",
+  "Nike Vomero 18",
+  "Nike Vaporfly 4",
+  "New Balance 1080 v15",
+  "New Balance SuperComp Elite v6",
+  "Saucony Ride 19",
+  "Saucony Triumph 24",
+  "Saucony Hurricane 26",
+  "Saucony Endorphin Pro 5",
+  "Altra Torin 9",
+  "Altra Vanish Carbon 3",
+  "Adidas Adizero Adios Pro 5"
+ ],
+ "questions": [
+  {
+   "qid": "k1-000",
+   "k": 1,
+   "rule_ids": [
+    "budget_150"
+   ],
+   "conditions": [
+    "My budget is at most $150."
+   ],
+   "finding_ids": [],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Saucony Ride 19"
+   ],
+   "pool_size": 15
+  },
+  {
+   "qid": "k1-001",
+   "k": 1,
+   "rule_ids": [
+    "light_290"
+   ],
+   "conditions": [
+    "I want a light shoe, under 290 g in a men's US 9."
+   ],
+   "finding_ids": [],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Hyperion Elite 6",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "HOKA Rocket X 3",
+    "ASICS Novablast 6",
+    "ASICS METASPEED Sky Tokyo",
+    "Nike Vaporfly 4",
+    "New Balance 1080 v15",
+    "New Balance SuperComp Elite v6",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Hurricane 26",
+    "Saucony Endorphin Pro 5",
+    "Altra Torin 9",
+    "Altra Vanish Carbon 3",
+    "Adidas Adizero Adios Pro 5"
+   ],
+   "pool_size": 15
+  },
+  {
+   "qid": "k1-002",
+   "k": 1,
+   "rule_ids": [
+    "light_320"
+   ],
+   "conditions": [
+    "I want a light shoe, under 320 g in a men's US 9."
+   ],
+   "finding_ids": [],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Glycerin 23",
+    "Brooks Adrenaline GTS 26",
+    "Brooks Hyperion Elite 6",
+    "HOKA Clifton 11",
+    "HOKA Bondi 9",
+    "HOKA Arahi 9",
+    "HOKA Rocket X 3",
+    "ASICS Novablast 6",
+    "ASICS METASPEED Sky Tokyo",
+    "Nike Vomero 18",
+    "Nike Vaporfly 4",
+    "New Balance 1080 v15",
+    "New Balance SuperComp Elite v6",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Hurricane 26",
+    "Saucony Endorphin Pro 5",
+    "Altra Torin 9",
+    "Altra Vanish Carbon 3",
+    "Adidas Adizero Adios Pro 5"
+   ],
+   "pool_size": 15
+  },
+  {
+   "qid": "k1-003",
+   "k": 1,
+   "rule_ids": [
+    "budget_200"
+   ],
+   "conditions": [
+    "My budget is at most $200."
+   ],
+   "finding_ids": [],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Glycerin 23",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Bondi 9",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "New Balance 1080 v15",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Hurricane 26",
+    "Altra Torin 9"
+   ],
+   "pool_size": 15
+  },
+  {
+   "qid": "k1-004",
+   "k": 1,
+   "rule_ids": [
+    "light_275"
+   ],
+   "conditions": [
+    "I want a light shoe, under 275 g in a men's US 9."
+   ],
+   "finding_ids": [],
+   "valid_answers": [
+    "Brooks Hyperion Elite 6",
+    "HOKA Clifton 11",
+    "HOKA Rocket X 3",
+    "ASICS Novablast 6",
+    "ASICS METASPEED Sky Tokyo",
+    "Nike Vaporfly 4",
+    "New Balance 1080 v15",
+    "New Balance SuperComp Elite v6",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Hurricane 26",
+    "Saucony Endorphin Pro 5",
+    "Altra Torin 9",
+    "Altra Vanish Carbon 3",
+    "Adidas Adizero Adios Pro 5"
+   ],
+   "pool_size": 15
+  },
+  {
+   "qid": "k1-005",
+   "k": 1,
+   "rule_ids": [
+    "budget_160"
+   ],
+   "conditions": [
+    "My budget is at most $160."
+   ],
+   "finding_ids": [],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "Saucony Ride 19",
+    "Altra Torin 9"
+   ],
+   "pool_size": 15
+  },
+  {
+   "qid": "k1-006",
+   "k": 1,
+   "rule_ids": [
+    "light_305"
+   ],
+   "conditions": [
+    "I want a light shoe, under 305 g in a men's US 9."
+   ],
+   "finding_ids": [],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Adrenaline GTS 26",
+    "Brooks Hyperion Elite 6",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "HOKA Rocket X 3",
+    "ASICS Novablast 6",
+    "ASICS METASPEED Sky Tokyo",
+    "Nike Vomero 18",
+    "Nike Vaporfly 4",
+    "New Balance 1080 v15",
+    "New Balance SuperComp Elite v6",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Hurricane 26",
+    "Saucony Endorphin Pro 5",
+    "Altra Torin 9",
+    "Altra Vanish Carbon 3",
+    "Adidas Adizero Adios Pro 5"
+   ],
+   "pool_size": 15
+  },
+  {
+   "qid": "k1-007",
+   "k": 1,
+   "rule_ids": [
+    "light_245"
+   ],
+   "conditions": [
+    "I want a light shoe, under 245 g in a men's US 9."
+   ],
+   "finding_ids": [],
+   "valid_answers": [
+    "Brooks Hyperion Elite 6",
+    "HOKA Rocket X 3",
+    "ASICS METASPEED Sky Tokyo",
+    "Nike Vaporfly 4",
+    "New Balance SuperComp Elite v6",
+    "Saucony Triumph 24",
+    "Saucony Endorphin Pro 5",
+    "Altra Vanish Carbon 3",
+    "Adidas Adizero Adios Pro 5"
+   ],
+   "pool_size": 15
+  },
+  {
+   "qid": "k1-008",
+   "k": 1,
+   "rule_ids": [
+    "light_230"
+   ],
+   "conditions": [
+    "I want a light shoe, under 230 g in a men's US 9."
+   ],
+   "finding_ids": [],
+   "valid_answers": [
+    "Brooks Hyperion Elite 6",
+    "HOKA Rocket X 3",
+    "ASICS METASPEED Sky Tokyo",
+    "Nike Vaporfly 4",
+    "New Balance SuperComp Elite v6",
+    "Saucony Endorphin Pro 5",
+    "Adidas Adizero Adios Pro 5"
+   ],
+   "pool_size": 15
+  },
+  {
+   "qid": "k1-009",
+   "k": 1,
+   "rule_ids": [
+    "wide_feet"
+   ],
+   "conditions": [
+    "My feet are wide."
+   ],
+   "finding_ids": [
+    "RS.L2.FitMorph.1.2.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Glycerin 23",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Bondi 9",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "New Balance 1080 v15",
+    "New Balance SuperComp Elite v6",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Hurricane 26",
+    "Altra Torin 9"
+   ],
+   "pool_size": 15
+  },
+  {
+   "qid": "k1-010",
+   "k": 1,
+   "rule_ids": [
+    "regular_runner"
+   ],
+   "conditions": [
+    "I run regularly, several times a week."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Glycerin 23",
+    "Brooks Adrenaline GTS 26",
+    "Brooks Hyperion Elite 6",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "HOKA Rocket X 3",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "New Balance SuperComp Elite v6",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Endorphin Pro 5"
+   ],
+   "pool_size": 15
+  },
+  {
+   "qid": "k1-011",
+   "k": 1,
+   "rule_ids": [
+    "light_260"
+   ],
+   "conditions": [
+    "I want a light shoe, under 260 g in a men's US 9."
+   ],
+   "finding_ids": [],
+   "valid_answers": [
+    "Brooks Hyperion Elite 6",
+    "HOKA Rocket X 3",
+    "ASICS Novablast 6",
+    "ASICS METASPEED Sky Tokyo",
+    "Nike Vaporfly 4",
+    "New Balance 1080 v15",
+    "New Balance SuperComp Elite v6",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Endorphin Pro 5",
+    "Altra Vanish Carbon 3",
+    "Adidas Adizero Adios Pro 5"
+   ],
+   "pool_size": 15
+  },
+  {
+   "qid": "k1-012",
+   "k": 1,
+   "rule_ids": [
+    "budget_180"
+   ],
+   "conditions": [
+    "My budget is at most $180."
+   ],
+   "finding_ids": [],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Glycerin 23",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Bondi 9",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "New Balance 1080 v15",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Hurricane 26",
+    "Altra Torin 9"
+   ],
+   "pool_size": 15
+  },
+  {
+   "qid": "k1-013",
+   "k": 1,
+   "rule_ids": [
+    "lasting_economy"
+   ],
+   "conditions": [
+    "I log high mileage and want the shoe to keep its efficiency past 450 km."
+   ],
+   "finding_ids": [
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Glycerin 23",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Bondi 9",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "ASICS METASPEED Sky Tokyo",
+    "Nike Vomero 18",
+    "New Balance 1080 v15",
+    "New Balance SuperComp Elite v6",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Hurricane 26",
+    "Saucony Endorphin Pro 5",
+    "Altra Torin 9",
+    "Adidas Adizero Adios Pro 5"
+   ],
+   "pool_size": 15
+  },
+  {
+   "qid": "k1-014",
+   "k": 1,
+   "rule_ids": [
+    "budget_170"
+   ],
+   "conditions": [
+    "My budget is at most $170."
+   ],
+   "finding_ids": [],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "New Balance 1080 v15",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Hurricane 26",
+    "Altra Torin 9"
+   ],
+   "pool_size": 15
+  },
+  {
+   "qid": "k2-000",
+   "k": 2,
+   "rule_ids": [
+    "budget_200",
+    "light_305"
+   ],
+   "conditions": [
+    "My budget is at most $200.",
+    "I want a light shoe, under 305 g in a men's US 9."
+   ],
+   "finding_ids": [],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "New Balance 1080 v15",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Hurricane 26",
+    "Altra Torin 9"
+   ],
+   "pool_size": 67
+  },
+  {
+   "qid": "k2-001",
+   "k": 2,
+   "rule_ids": [
+    "regular_runner",
+    "wide_feet"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My feet are wide."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L2.FitMorph.1.2.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Glycerin 23",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "New Balance SuperComp Elite v6",
+    "Saucony Ride 19",
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 67
+  },
+  {
+   "qid": "k2-002",
+   "k": 2,
+   "rule_ids": [
+    "budget_150",
+    "light_320"
+   ],
+   "conditions": [
+    "My budget is at most $150.",
+    "I want a light shoe, under 320 g in a men's US 9."
+   ],
+   "finding_ids": [],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Saucony Ride 19"
+   ],
+   "pool_size": 67
+  },
+  {
+   "qid": "k2-003",
+   "k": 2,
+   "rule_ids": [
+    "lasting_economy",
+    "budget_200"
+   ],
+   "conditions": [
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $200."
+   ],
+   "finding_ids": [
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Glycerin 23",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Bondi 9",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "New Balance 1080 v15",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Hurricane 26",
+    "Altra Torin 9"
+   ],
+   "pool_size": 67
+  },
+  {
+   "qid": "k2-004",
+   "k": 2,
+   "rule_ids": [
+    "budget_150",
+    "light_290"
+   ],
+   "conditions": [
+    "My budget is at most $150.",
+    "I want a light shoe, under 290 g in a men's US 9."
+   ],
+   "finding_ids": [],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Saucony Ride 19"
+   ],
+   "pool_size": 67
+  },
+  {
+   "qid": "k2-005",
+   "k": 2,
+   "rule_ids": [
+    "budget_200",
+    "light_260"
+   ],
+   "conditions": [
+    "My budget is at most $200.",
+    "I want a light shoe, under 260 g in a men's US 9."
+   ],
+   "finding_ids": [],
+   "valid_answers": [
+    "ASICS Novablast 6",
+    "New Balance 1080 v15",
+    "Saucony Ride 19",
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 67
+  },
+  {
+   "qid": "k2-006",
+   "k": 2,
+   "rule_ids": [
+    "lasting_economy",
+    "budget_160"
+   ],
+   "conditions": [
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $160."
+   ],
+   "finding_ids": [
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "Saucony Ride 19",
+    "Altra Torin 9"
+   ],
+   "pool_size": 67
+  },
+  {
+   "qid": "k2-007",
+   "k": 2,
+   "rule_ids": [
+    "lasting_economy",
+    "light_320"
+   ],
+   "conditions": [
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "I want a light shoe, under 320 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Glycerin 23",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Bondi 9",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "ASICS METASPEED Sky Tokyo",
+    "Nike Vomero 18",
+    "New Balance 1080 v15",
+    "New Balance SuperComp Elite v6",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Hurricane 26",
+    "Saucony Endorphin Pro 5",
+    "Altra Torin 9",
+    "Adidas Adizero Adios Pro 5"
+   ],
+   "pool_size": 67
+  },
+  {
+   "qid": "k2-008",
+   "k": 2,
+   "rule_ids": [
+    "wide_feet",
+    "budget_160"
+   ],
+   "conditions": [
+    "My feet are wide.",
+    "My budget is at most $160."
+   ],
+   "finding_ids": [
+    "RS.L2.FitMorph.1.2.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "Saucony Ride 19",
+    "Altra Torin 9"
+   ],
+   "pool_size": 67
+  },
+  {
+   "qid": "k2-009",
+   "k": 2,
+   "rule_ids": [
+    "budget_160",
+    "light_320"
+   ],
+   "conditions": [
+    "My budget is at most $160.",
+    "I want a light shoe, under 320 g in a men's US 9."
+   ],
+   "finding_ids": [],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "Saucony Ride 19",
+    "Altra Torin 9"
+   ],
+   "pool_size": 67
+  },
+  {
+   "qid": "k2-010",
+   "k": 2,
+   "rule_ids": [
+    "wide_feet",
+    "light_290"
+   ],
+   "conditions": [
+    "My feet are wide.",
+    "I want a light shoe, under 290 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L2.FitMorph.1.2.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "New Balance 1080 v15",
+    "New Balance SuperComp Elite v6",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Hurricane 26",
+    "Altra Torin 9"
+   ],
+   "pool_size": 67
+  },
+  {
+   "qid": "k2-011",
+   "k": 2,
+   "rule_ids": [
+    "budget_180",
+    "light_320"
+   ],
+   "conditions": [
+    "My budget is at most $180.",
+    "I want a light shoe, under 320 g in a men's US 9."
+   ],
+   "finding_ids": [],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Glycerin 23",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Bondi 9",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "New Balance 1080 v15",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Hurricane 26",
+    "Altra Torin 9"
+   ],
+   "pool_size": 67
+  },
+  {
+   "qid": "k2-012",
+   "k": 2,
+   "rule_ids": [
+    "lasting_economy",
+    "light_230"
+   ],
+   "conditions": [
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "I want a light shoe, under 230 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "ASICS METASPEED Sky Tokyo",
+    "New Balance SuperComp Elite v6",
+    "Saucony Endorphin Pro 5",
+    "Adidas Adizero Adios Pro 5"
+   ],
+   "pool_size": 67
+  },
+  {
+   "qid": "k2-013",
+   "k": 2,
+   "rule_ids": [
+    "budget_200",
+    "light_275"
+   ],
+   "conditions": [
+    "My budget is at most $200.",
+    "I want a light shoe, under 275 g in a men's US 9."
+   ],
+   "finding_ids": [],
+   "valid_answers": [
+    "HOKA Clifton 11",
+    "ASICS Novablast 6",
+    "New Balance 1080 v15",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Hurricane 26",
+    "Altra Torin 9"
+   ],
+   "pool_size": 67
+  },
+  {
+   "qid": "k2-014",
+   "k": 2,
+   "rule_ids": [
+    "regular_runner",
+    "budget_170"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My budget is at most $170."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "Saucony Ride 19",
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 67
+  },
+  {
+   "qid": "k2-015",
+   "k": 2,
+   "rule_ids": [
+    "budget_150",
+    "light_260"
+   ],
+   "conditions": [
+    "My budget is at most $150.",
+    "I want a light shoe, under 260 g in a men's US 9."
+   ],
+   "finding_ids": [],
+   "valid_answers": [
+    "Saucony Ride 19"
+   ],
+   "pool_size": 67
+  },
+  {
+   "qid": "k2-016",
+   "k": 2,
+   "rule_ids": [
+    "wide_feet",
+    "light_230"
+   ],
+   "conditions": [
+    "My feet are wide.",
+    "I want a light shoe, under 230 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L2.FitMorph.1.2.RD.1"
+   ],
+   "valid_answers": [
+    "New Balance SuperComp Elite v6"
+   ],
+   "pool_size": 67
+  },
+  {
+   "qid": "k2-017",
+   "k": 2,
+   "rule_ids": [
+    "budget_160",
+    "light_290"
+   ],
+   "conditions": [
+    "My budget is at most $160.",
+    "I want a light shoe, under 290 g in a men's US 9."
+   ],
+   "finding_ids": [],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Saucony Ride 19",
+    "Altra Torin 9"
+   ],
+   "pool_size": 67
+  },
+  {
+   "qid": "k2-018",
+   "k": 2,
+   "rule_ids": [
+    "regular_runner",
+    "light_275"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "I want a light shoe, under 275 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Hyperion Elite 6",
+    "HOKA Clifton 11",
+    "HOKA Rocket X 3",
+    "ASICS Novablast 6",
+    "New Balance SuperComp Elite v6",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Endorphin Pro 5"
+   ],
+   "pool_size": 67
+  },
+  {
+   "qid": "k2-019",
+   "k": 2,
+   "rule_ids": [
+    "regular_runner",
+    "light_320"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "I want a light shoe, under 320 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Glycerin 23",
+    "Brooks Adrenaline GTS 26",
+    "Brooks Hyperion Elite 6",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "HOKA Rocket X 3",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "New Balance SuperComp Elite v6",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Endorphin Pro 5"
+   ],
+   "pool_size": 67
+  },
+  {
+   "qid": "k2-020",
+   "k": 2,
+   "rule_ids": [
+    "lasting_economy",
+    "budget_170"
+   ],
+   "conditions": [
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $170."
+   ],
+   "finding_ids": [
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "New Balance 1080 v15",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Hurricane 26",
+    "Altra Torin 9"
+   ],
+   "pool_size": 67
+  },
+  {
+   "qid": "k2-021",
+   "k": 2,
+   "rule_ids": [
+    "wide_feet",
+    "light_245"
+   ],
+   "conditions": [
+    "My feet are wide.",
+    "I want a light shoe, under 245 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L2.FitMorph.1.2.RD.1"
+   ],
+   "valid_answers": [
+    "New Balance SuperComp Elite v6",
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 67
+  },
+  {
+   "qid": "k2-022",
+   "k": 2,
+   "rule_ids": [
+    "wide_feet",
+    "budget_150"
+   ],
+   "conditions": [
+    "My feet are wide.",
+    "My budget is at most $150."
+   ],
+   "finding_ids": [
+    "RS.L2.FitMorph.1.2.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Saucony Ride 19"
+   ],
+   "pool_size": 67
+  },
+  {
+   "qid": "k2-023",
+   "k": 2,
+   "rule_ids": [
+    "lasting_economy",
+    "light_245"
+   ],
+   "conditions": [
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "I want a light shoe, under 245 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "ASICS METASPEED Sky Tokyo",
+    "New Balance SuperComp Elite v6",
+    "Saucony Triumph 24",
+    "Saucony Endorphin Pro 5",
+    "Adidas Adizero Adios Pro 5"
+   ],
+   "pool_size": 67
+  },
+  {
+   "qid": "k2-024",
+   "k": 2,
+   "rule_ids": [
+    "budget_170",
+    "light_245"
+   ],
+   "conditions": [
+    "My budget is at most $170.",
+    "I want a light shoe, under 245 g in a men's US 9."
+   ],
+   "finding_ids": [],
+   "valid_answers": [
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 67
+  },
+  {
+   "qid": "k2-025",
+   "k": 2,
+   "rule_ids": [
+    "regular_runner",
+    "lasting_economy"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Glycerin 23",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "New Balance SuperComp Elite v6",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Endorphin Pro 5"
+   ],
+   "pool_size": 67
+  },
+  {
+   "qid": "k2-026",
+   "k": 2,
+   "rule_ids": [
+    "budget_150",
+    "light_305"
+   ],
+   "conditions": [
+    "My budget is at most $150.",
+    "I want a light shoe, under 305 g in a men's US 9."
+   ],
+   "finding_ids": [],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Saucony Ride 19"
+   ],
+   "pool_size": 67
+  },
+  {
+   "qid": "k2-027",
+   "k": 2,
+   "rule_ids": [
+    "budget_160",
+    "light_275"
+   ],
+   "conditions": [
+    "My budget is at most $160.",
+    "I want a light shoe, under 275 g in a men's US 9."
+   ],
+   "finding_ids": [],
+   "valid_answers": [
+    "HOKA Clifton 11",
+    "ASICS Novablast 6",
+    "Saucony Ride 19",
+    "Altra Torin 9"
+   ],
+   "pool_size": 67
+  },
+  {
+   "qid": "k2-028",
+   "k": 2,
+   "rule_ids": [
+    "wide_feet",
+    "light_260"
+   ],
+   "conditions": [
+    "My feet are wide.",
+    "I want a light shoe, under 260 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L2.FitMorph.1.2.RD.1"
+   ],
+   "valid_answers": [
+    "ASICS Novablast 6",
+    "New Balance 1080 v15",
+    "New Balance SuperComp Elite v6",
+    "Saucony Ride 19",
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 67
+  },
+  {
+   "qid": "k2-029",
+   "k": 2,
+   "rule_ids": [
+    "wide_feet",
+    "budget_170"
+   ],
+   "conditions": [
+    "My feet are wide.",
+    "My budget is at most $170."
+   ],
+   "finding_ids": [
+    "RS.L2.FitMorph.1.2.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "New Balance 1080 v15",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Hurricane 26",
+    "Altra Torin 9"
+   ],
+   "pool_size": 67
+  },
+  {
+   "qid": "k2-030",
+   "k": 2,
+   "rule_ids": [
+    "budget_160",
+    "light_305"
+   ],
+   "conditions": [
+    "My budget is at most $160.",
+    "I want a light shoe, under 305 g in a men's US 9."
+   ],
+   "finding_ids": [],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "Saucony Ride 19",
+    "Altra Torin 9"
+   ],
+   "pool_size": 67
+  },
+  {
+   "qid": "k2-031",
+   "k": 2,
+   "rule_ids": [
+    "wide_feet",
+    "light_275"
+   ],
+   "conditions": [
+    "My feet are wide.",
+    "I want a light shoe, under 275 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L2.FitMorph.1.2.RD.1"
+   ],
+   "valid_answers": [
+    "HOKA Clifton 11",
+    "ASICS Novablast 6",
+    "New Balance 1080 v15",
+    "New Balance SuperComp Elite v6",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Hurricane 26",
+    "Altra Torin 9"
+   ],
+   "pool_size": 67
+  },
+  {
+   "qid": "k2-032",
+   "k": 2,
+   "rule_ids": [
+    "regular_runner",
+    "light_305"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "I want a light shoe, under 305 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Adrenaline GTS 26",
+    "Brooks Hyperion Elite 6",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "HOKA Rocket X 3",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "New Balance SuperComp Elite v6",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Endorphin Pro 5"
+   ],
+   "pool_size": 67
+  },
+  {
+   "qid": "k2-033",
+   "k": 2,
+   "rule_ids": [
+    "regular_runner",
+    "budget_200"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My budget is at most $200."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Glycerin 23",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "Saucony Ride 19",
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 67
+  },
+  {
+   "qid": "k2-034",
+   "k": 2,
+   "rule_ids": [
+    "regular_runner",
+    "light_290"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "I want a light shoe, under 290 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Hyperion Elite 6",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "HOKA Rocket X 3",
+    "ASICS Novablast 6",
+    "New Balance SuperComp Elite v6",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Endorphin Pro 5"
+   ],
+   "pool_size": 67
+  },
+  {
+   "qid": "k2-035",
+   "k": 2,
+   "rule_ids": [
+    "budget_160",
+    "light_260"
+   ],
+   "conditions": [
+    "My budget is at most $160.",
+    "I want a light shoe, under 260 g in a men's US 9."
+   ],
+   "finding_ids": [],
+   "valid_answers": [
+    "ASICS Novablast 6",
+    "Saucony Ride 19"
+   ],
+   "pool_size": 67
+  },
+  {
+   "qid": "k2-036",
+   "k": 2,
+   "rule_ids": [
+    "wide_feet",
+    "budget_200"
+   ],
+   "conditions": [
+    "My feet are wide.",
+    "My budget is at most $200."
+   ],
+   "finding_ids": [
+    "RS.L2.FitMorph.1.2.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Glycerin 23",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Bondi 9",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "New Balance 1080 v15",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Hurricane 26",
+    "Altra Torin 9"
+   ],
+   "pool_size": 67
+  },
+  {
+   "qid": "k2-037",
+   "k": 2,
+   "rule_ids": [
+    "budget_170",
+    "light_260"
+   ],
+   "conditions": [
+    "My budget is at most $170.",
+    "I want a light shoe, under 260 g in a men's US 9."
+   ],
+   "finding_ids": [],
+   "valid_answers": [
+    "ASICS Novablast 6",
+    "New Balance 1080 v15",
+    "Saucony Ride 19",
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 67
+  },
+  {
+   "qid": "k2-038",
+   "k": 2,
+   "rule_ids": [
+    "budget_180",
+    "light_260"
+   ],
+   "conditions": [
+    "My budget is at most $180.",
+    "I want a light shoe, under 260 g in a men's US 9."
+   ],
+   "finding_ids": [],
+   "valid_answers": [
+    "ASICS Novablast 6",
+    "New Balance 1080 v15",
+    "Saucony Ride 19",
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 67
+  },
+  {
+   "qid": "k2-039",
+   "k": 2,
+   "rule_ids": [
+    "lasting_economy",
+    "light_260"
+   ],
+   "conditions": [
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "I want a light shoe, under 260 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "ASICS Novablast 6",
+    "ASICS METASPEED Sky Tokyo",
+    "New Balance 1080 v15",
+    "New Balance SuperComp Elite v6",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Endorphin Pro 5",
+    "Adidas Adizero Adios Pro 5"
+   ],
+   "pool_size": 67
+  },
+  {
+   "qid": "k2-040",
+   "k": 2,
+   "rule_ids": [
+    "regular_runner",
+    "light_260"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "I want a light shoe, under 260 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Hyperion Elite 6",
+    "HOKA Rocket X 3",
+    "ASICS Novablast 6",
+    "New Balance SuperComp Elite v6",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Endorphin Pro 5"
+   ],
+   "pool_size": 67
+  },
+  {
+   "qid": "k2-041",
+   "k": 2,
+   "rule_ids": [
+    "wide_feet",
+    "light_320"
+   ],
+   "conditions": [
+    "My feet are wide.",
+    "I want a light shoe, under 320 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L2.FitMorph.1.2.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Glycerin 23",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Bondi 9",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "New Balance 1080 v15",
+    "New Balance SuperComp Elite v6",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Hurricane 26",
+    "Altra Torin 9"
+   ],
+   "pool_size": 67
+  },
+  {
+   "qid": "k2-042",
+   "k": 2,
+   "rule_ids": [
+    "wide_feet",
+    "budget_180"
+   ],
+   "conditions": [
+    "My feet are wide.",
+    "My budget is at most $180."
+   ],
+   "finding_ids": [
+    "RS.L2.FitMorph.1.2.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Glycerin 23",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Bondi 9",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "New Balance 1080 v15",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Hurricane 26",
+    "Altra Torin 9"
+   ],
+   "pool_size": 67
+  },
+  {
+   "qid": "k2-043",
+   "k": 2,
+   "rule_ids": [
+    "budget_200",
+    "light_290"
+   ],
+   "conditions": [
+    "My budget is at most $200.",
+    "I want a light shoe, under 290 g in a men's US 9."
+   ],
+   "finding_ids": [],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "New Balance 1080 v15",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Hurricane 26",
+    "Altra Torin 9"
+   ],
+   "pool_size": 67
+  },
+  {
+   "qid": "k2-044",
+   "k": 2,
+   "rule_ids": [
+    "budget_200",
+    "light_245"
+   ],
+   "conditions": [
+    "My budget is at most $200.",
+    "I want a light shoe, under 245 g in a men's US 9."
+   ],
+   "finding_ids": [],
+   "valid_answers": [
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 67
+  },
+  {
+   "qid": "k2-045",
+   "k": 2,
+   "rule_ids": [
+    "regular_runner",
+    "budget_150"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My budget is at most $150."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Saucony Ride 19"
+   ],
+   "pool_size": 67
+  },
+  {
+   "qid": "k2-046",
+   "k": 2,
+   "rule_ids": [
+    "budget_200",
+    "light_320"
+   ],
+   "conditions": [
+    "My budget is at most $200.",
+    "I want a light shoe, under 320 g in a men's US 9."
+   ],
+   "finding_ids": [],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Glycerin 23",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Bondi 9",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "New Balance 1080 v15",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Hurricane 26",
+    "Altra Torin 9"
+   ],
+   "pool_size": 67
+  },
+  {
+   "qid": "k2-047",
+   "k": 2,
+   "rule_ids": [
+    "budget_170",
+    "light_275"
+   ],
+   "conditions": [
+    "My budget is at most $170.",
+    "I want a light shoe, under 275 g in a men's US 9."
+   ],
+   "finding_ids": [],
+   "valid_answers": [
+    "HOKA Clifton 11",
+    "ASICS Novablast 6",
+    "New Balance 1080 v15",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Hurricane 26",
+    "Altra Torin 9"
+   ],
+   "pool_size": 67
+  },
+  {
+   "qid": "k2-048",
+   "k": 2,
+   "rule_ids": [
+    "wide_feet",
+    "light_305"
+   ],
+   "conditions": [
+    "My feet are wide.",
+    "I want a light shoe, under 305 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L2.FitMorph.1.2.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "New Balance 1080 v15",
+    "New Balance SuperComp Elite v6",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Hurricane 26",
+    "Altra Torin 9"
+   ],
+   "pool_size": 67
+  },
+  {
+   "qid": "k2-049",
+   "k": 2,
+   "rule_ids": [
+    "budget_180",
+    "light_290"
+   ],
+   "conditions": [
+    "My budget is at most $180.",
+    "I want a light shoe, under 290 g in a men's US 9."
+   ],
+   "finding_ids": [],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "New Balance 1080 v15",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Hurricane 26",
+    "Altra Torin 9"
+   ],
+   "pool_size": 67
+  },
+  {
+   "qid": "k2-050",
+   "k": 2,
+   "rule_ids": [
+    "budget_180",
+    "light_275"
+   ],
+   "conditions": [
+    "My budget is at most $180.",
+    "I want a light shoe, under 275 g in a men's US 9."
+   ],
+   "finding_ids": [],
+   "valid_answers": [
+    "HOKA Clifton 11",
+    "ASICS Novablast 6",
+    "New Balance 1080 v15",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Hurricane 26",
+    "Altra Torin 9"
+   ],
+   "pool_size": 67
+  },
+  {
+   "qid": "k2-051",
+   "k": 2,
+   "rule_ids": [
+    "budget_180",
+    "light_305"
+   ],
+   "conditions": [
+    "My budget is at most $180.",
+    "I want a light shoe, under 305 g in a men's US 9."
+   ],
+   "finding_ids": [],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "New Balance 1080 v15",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Hurricane 26",
+    "Altra Torin 9"
+   ],
+   "pool_size": 67
+  },
+  {
+   "qid": "k2-052",
+   "k": 2,
+   "rule_ids": [
+    "lasting_economy",
+    "light_305"
+   ],
+   "conditions": [
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "I want a light shoe, under 305 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "ASICS METASPEED Sky Tokyo",
+    "Nike Vomero 18",
+    "New Balance 1080 v15",
+    "New Balance SuperComp Elite v6",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Hurricane 26",
+    "Saucony Endorphin Pro 5",
+    "Altra Torin 9",
+    "Adidas Adizero Adios Pro 5"
+   ],
+   "pool_size": 67
+  },
+  {
+   "qid": "k2-053",
+   "k": 2,
+   "rule_ids": [
+    "budget_170",
+    "light_320"
+   ],
+   "conditions": [
+    "My budget is at most $170.",
+    "I want a light shoe, under 320 g in a men's US 9."
+   ],
+   "finding_ids": [],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "New Balance 1080 v15",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Hurricane 26",
+    "Altra Torin 9"
+   ],
+   "pool_size": 67
+  },
+  {
+   "qid": "k2-054",
+   "k": 2,
+   "rule_ids": [
+    "budget_150",
+    "light_275"
+   ],
+   "conditions": [
+    "My budget is at most $150.",
+    "I want a light shoe, under 275 g in a men's US 9."
+   ],
+   "finding_ids": [],
+   "valid_answers": [
+    "Saucony Ride 19"
+   ],
+   "pool_size": 67
+  },
+  {
+   "qid": "k2-055",
+   "k": 2,
+   "rule_ids": [
+    "wide_feet",
+    "lasting_economy"
+   ],
+   "conditions": [
+    "My feet are wide.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km."
+   ],
+   "finding_ids": [
+    "RS.L2.FitMorph.1.2.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Glycerin 23",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Bondi 9",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "New Balance 1080 v15",
+    "New Balance SuperComp Elite v6",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Hurricane 26",
+    "Altra Torin 9"
+   ],
+   "pool_size": 67
+  },
+  {
+   "qid": "k2-056",
+   "k": 2,
+   "rule_ids": [
+    "regular_runner",
+    "light_230"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "I want a light shoe, under 230 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Hyperion Elite 6",
+    "HOKA Rocket X 3",
+    "New Balance SuperComp Elite v6",
+    "Saucony Endorphin Pro 5"
+   ],
+   "pool_size": 67
+  },
+  {
+   "qid": "k2-057",
+   "k": 2,
+   "rule_ids": [
+    "lasting_economy",
+    "light_290"
+   ],
+   "conditions": [
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "I want a light shoe, under 290 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "ASICS METASPEED Sky Tokyo",
+    "New Balance 1080 v15",
+    "New Balance SuperComp Elite v6",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Hurricane 26",
+    "Saucony Endorphin Pro 5",
+    "Altra Torin 9",
+    "Adidas Adizero Adios Pro 5"
+   ],
+   "pool_size": 67
+  },
+  {
+   "qid": "k2-058",
+   "k": 2,
+   "rule_ids": [
+    "budget_170",
+    "light_290"
+   ],
+   "conditions": [
+    "My budget is at most $170.",
+    "I want a light shoe, under 290 g in a men's US 9."
+   ],
+   "finding_ids": [],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "New Balance 1080 v15",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Hurricane 26",
+    "Altra Torin 9"
+   ],
+   "pool_size": 67
+  },
+  {
+   "qid": "k2-059",
+   "k": 2,
+   "rule_ids": [
+    "regular_runner",
+    "budget_160"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My budget is at most $160."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "Saucony Ride 19"
+   ],
+   "pool_size": 67
+  },
+  {
+   "qid": "k3-000",
+   "k": 3,
+   "rule_ids": [
+    "regular_runner",
+    "budget_180",
+    "light_320"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My budget is at most $180.",
+    "I want a light shoe, under 320 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Glycerin 23",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "Saucony Ride 19",
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 121
+  },
+  {
+   "qid": "k3-001",
+   "k": 3,
+   "rule_ids": [
+    "wide_feet",
+    "lasting_economy",
+    "light_320"
+   ],
+   "conditions": [
+    "My feet are wide.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "I want a light shoe, under 320 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L2.FitMorph.1.2.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Glycerin 23",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Bondi 9",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "New Balance 1080 v15",
+    "New Balance SuperComp Elite v6",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Hurricane 26",
+    "Altra Torin 9"
+   ],
+   "pool_size": 121
+  },
+  {
+   "qid": "k3-002",
+   "k": 3,
+   "rule_ids": [
+    "regular_runner",
+    "budget_170",
+    "light_290"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My budget is at most $170.",
+    "I want a light shoe, under 290 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Saucony Ride 19",
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 121
+  },
+  {
+   "qid": "k3-003",
+   "k": 3,
+   "rule_ids": [
+    "wide_feet",
+    "budget_170",
+    "light_320"
+   ],
+   "conditions": [
+    "My feet are wide.",
+    "My budget is at most $170.",
+    "I want a light shoe, under 320 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L2.FitMorph.1.2.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "New Balance 1080 v15",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Hurricane 26",
+    "Altra Torin 9"
+   ],
+   "pool_size": 121
+  },
+  {
+   "qid": "k3-004",
+   "k": 3,
+   "rule_ids": [
+    "lasting_economy",
+    "budget_200",
+    "light_320"
+   ],
+   "conditions": [
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $200.",
+    "I want a light shoe, under 320 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Glycerin 23",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Bondi 9",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "New Balance 1080 v15",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Hurricane 26",
+    "Altra Torin 9"
+   ],
+   "pool_size": 121
+  },
+  {
+   "qid": "k3-005",
+   "k": 3,
+   "rule_ids": [
+    "wide_feet",
+    "budget_170",
+    "light_305"
+   ],
+   "conditions": [
+    "My feet are wide.",
+    "My budget is at most $170.",
+    "I want a light shoe, under 305 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L2.FitMorph.1.2.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "New Balance 1080 v15",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Hurricane 26",
+    "Altra Torin 9"
+   ],
+   "pool_size": 121
+  },
+  {
+   "qid": "k3-006",
+   "k": 3,
+   "rule_ids": [
+    "regular_runner",
+    "lasting_economy",
+    "budget_150"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $150."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Saucony Ride 19"
+   ],
+   "pool_size": 121
+  },
+  {
+   "qid": "k3-007",
+   "k": 3,
+   "rule_ids": [
+    "regular_runner",
+    "budget_160",
+    "light_305"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My budget is at most $160.",
+    "I want a light shoe, under 305 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "Saucony Ride 19"
+   ],
+   "pool_size": 121
+  },
+  {
+   "qid": "k3-008",
+   "k": 3,
+   "rule_ids": [
+    "wide_feet",
+    "budget_200",
+    "light_245"
+   ],
+   "conditions": [
+    "My feet are wide.",
+    "My budget is at most $200.",
+    "I want a light shoe, under 245 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L2.FitMorph.1.2.RD.1"
+   ],
+   "valid_answers": [
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 121
+  },
+  {
+   "qid": "k3-009",
+   "k": 3,
+   "rule_ids": [
+    "regular_runner",
+    "wide_feet",
+    "budget_170"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My feet are wide.",
+    "My budget is at most $170."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L2.FitMorph.1.2.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "Saucony Ride 19",
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 121
+  },
+  {
+   "qid": "k3-010",
+   "k": 3,
+   "rule_ids": [
+    "lasting_economy",
+    "budget_150",
+    "light_260"
+   ],
+   "conditions": [
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $150.",
+    "I want a light shoe, under 260 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Saucony Ride 19"
+   ],
+   "pool_size": 121
+  },
+  {
+   "qid": "k3-011",
+   "k": 3,
+   "rule_ids": [
+    "regular_runner",
+    "wide_feet",
+    "light_230"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My feet are wide.",
+    "I want a light shoe, under 230 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L2.FitMorph.1.2.RD.1"
+   ],
+   "valid_answers": [
+    "New Balance SuperComp Elite v6"
+   ],
+   "pool_size": 121
+  },
+  {
+   "qid": "k3-012",
+   "k": 3,
+   "rule_ids": [
+    "regular_runner",
+    "budget_150",
+    "light_305"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My budget is at most $150.",
+    "I want a light shoe, under 305 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Saucony Ride 19"
+   ],
+   "pool_size": 121
+  },
+  {
+   "qid": "k3-013",
+   "k": 3,
+   "rule_ids": [
+    "lasting_economy",
+    "budget_170",
+    "light_320"
+   ],
+   "conditions": [
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $170.",
+    "I want a light shoe, under 320 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "New Balance 1080 v15",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Hurricane 26",
+    "Altra Torin 9"
+   ],
+   "pool_size": 121
+  },
+  {
+   "qid": "k3-014",
+   "k": 3,
+   "rule_ids": [
+    "regular_runner",
+    "budget_160",
+    "light_290"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My budget is at most $160.",
+    "I want a light shoe, under 290 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Saucony Ride 19"
+   ],
+   "pool_size": 121
+  },
+  {
+   "qid": "k3-015",
+   "k": 3,
+   "rule_ids": [
+    "regular_runner",
+    "budget_150",
+    "light_260"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My budget is at most $150.",
+    "I want a light shoe, under 260 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1"
+   ],
+   "valid_answers": [
+    "Saucony Ride 19"
+   ],
+   "pool_size": 121
+  },
+  {
+   "qid": "k3-016",
+   "k": 3,
+   "rule_ids": [
+    "wide_feet",
+    "budget_180",
+    "light_320"
+   ],
+   "conditions": [
+    "My feet are wide.",
+    "My budget is at most $180.",
+    "I want a light shoe, under 320 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L2.FitMorph.1.2.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Glycerin 23",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Bondi 9",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "New Balance 1080 v15",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Hurricane 26",
+    "Altra Torin 9"
+   ],
+   "pool_size": 121
+  },
+  {
+   "qid": "k3-017",
+   "k": 3,
+   "rule_ids": [
+    "regular_runner",
+    "budget_150",
+    "light_320"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My budget is at most $150.",
+    "I want a light shoe, under 320 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Saucony Ride 19"
+   ],
+   "pool_size": 121
+  },
+  {
+   "qid": "k3-018",
+   "k": 3,
+   "rule_ids": [
+    "regular_runner",
+    "wide_feet",
+    "light_320"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My feet are wide.",
+    "I want a light shoe, under 320 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L2.FitMorph.1.2.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Glycerin 23",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "New Balance SuperComp Elite v6",
+    "Saucony Ride 19",
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 121
+  },
+  {
+   "qid": "k3-019",
+   "k": 3,
+   "rule_ids": [
+    "wide_feet",
+    "lasting_economy",
+    "budget_160"
+   ],
+   "conditions": [
+    "My feet are wide.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $160."
+   ],
+   "finding_ids": [
+    "RS.L2.FitMorph.1.2.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "Saucony Ride 19",
+    "Altra Torin 9"
+   ],
+   "pool_size": 121
+  },
+  {
+   "qid": "k3-020",
+   "k": 3,
+   "rule_ids": [
+    "regular_runner",
+    "budget_180",
+    "light_245"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My budget is at most $180.",
+    "I want a light shoe, under 245 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1"
+   ],
+   "valid_answers": [
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 121
+  },
+  {
+   "qid": "k3-021",
+   "k": 3,
+   "rule_ids": [
+    "regular_runner",
+    "wide_feet",
+    "budget_150"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My feet are wide.",
+    "My budget is at most $150."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L2.FitMorph.1.2.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Saucony Ride 19"
+   ],
+   "pool_size": 121
+  },
+  {
+   "qid": "k3-022",
+   "k": 3,
+   "rule_ids": [
+    "lasting_economy",
+    "budget_200",
+    "light_305"
+   ],
+   "conditions": [
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $200.",
+    "I want a light shoe, under 305 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "New Balance 1080 v15",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Hurricane 26",
+    "Altra Torin 9"
+   ],
+   "pool_size": 121
+  },
+  {
+   "qid": "k3-023",
+   "k": 3,
+   "rule_ids": [
+    "regular_runner",
+    "lasting_economy",
+    "light_260"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "I want a light shoe, under 260 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "ASICS Novablast 6",
+    "New Balance SuperComp Elite v6",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Endorphin Pro 5"
+   ],
+   "pool_size": 121
+  },
+  {
+   "qid": "k3-024",
+   "k": 3,
+   "rule_ids": [
+    "regular_runner",
+    "budget_160",
+    "light_260"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My budget is at most $160.",
+    "I want a light shoe, under 260 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1"
+   ],
+   "valid_answers": [
+    "ASICS Novablast 6",
+    "Saucony Ride 19"
+   ],
+   "pool_size": 121
+  },
+  {
+   "qid": "k3-025",
+   "k": 3,
+   "rule_ids": [
+    "wide_feet",
+    "budget_160",
+    "light_290"
+   ],
+   "conditions": [
+    "My feet are wide.",
+    "My budget is at most $160.",
+    "I want a light shoe, under 290 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L2.FitMorph.1.2.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Saucony Ride 19",
+    "Altra Torin 9"
+   ],
+   "pool_size": 121
+  },
+  {
+   "qid": "k3-026",
+   "k": 3,
+   "rule_ids": [
+    "wide_feet",
+    "budget_150",
+    "light_290"
+   ],
+   "conditions": [
+    "My feet are wide.",
+    "My budget is at most $150.",
+    "I want a light shoe, under 290 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L2.FitMorph.1.2.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Saucony Ride 19"
+   ],
+   "pool_size": 121
+  },
+  {
+   "qid": "k3-027",
+   "k": 3,
+   "rule_ids": [
+    "regular_runner",
+    "wide_feet",
+    "budget_180"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My feet are wide.",
+    "My budget is at most $180."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L2.FitMorph.1.2.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Glycerin 23",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "Saucony Ride 19",
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 121
+  },
+  {
+   "qid": "k3-028",
+   "k": 3,
+   "rule_ids": [
+    "wide_feet",
+    "budget_150",
+    "light_275"
+   ],
+   "conditions": [
+    "My feet are wide.",
+    "My budget is at most $150.",
+    "I want a light shoe, under 275 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L2.FitMorph.1.2.RD.1"
+   ],
+   "valid_answers": [
+    "Saucony Ride 19"
+   ],
+   "pool_size": 121
+  },
+  {
+   "qid": "k3-029",
+   "k": 3,
+   "rule_ids": [
+    "wide_feet",
+    "budget_200",
+    "light_320"
+   ],
+   "conditions": [
+    "My feet are wide.",
+    "My budget is at most $200.",
+    "I want a light shoe, under 320 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L2.FitMorph.1.2.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Glycerin 23",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Bondi 9",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "New Balance 1080 v15",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Hurricane 26",
+    "Altra Torin 9"
+   ],
+   "pool_size": 121
+  },
+  {
+   "qid": "k3-030",
+   "k": 3,
+   "rule_ids": [
+    "lasting_economy",
+    "budget_180",
+    "light_320"
+   ],
+   "conditions": [
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $180.",
+    "I want a light shoe, under 320 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Glycerin 23",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Bondi 9",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "New Balance 1080 v15",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Hurricane 26",
+    "Altra Torin 9"
+   ],
+   "pool_size": 121
+  },
+  {
+   "qid": "k3-031",
+   "k": 3,
+   "rule_ids": [
+    "regular_runner",
+    "lasting_economy",
+    "light_305"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "I want a light shoe, under 305 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "New Balance SuperComp Elite v6",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Endorphin Pro 5"
+   ],
+   "pool_size": 121
+  },
+  {
+   "qid": "k3-032",
+   "k": 3,
+   "rule_ids": [
+    "lasting_economy",
+    "budget_200",
+    "light_260"
+   ],
+   "conditions": [
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $200.",
+    "I want a light shoe, under 260 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "ASICS Novablast 6",
+    "New Balance 1080 v15",
+    "Saucony Ride 19",
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 121
+  },
+  {
+   "qid": "k3-033",
+   "k": 3,
+   "rule_ids": [
+    "wide_feet",
+    "budget_180",
+    "light_245"
+   ],
+   "conditions": [
+    "My feet are wide.",
+    "My budget is at most $180.",
+    "I want a light shoe, under 245 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L2.FitMorph.1.2.RD.1"
+   ],
+   "valid_answers": [
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 121
+  },
+  {
+   "qid": "k3-034",
+   "k": 3,
+   "rule_ids": [
+    "lasting_economy",
+    "budget_170",
+    "light_245"
+   ],
+   "conditions": [
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $170.",
+    "I want a light shoe, under 245 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 121
+  },
+  {
+   "qid": "k3-035",
+   "k": 3,
+   "rule_ids": [
+    "regular_runner",
+    "lasting_economy",
+    "light_230"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "I want a light shoe, under 230 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "New Balance SuperComp Elite v6",
+    "Saucony Endorphin Pro 5"
+   ],
+   "pool_size": 121
+  },
+  {
+   "qid": "k3-036",
+   "k": 3,
+   "rule_ids": [
+    "lasting_economy",
+    "budget_170",
+    "light_305"
+   ],
+   "conditions": [
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $170.",
+    "I want a light shoe, under 305 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "New Balance 1080 v15",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Hurricane 26",
+    "Altra Torin 9"
+   ],
+   "pool_size": 121
+  },
+  {
+   "qid": "k3-037",
+   "k": 3,
+   "rule_ids": [
+    "lasting_economy",
+    "budget_180",
+    "light_290"
+   ],
+   "conditions": [
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $180.",
+    "I want a light shoe, under 290 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "New Balance 1080 v15",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Hurricane 26",
+    "Altra Torin 9"
+   ],
+   "pool_size": 121
+  },
+  {
+   "qid": "k3-038",
+   "k": 3,
+   "rule_ids": [
+    "regular_runner",
+    "budget_170",
+    "light_275"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My budget is at most $170.",
+    "I want a light shoe, under 275 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1"
+   ],
+   "valid_answers": [
+    "HOKA Clifton 11",
+    "ASICS Novablast 6",
+    "Saucony Ride 19",
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 121
+  },
+  {
+   "qid": "k3-039",
+   "k": 3,
+   "rule_ids": [
+    "wide_feet",
+    "budget_160",
+    "light_260"
+   ],
+   "conditions": [
+    "My feet are wide.",
+    "My budget is at most $160.",
+    "I want a light shoe, under 260 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L2.FitMorph.1.2.RD.1"
+   ],
+   "valid_answers": [
+    "ASICS Novablast 6",
+    "Saucony Ride 19"
+   ],
+   "pool_size": 121
+  },
+  {
+   "qid": "k3-040",
+   "k": 3,
+   "rule_ids": [
+    "regular_runner",
+    "wide_feet",
+    "lasting_economy"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My feet are wide.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L2.FitMorph.1.2.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Glycerin 23",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "New Balance SuperComp Elite v6",
+    "Saucony Ride 19",
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 121
+  },
+  {
+   "qid": "k3-041",
+   "k": 3,
+   "rule_ids": [
+    "wide_feet",
+    "budget_150",
+    "light_305"
+   ],
+   "conditions": [
+    "My feet are wide.",
+    "My budget is at most $150.",
+    "I want a light shoe, under 305 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L2.FitMorph.1.2.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Saucony Ride 19"
+   ],
+   "pool_size": 121
+  },
+  {
+   "qid": "k3-042",
+   "k": 3,
+   "rule_ids": [
+    "regular_runner",
+    "budget_180",
+    "light_260"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My budget is at most $180.",
+    "I want a light shoe, under 260 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1"
+   ],
+   "valid_answers": [
+    "ASICS Novablast 6",
+    "Saucony Ride 19",
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 121
+  },
+  {
+   "qid": "k3-043",
+   "k": 3,
+   "rule_ids": [
+    "regular_runner",
+    "budget_200",
+    "light_260"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My budget is at most $200.",
+    "I want a light shoe, under 260 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1"
+   ],
+   "valid_answers": [
+    "ASICS Novablast 6",
+    "Saucony Ride 19",
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 121
+  },
+  {
+   "qid": "k3-044",
+   "k": 3,
+   "rule_ids": [
+    "regular_runner",
+    "budget_200",
+    "light_245"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My budget is at most $200.",
+    "I want a light shoe, under 245 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1"
+   ],
+   "valid_answers": [
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 121
+  },
+  {
+   "qid": "k3-045",
+   "k": 3,
+   "rule_ids": [
+    "lasting_economy",
+    "budget_150",
+    "light_275"
+   ],
+   "conditions": [
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $150.",
+    "I want a light shoe, under 275 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Saucony Ride 19"
+   ],
+   "pool_size": 121
+  },
+  {
+   "qid": "k3-046",
+   "k": 3,
+   "rule_ids": [
+    "lasting_economy",
+    "budget_180",
+    "light_275"
+   ],
+   "conditions": [
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $180.",
+    "I want a light shoe, under 275 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "HOKA Clifton 11",
+    "ASICS Novablast 6",
+    "New Balance 1080 v15",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Hurricane 26",
+    "Altra Torin 9"
+   ],
+   "pool_size": 121
+  },
+  {
+   "qid": "k3-047",
+   "k": 3,
+   "rule_ids": [
+    "lasting_economy",
+    "budget_180",
+    "light_245"
+   ],
+   "conditions": [
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $180.",
+    "I want a light shoe, under 245 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 121
+  },
+  {
+   "qid": "k3-048",
+   "k": 3,
+   "rule_ids": [
+    "lasting_economy",
+    "budget_160",
+    "light_275"
+   ],
+   "conditions": [
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $160.",
+    "I want a light shoe, under 275 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "HOKA Clifton 11",
+    "ASICS Novablast 6",
+    "Saucony Ride 19",
+    "Altra Torin 9"
+   ],
+   "pool_size": 121
+  },
+  {
+   "qid": "k3-049",
+   "k": 3,
+   "rule_ids": [
+    "regular_runner",
+    "lasting_economy",
+    "light_320"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "I want a light shoe, under 320 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Glycerin 23",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "New Balance SuperComp Elite v6",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Endorphin Pro 5"
+   ],
+   "pool_size": 121
+  },
+  {
+   "qid": "k3-050",
+   "k": 3,
+   "rule_ids": [
+    "lasting_economy",
+    "budget_160",
+    "light_320"
+   ],
+   "conditions": [
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $160.",
+    "I want a light shoe, under 320 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "Saucony Ride 19",
+    "Altra Torin 9"
+   ],
+   "pool_size": 121
+  },
+  {
+   "qid": "k3-051",
+   "k": 3,
+   "rule_ids": [
+    "regular_runner",
+    "lasting_economy",
+    "light_290"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "I want a light shoe, under 290 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "New Balance SuperComp Elite v6",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Endorphin Pro 5"
+   ],
+   "pool_size": 121
+  },
+  {
+   "qid": "k3-052",
+   "k": 3,
+   "rule_ids": [
+    "regular_runner",
+    "budget_150",
+    "light_275"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My budget is at most $150.",
+    "I want a light shoe, under 275 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1"
+   ],
+   "valid_answers": [
+    "Saucony Ride 19"
+   ],
+   "pool_size": 121
+  },
+  {
+   "qid": "k3-053",
+   "k": 3,
+   "rule_ids": [
+    "wide_feet",
+    "budget_170",
+    "light_290"
+   ],
+   "conditions": [
+    "My feet are wide.",
+    "My budget is at most $170.",
+    "I want a light shoe, under 290 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L2.FitMorph.1.2.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "New Balance 1080 v15",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Hurricane 26",
+    "Altra Torin 9"
+   ],
+   "pool_size": 121
+  },
+  {
+   "qid": "k3-054",
+   "k": 3,
+   "rule_ids": [
+    "wide_feet",
+    "lasting_economy",
+    "light_275"
+   ],
+   "conditions": [
+    "My feet are wide.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "I want a light shoe, under 275 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L2.FitMorph.1.2.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "HOKA Clifton 11",
+    "ASICS Novablast 6",
+    "New Balance 1080 v15",
+    "New Balance SuperComp Elite v6",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Hurricane 26",
+    "Altra Torin 9"
+   ],
+   "pool_size": 121
+  },
+  {
+   "qid": "k3-055",
+   "k": 3,
+   "rule_ids": [
+    "lasting_economy",
+    "budget_180",
+    "light_305"
+   ],
+   "conditions": [
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $180.",
+    "I want a light shoe, under 305 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "New Balance 1080 v15",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Hurricane 26",
+    "Altra Torin 9"
+   ],
+   "pool_size": 121
+  },
+  {
+   "qid": "k3-056",
+   "k": 3,
+   "rule_ids": [
+    "wide_feet",
+    "lasting_economy",
+    "budget_170"
+   ],
+   "conditions": [
+    "My feet are wide.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $170."
+   ],
+   "finding_ids": [
+    "RS.L2.FitMorph.1.2.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "New Balance 1080 v15",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Hurricane 26",
+    "Altra Torin 9"
+   ],
+   "pool_size": 121
+  },
+  {
+   "qid": "k3-057",
+   "k": 3,
+   "rule_ids": [
+    "wide_feet",
+    "budget_200",
+    "light_290"
+   ],
+   "conditions": [
+    "My feet are wide.",
+    "My budget is at most $200.",
+    "I want a light shoe, under 290 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L2.FitMorph.1.2.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "New Balance 1080 v15",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Hurricane 26",
+    "Altra Torin 9"
+   ],
+   "pool_size": 121
+  },
+  {
+   "qid": "k3-058",
+   "k": 3,
+   "rule_ids": [
+    "regular_runner",
+    "budget_200",
+    "light_320"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My budget is at most $200.",
+    "I want a light shoe, under 320 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Glycerin 23",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "Saucony Ride 19",
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 121
+  },
+  {
+   "qid": "k3-059",
+   "k": 3,
+   "rule_ids": [
+    "wide_feet",
+    "budget_200",
+    "light_305"
+   ],
+   "conditions": [
+    "My feet are wide.",
+    "My budget is at most $200.",
+    "I want a light shoe, under 305 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L2.FitMorph.1.2.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "New Balance 1080 v15",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Hurricane 26",
+    "Altra Torin 9"
+   ],
+   "pool_size": 121
+  },
+  {
+   "qid": "k4-000",
+   "k": 4,
+   "rule_ids": [
+    "regular_runner",
+    "wide_feet",
+    "lasting_economy",
+    "budget_200"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My feet are wide.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $200."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L2.FitMorph.1.2.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Glycerin 23",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "Saucony Ride 19",
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 96
+  },
+  {
+   "qid": "k4-001",
+   "k": 4,
+   "rule_ids": [
+    "regular_runner",
+    "wide_feet",
+    "budget_200",
+    "light_260"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My feet are wide.",
+    "My budget is at most $200.",
+    "I want a light shoe, under 260 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L2.FitMorph.1.2.RD.1"
+   ],
+   "valid_answers": [
+    "ASICS Novablast 6",
+    "Saucony Ride 19",
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 96
+  },
+  {
+   "qid": "k4-002",
+   "k": 4,
+   "rule_ids": [
+    "regular_runner",
+    "wide_feet",
+    "budget_160",
+    "light_260"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My feet are wide.",
+    "My budget is at most $160.",
+    "I want a light shoe, under 260 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L2.FitMorph.1.2.RD.1"
+   ],
+   "valid_answers": [
+    "ASICS Novablast 6",
+    "Saucony Ride 19"
+   ],
+   "pool_size": 96
+  },
+  {
+   "qid": "k4-003",
+   "k": 4,
+   "rule_ids": [
+    "regular_runner",
+    "lasting_economy",
+    "budget_180",
+    "light_260"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $180.",
+    "I want a light shoe, under 260 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "ASICS Novablast 6",
+    "Saucony Ride 19",
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 96
+  },
+  {
+   "qid": "k4-004",
+   "k": 4,
+   "rule_ids": [
+    "regular_runner",
+    "wide_feet",
+    "lasting_economy",
+    "budget_170"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My feet are wide.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $170."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L2.FitMorph.1.2.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "Saucony Ride 19",
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 96
+  },
+  {
+   "qid": "k4-005",
+   "k": 4,
+   "rule_ids": [
+    "regular_runner",
+    "lasting_economy",
+    "budget_200",
+    "light_320"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $200.",
+    "I want a light shoe, under 320 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Glycerin 23",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "Saucony Ride 19",
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 96
+  },
+  {
+   "qid": "k4-006",
+   "k": 4,
+   "rule_ids": [
+    "regular_runner",
+    "wide_feet",
+    "budget_180",
+    "light_245"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My feet are wide.",
+    "My budget is at most $180.",
+    "I want a light shoe, under 245 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L2.FitMorph.1.2.RD.1"
+   ],
+   "valid_answers": [
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 96
+  },
+  {
+   "qid": "k4-007",
+   "k": 4,
+   "rule_ids": [
+    "regular_runner",
+    "lasting_economy",
+    "budget_170",
+    "light_305"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $170.",
+    "I want a light shoe, under 305 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "Saucony Ride 19",
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 96
+  },
+  {
+   "qid": "k4-008",
+   "k": 4,
+   "rule_ids": [
+    "regular_runner",
+    "lasting_economy",
+    "budget_160",
+    "light_290"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $160.",
+    "I want a light shoe, under 290 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Saucony Ride 19"
+   ],
+   "pool_size": 96
+  },
+  {
+   "qid": "k4-009",
+   "k": 4,
+   "rule_ids": [
+    "wide_feet",
+    "lasting_economy",
+    "budget_180",
+    "light_290"
+   ],
+   "conditions": [
+    "My feet are wide.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $180.",
+    "I want a light shoe, under 290 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L2.FitMorph.1.2.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "New Balance 1080 v15",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Hurricane 26",
+    "Altra Torin 9"
+   ],
+   "pool_size": 96
+  },
+  {
+   "qid": "k4-010",
+   "k": 4,
+   "rule_ids": [
+    "regular_runner",
+    "lasting_economy",
+    "budget_170",
+    "light_260"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $170.",
+    "I want a light shoe, under 260 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "ASICS Novablast 6",
+    "Saucony Ride 19",
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 96
+  },
+  {
+   "qid": "k4-011",
+   "k": 4,
+   "rule_ids": [
+    "regular_runner",
+    "lasting_economy",
+    "budget_170",
+    "light_245"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $170.",
+    "I want a light shoe, under 245 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 96
+  },
+  {
+   "qid": "k4-012",
+   "k": 4,
+   "rule_ids": [
+    "wide_feet",
+    "lasting_economy",
+    "budget_180",
+    "light_245"
+   ],
+   "conditions": [
+    "My feet are wide.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $180.",
+    "I want a light shoe, under 245 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L2.FitMorph.1.2.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 96
+  },
+  {
+   "qid": "k4-013",
+   "k": 4,
+   "rule_ids": [
+    "wide_feet",
+    "lasting_economy",
+    "budget_180",
+    "light_260"
+   ],
+   "conditions": [
+    "My feet are wide.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $180.",
+    "I want a light shoe, under 260 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L2.FitMorph.1.2.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "ASICS Novablast 6",
+    "New Balance 1080 v15",
+    "Saucony Ride 19",
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 96
+  },
+  {
+   "qid": "k4-014",
+   "k": 4,
+   "rule_ids": [
+    "regular_runner",
+    "lasting_economy",
+    "budget_200",
+    "light_290"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $200.",
+    "I want a light shoe, under 290 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Saucony Ride 19",
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 96
+  },
+  {
+   "qid": "k4-015",
+   "k": 4,
+   "rule_ids": [
+    "regular_runner",
+    "wide_feet",
+    "budget_200",
+    "light_290"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My feet are wide.",
+    "My budget is at most $200.",
+    "I want a light shoe, under 290 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L2.FitMorph.1.2.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Saucony Ride 19",
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 96
+  },
+  {
+   "qid": "k4-016",
+   "k": 4,
+   "rule_ids": [
+    "regular_runner",
+    "wide_feet",
+    "budget_170",
+    "light_275"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My feet are wide.",
+    "My budget is at most $170.",
+    "I want a light shoe, under 275 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L2.FitMorph.1.2.RD.1"
+   ],
+   "valid_answers": [
+    "HOKA Clifton 11",
+    "ASICS Novablast 6",
+    "Saucony Ride 19",
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 96
+  },
+  {
+   "qid": "k4-017",
+   "k": 4,
+   "rule_ids": [
+    "regular_runner",
+    "wide_feet",
+    "budget_170",
+    "light_320"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My feet are wide.",
+    "My budget is at most $170.",
+    "I want a light shoe, under 320 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L2.FitMorph.1.2.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "Saucony Ride 19",
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 96
+  },
+  {
+   "qid": "k4-018",
+   "k": 4,
+   "rule_ids": [
+    "regular_runner",
+    "wide_feet",
+    "budget_160",
+    "light_305"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My feet are wide.",
+    "My budget is at most $160.",
+    "I want a light shoe, under 305 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L2.FitMorph.1.2.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "Saucony Ride 19"
+   ],
+   "pool_size": 96
+  },
+  {
+   "qid": "k4-019",
+   "k": 4,
+   "rule_ids": [
+    "regular_runner",
+    "wide_feet",
+    "budget_180",
+    "light_260"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My feet are wide.",
+    "My budget is at most $180.",
+    "I want a light shoe, under 260 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L2.FitMorph.1.2.RD.1"
+   ],
+   "valid_answers": [
+    "ASICS Novablast 6",
+    "Saucony Ride 19",
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 96
+  },
+  {
+   "qid": "k4-020",
+   "k": 4,
+   "rule_ids": [
+    "regular_runner",
+    "wide_feet",
+    "lasting_economy",
+    "light_275"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My feet are wide.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "I want a light shoe, under 275 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L2.FitMorph.1.2.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "HOKA Clifton 11",
+    "ASICS Novablast 6",
+    "New Balance SuperComp Elite v6",
+    "Saucony Ride 19",
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 96
+  },
+  {
+   "qid": "k4-021",
+   "k": 4,
+   "rule_ids": [
+    "regular_runner",
+    "lasting_economy",
+    "budget_150",
+    "light_260"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $150.",
+    "I want a light shoe, under 260 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Saucony Ride 19"
+   ],
+   "pool_size": 96
+  },
+  {
+   "qid": "k4-022",
+   "k": 4,
+   "rule_ids": [
+    "wide_feet",
+    "lasting_economy",
+    "budget_200",
+    "light_305"
+   ],
+   "conditions": [
+    "My feet are wide.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $200.",
+    "I want a light shoe, under 305 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L2.FitMorph.1.2.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "New Balance 1080 v15",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Hurricane 26",
+    "Altra Torin 9"
+   ],
+   "pool_size": 96
+  },
+  {
+   "qid": "k4-023",
+   "k": 4,
+   "rule_ids": [
+    "regular_runner",
+    "wide_feet",
+    "budget_180",
+    "light_275"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My feet are wide.",
+    "My budget is at most $180.",
+    "I want a light shoe, under 275 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L2.FitMorph.1.2.RD.1"
+   ],
+   "valid_answers": [
+    "HOKA Clifton 11",
+    "ASICS Novablast 6",
+    "Saucony Ride 19",
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 96
+  },
+  {
+   "qid": "k4-024",
+   "k": 4,
+   "rule_ids": [
+    "regular_runner",
+    "wide_feet",
+    "lasting_economy",
+    "light_320"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My feet are wide.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "I want a light shoe, under 320 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L2.FitMorph.1.2.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Glycerin 23",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "New Balance SuperComp Elite v6",
+    "Saucony Ride 19",
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 96
+  },
+  {
+   "qid": "k4-025",
+   "k": 4,
+   "rule_ids": [
+    "regular_runner",
+    "wide_feet",
+    "budget_200",
+    "light_275"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My feet are wide.",
+    "My budget is at most $200.",
+    "I want a light shoe, under 275 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L2.FitMorph.1.2.RD.1"
+   ],
+   "valid_answers": [
+    "HOKA Clifton 11",
+    "ASICS Novablast 6",
+    "Saucony Ride 19",
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 96
+  },
+  {
+   "qid": "k4-026",
+   "k": 4,
+   "rule_ids": [
+    "regular_runner",
+    "lasting_economy",
+    "budget_160",
+    "light_260"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $160.",
+    "I want a light shoe, under 260 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "ASICS Novablast 6",
+    "Saucony Ride 19"
+   ],
+   "pool_size": 96
+  },
+  {
+   "qid": "k4-027",
+   "k": 4,
+   "rule_ids": [
+    "regular_runner",
+    "wide_feet",
+    "lasting_economy",
+    "light_245"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My feet are wide.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "I want a light shoe, under 245 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L2.FitMorph.1.2.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "New Balance SuperComp Elite v6",
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 96
+  },
+  {
+   "qid": "k4-028",
+   "k": 4,
+   "rule_ids": [
+    "regular_runner",
+    "wide_feet",
+    "lasting_economy",
+    "light_260"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My feet are wide.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "I want a light shoe, under 260 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L2.FitMorph.1.2.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "ASICS Novablast 6",
+    "New Balance SuperComp Elite v6",
+    "Saucony Ride 19",
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 96
+  },
+  {
+   "qid": "k4-029",
+   "k": 4,
+   "rule_ids": [
+    "regular_runner",
+    "wide_feet",
+    "budget_180",
+    "light_290"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My feet are wide.",
+    "My budget is at most $180.",
+    "I want a light shoe, under 290 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L2.FitMorph.1.2.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Saucony Ride 19",
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 96
+  },
+  {
+   "qid": "k4-030",
+   "k": 4,
+   "rule_ids": [
+    "regular_runner",
+    "lasting_economy",
+    "budget_150",
+    "light_290"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $150.",
+    "I want a light shoe, under 290 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Saucony Ride 19"
+   ],
+   "pool_size": 96
+  },
+  {
+   "qid": "k4-031",
+   "k": 4,
+   "rule_ids": [
+    "regular_runner",
+    "wide_feet",
+    "budget_170",
+    "light_290"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My feet are wide.",
+    "My budget is at most $170.",
+    "I want a light shoe, under 290 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L2.FitMorph.1.2.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Saucony Ride 19",
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 96
+  },
+  {
+   "qid": "k4-032",
+   "k": 4,
+   "rule_ids": [
+    "wide_feet",
+    "lasting_economy",
+    "budget_160",
+    "light_290"
+   ],
+   "conditions": [
+    "My feet are wide.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $160.",
+    "I want a light shoe, under 290 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L2.FitMorph.1.2.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Saucony Ride 19",
+    "Altra Torin 9"
+   ],
+   "pool_size": 96
+  },
+  {
+   "qid": "k4-033",
+   "k": 4,
+   "rule_ids": [
+    "wide_feet",
+    "lasting_economy",
+    "budget_200",
+    "light_245"
+   ],
+   "conditions": [
+    "My feet are wide.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $200.",
+    "I want a light shoe, under 245 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L2.FitMorph.1.2.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 96
+  },
+  {
+   "qid": "k4-034",
+   "k": 4,
+   "rule_ids": [
+    "wide_feet",
+    "lasting_economy",
+    "budget_150",
+    "light_275"
+   ],
+   "conditions": [
+    "My feet are wide.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $150.",
+    "I want a light shoe, under 275 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L2.FitMorph.1.2.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Saucony Ride 19"
+   ],
+   "pool_size": 96
+  },
+  {
+   "qid": "k4-035",
+   "k": 4,
+   "rule_ids": [
+    "regular_runner",
+    "wide_feet",
+    "budget_160",
+    "light_320"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My feet are wide.",
+    "My budget is at most $160.",
+    "I want a light shoe, under 320 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L2.FitMorph.1.2.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "Saucony Ride 19"
+   ],
+   "pool_size": 96
+  },
+  {
+   "qid": "k4-036",
+   "k": 4,
+   "rule_ids": [
+    "wide_feet",
+    "lasting_economy",
+    "budget_170",
+    "light_275"
+   ],
+   "conditions": [
+    "My feet are wide.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $170.",
+    "I want a light shoe, under 275 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L2.FitMorph.1.2.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "HOKA Clifton 11",
+    "ASICS Novablast 6",
+    "New Balance 1080 v15",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Hurricane 26",
+    "Altra Torin 9"
+   ],
+   "pool_size": 96
+  },
+  {
+   "qid": "k4-037",
+   "k": 4,
+   "rule_ids": [
+    "regular_runner",
+    "wide_feet",
+    "budget_200",
+    "light_305"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My feet are wide.",
+    "My budget is at most $200.",
+    "I want a light shoe, under 305 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L2.FitMorph.1.2.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "Saucony Ride 19",
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 96
+  },
+  {
+   "qid": "k4-038",
+   "k": 4,
+   "rule_ids": [
+    "regular_runner",
+    "lasting_economy",
+    "budget_170",
+    "light_275"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $170.",
+    "I want a light shoe, under 275 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "HOKA Clifton 11",
+    "ASICS Novablast 6",
+    "Saucony Ride 19",
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 96
+  },
+  {
+   "qid": "k4-039",
+   "k": 4,
+   "rule_ids": [
+    "wide_feet",
+    "lasting_economy",
+    "budget_160",
+    "light_275"
+   ],
+   "conditions": [
+    "My feet are wide.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $160.",
+    "I want a light shoe, under 275 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L2.FitMorph.1.2.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "HOKA Clifton 11",
+    "ASICS Novablast 6",
+    "Saucony Ride 19",
+    "Altra Torin 9"
+   ],
+   "pool_size": 96
+  },
+  {
+   "qid": "k4-040",
+   "k": 4,
+   "rule_ids": [
+    "regular_runner",
+    "wide_feet",
+    "budget_170",
+    "light_245"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My feet are wide.",
+    "My budget is at most $170.",
+    "I want a light shoe, under 245 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L2.FitMorph.1.2.RD.1"
+   ],
+   "valid_answers": [
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 96
+  },
+  {
+   "qid": "k4-041",
+   "k": 4,
+   "rule_ids": [
+    "wide_feet",
+    "lasting_economy",
+    "budget_160",
+    "light_305"
+   ],
+   "conditions": [
+    "My feet are wide.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $160.",
+    "I want a light shoe, under 305 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L2.FitMorph.1.2.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "Saucony Ride 19",
+    "Altra Torin 9"
+   ],
+   "pool_size": 96
+  },
+  {
+   "qid": "k4-042",
+   "k": 4,
+   "rule_ids": [
+    "regular_runner",
+    "lasting_economy",
+    "budget_170",
+    "light_320"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $170.",
+    "I want a light shoe, under 320 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "Saucony Ride 19",
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 96
+  },
+  {
+   "qid": "k4-043",
+   "k": 4,
+   "rule_ids": [
+    "regular_runner",
+    "lasting_economy",
+    "budget_160",
+    "light_320"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $160.",
+    "I want a light shoe, under 320 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "Saucony Ride 19"
+   ],
+   "pool_size": 96
+  },
+  {
+   "qid": "k4-044",
+   "k": 4,
+   "rule_ids": [
+    "regular_runner",
+    "wide_feet",
+    "budget_150",
+    "light_320"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My feet are wide.",
+    "My budget is at most $150.",
+    "I want a light shoe, under 320 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L2.FitMorph.1.2.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Saucony Ride 19"
+   ],
+   "pool_size": 96
+  },
+  {
+   "qid": "k4-045",
+   "k": 4,
+   "rule_ids": [
+    "wide_feet",
+    "lasting_economy",
+    "budget_160",
+    "light_260"
+   ],
+   "conditions": [
+    "My feet are wide.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $160.",
+    "I want a light shoe, under 260 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L2.FitMorph.1.2.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "ASICS Novablast 6",
+    "Saucony Ride 19"
+   ],
+   "pool_size": 96
+  },
+  {
+   "qid": "k4-046",
+   "k": 4,
+   "rule_ids": [
+    "regular_runner",
+    "wide_feet",
+    "lasting_economy",
+    "light_230"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My feet are wide.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "I want a light shoe, under 230 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L2.FitMorph.1.2.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "New Balance SuperComp Elite v6"
+   ],
+   "pool_size": 96
+  },
+  {
+   "qid": "k4-047",
+   "k": 4,
+   "rule_ids": [
+    "regular_runner",
+    "lasting_economy",
+    "budget_150",
+    "light_275"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $150.",
+    "I want a light shoe, under 275 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Saucony Ride 19"
+   ],
+   "pool_size": 96
+  },
+  {
+   "qid": "k4-048",
+   "k": 4,
+   "rule_ids": [
+    "wide_feet",
+    "lasting_economy",
+    "budget_170",
+    "light_305"
+   ],
+   "conditions": [
+    "My feet are wide.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $170.",
+    "I want a light shoe, under 305 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L2.FitMorph.1.2.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "New Balance 1080 v15",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Hurricane 26",
+    "Altra Torin 9"
+   ],
+   "pool_size": 96
+  },
+  {
+   "qid": "k4-049",
+   "k": 4,
+   "rule_ids": [
+    "regular_runner",
+    "lasting_economy",
+    "budget_180",
+    "light_245"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $180.",
+    "I want a light shoe, under 245 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 96
+  },
+  {
+   "qid": "k4-050",
+   "k": 4,
+   "rule_ids": [
+    "wide_feet",
+    "lasting_economy",
+    "budget_170",
+    "light_320"
+   ],
+   "conditions": [
+    "My feet are wide.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $170.",
+    "I want a light shoe, under 320 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L2.FitMorph.1.2.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "New Balance 1080 v15",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Hurricane 26",
+    "Altra Torin 9"
+   ],
+   "pool_size": 96
+  },
+  {
+   "qid": "k4-051",
+   "k": 4,
+   "rule_ids": [
+    "regular_runner",
+    "lasting_economy",
+    "budget_180",
+    "light_275"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $180.",
+    "I want a light shoe, under 275 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "HOKA Clifton 11",
+    "ASICS Novablast 6",
+    "Saucony Ride 19",
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 96
+  },
+  {
+   "qid": "k4-052",
+   "k": 4,
+   "rule_ids": [
+    "regular_runner",
+    "wide_feet",
+    "budget_200",
+    "light_245"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My feet are wide.",
+    "My budget is at most $200.",
+    "I want a light shoe, under 245 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L2.FitMorph.1.2.RD.1"
+   ],
+   "valid_answers": [
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 96
+  },
+  {
+   "qid": "k4-053",
+   "k": 4,
+   "rule_ids": [
+    "regular_runner",
+    "lasting_economy",
+    "budget_200",
+    "light_260"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $200.",
+    "I want a light shoe, under 260 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "ASICS Novablast 6",
+    "Saucony Ride 19",
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 96
+  },
+  {
+   "qid": "k4-054",
+   "k": 4,
+   "rule_ids": [
+    "wide_feet",
+    "lasting_economy",
+    "budget_180",
+    "light_275"
+   ],
+   "conditions": [
+    "My feet are wide.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $180.",
+    "I want a light shoe, under 275 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L2.FitMorph.1.2.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "HOKA Clifton 11",
+    "ASICS Novablast 6",
+    "New Balance 1080 v15",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Hurricane 26",
+    "Altra Torin 9"
+   ],
+   "pool_size": 96
+  },
+  {
+   "qid": "k4-055",
+   "k": 4,
+   "rule_ids": [
+    "regular_runner",
+    "wide_feet",
+    "budget_170",
+    "light_260"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My feet are wide.",
+    "My budget is at most $170.",
+    "I want a light shoe, under 260 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L2.FitMorph.1.2.RD.1"
+   ],
+   "valid_answers": [
+    "ASICS Novablast 6",
+    "Saucony Ride 19",
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 96
+  },
+  {
+   "qid": "k4-056",
+   "k": 4,
+   "rule_ids": [
+    "wide_feet",
+    "lasting_economy",
+    "budget_200",
+    "light_290"
+   ],
+   "conditions": [
+    "My feet are wide.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $200.",
+    "I want a light shoe, under 290 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L2.FitMorph.1.2.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "New Balance 1080 v15",
+    "Saucony Ride 19",
+    "Saucony Triumph 24",
+    "Saucony Hurricane 26",
+    "Altra Torin 9"
+   ],
+   "pool_size": 96
+  },
+  {
+   "qid": "k4-057",
+   "k": 4,
+   "rule_ids": [
+    "regular_runner",
+    "lasting_economy",
+    "budget_200",
+    "light_305"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $200.",
+    "I want a light shoe, under 305 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "Saucony Ride 19",
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 96
+  },
+  {
+   "qid": "k4-058",
+   "k": 4,
+   "rule_ids": [
+    "regular_runner",
+    "wide_feet",
+    "lasting_economy",
+    "budget_160"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My feet are wide.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $160."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L2.FitMorph.1.2.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "Saucony Ride 19"
+   ],
+   "pool_size": 96
+  },
+  {
+   "qid": "k4-059",
+   "k": 4,
+   "rule_ids": [
+    "regular_runner",
+    "lasting_economy",
+    "budget_200",
+    "light_275"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $200.",
+    "I want a light shoe, under 275 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "HOKA Clifton 11",
+    "ASICS Novablast 6",
+    "Saucony Ride 19",
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 96
+  },
+  {
+   "qid": "k5-000",
+   "k": 5,
+   "rule_ids": [
+    "regular_runner",
+    "wide_feet",
+    "lasting_economy",
+    "budget_150",
+    "light_320"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My feet are wide.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $150.",
+    "I want a light shoe, under 320 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L2.FitMorph.1.2.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Saucony Ride 19"
+   ],
+   "pool_size": 28
+  },
+  {
+   "qid": "k5-001",
+   "k": 5,
+   "rule_ids": [
+    "regular_runner",
+    "wide_feet",
+    "lasting_economy",
+    "budget_200",
+    "light_245"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My feet are wide.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $200.",
+    "I want a light shoe, under 245 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L2.FitMorph.1.2.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 28
+  },
+  {
+   "qid": "k5-002",
+   "k": 5,
+   "rule_ids": [
+    "regular_runner",
+    "wide_feet",
+    "lasting_economy",
+    "budget_180",
+    "light_275"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My feet are wide.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $180.",
+    "I want a light shoe, under 275 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L2.FitMorph.1.2.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "HOKA Clifton 11",
+    "ASICS Novablast 6",
+    "Saucony Ride 19",
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 28
+  },
+  {
+   "qid": "k5-003",
+   "k": 5,
+   "rule_ids": [
+    "regular_runner",
+    "wide_feet",
+    "lasting_economy",
+    "budget_180",
+    "light_260"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My feet are wide.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $180.",
+    "I want a light shoe, under 260 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L2.FitMorph.1.2.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "ASICS Novablast 6",
+    "Saucony Ride 19",
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 28
+  },
+  {
+   "qid": "k5-004",
+   "k": 5,
+   "rule_ids": [
+    "regular_runner",
+    "wide_feet",
+    "lasting_economy",
+    "budget_150",
+    "light_260"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My feet are wide.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $150.",
+    "I want a light shoe, under 260 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L2.FitMorph.1.2.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Saucony Ride 19"
+   ],
+   "pool_size": 28
+  },
+  {
+   "qid": "k5-005",
+   "k": 5,
+   "rule_ids": [
+    "regular_runner",
+    "wide_feet",
+    "lasting_economy",
+    "budget_160",
+    "light_320"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My feet are wide.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $160.",
+    "I want a light shoe, under 320 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L2.FitMorph.1.2.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "Saucony Ride 19"
+   ],
+   "pool_size": 28
+  },
+  {
+   "qid": "k5-006",
+   "k": 5,
+   "rule_ids": [
+    "regular_runner",
+    "wide_feet",
+    "lasting_economy",
+    "budget_160",
+    "light_305"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My feet are wide.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $160.",
+    "I want a light shoe, under 305 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L2.FitMorph.1.2.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "Saucony Ride 19"
+   ],
+   "pool_size": 28
+  },
+  {
+   "qid": "k5-007",
+   "k": 5,
+   "rule_ids": [
+    "regular_runner",
+    "wide_feet",
+    "lasting_economy",
+    "budget_200",
+    "light_260"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My feet are wide.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $200.",
+    "I want a light shoe, under 260 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L2.FitMorph.1.2.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "ASICS Novablast 6",
+    "Saucony Ride 19",
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 28
+  },
+  {
+   "qid": "k5-008",
+   "k": 5,
+   "rule_ids": [
+    "regular_runner",
+    "wide_feet",
+    "lasting_economy",
+    "budget_170",
+    "light_305"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My feet are wide.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $170.",
+    "I want a light shoe, under 305 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L2.FitMorph.1.2.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "Saucony Ride 19",
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 28
+  },
+  {
+   "qid": "k5-009",
+   "k": 5,
+   "rule_ids": [
+    "regular_runner",
+    "wide_feet",
+    "lasting_economy",
+    "budget_180",
+    "light_245"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My feet are wide.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $180.",
+    "I want a light shoe, under 245 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L2.FitMorph.1.2.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 28
+  },
+  {
+   "qid": "k5-010",
+   "k": 5,
+   "rule_ids": [
+    "regular_runner",
+    "wide_feet",
+    "lasting_economy",
+    "budget_160",
+    "light_290"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My feet are wide.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $160.",
+    "I want a light shoe, under 290 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L2.FitMorph.1.2.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Saucony Ride 19"
+   ],
+   "pool_size": 28
+  },
+  {
+   "qid": "k5-011",
+   "k": 5,
+   "rule_ids": [
+    "regular_runner",
+    "wide_feet",
+    "lasting_economy",
+    "budget_180",
+    "light_290"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My feet are wide.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $180.",
+    "I want a light shoe, under 290 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L2.FitMorph.1.2.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Saucony Ride 19",
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 28
+  },
+  {
+   "qid": "k5-012",
+   "k": 5,
+   "rule_ids": [
+    "regular_runner",
+    "wide_feet",
+    "lasting_economy",
+    "budget_200",
+    "light_290"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My feet are wide.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $200.",
+    "I want a light shoe, under 290 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L2.FitMorph.1.2.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Saucony Ride 19",
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 28
+  },
+  {
+   "qid": "k5-013",
+   "k": 5,
+   "rule_ids": [
+    "regular_runner",
+    "wide_feet",
+    "lasting_economy",
+    "budget_200",
+    "light_275"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My feet are wide.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $200.",
+    "I want a light shoe, under 275 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L2.FitMorph.1.2.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "HOKA Clifton 11",
+    "ASICS Novablast 6",
+    "Saucony Ride 19",
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 28
+  },
+  {
+   "qid": "k5-014",
+   "k": 5,
+   "rule_ids": [
+    "regular_runner",
+    "wide_feet",
+    "lasting_economy",
+    "budget_150",
+    "light_275"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My feet are wide.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $150.",
+    "I want a light shoe, under 275 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L2.FitMorph.1.2.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Saucony Ride 19"
+   ],
+   "pool_size": 28
+  },
+  {
+   "qid": "k5-015",
+   "k": 5,
+   "rule_ids": [
+    "regular_runner",
+    "wide_feet",
+    "lasting_economy",
+    "budget_170",
+    "light_245"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My feet are wide.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $170.",
+    "I want a light shoe, under 245 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L2.FitMorph.1.2.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 28
+  },
+  {
+   "qid": "k5-016",
+   "k": 5,
+   "rule_ids": [
+    "regular_runner",
+    "wide_feet",
+    "lasting_economy",
+    "budget_170",
+    "light_290"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My feet are wide.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $170.",
+    "I want a light shoe, under 290 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L2.FitMorph.1.2.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Saucony Ride 19",
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 28
+  },
+  {
+   "qid": "k5-017",
+   "k": 5,
+   "rule_ids": [
+    "regular_runner",
+    "wide_feet",
+    "lasting_economy",
+    "budget_160",
+    "light_260"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My feet are wide.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $160.",
+    "I want a light shoe, under 260 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L2.FitMorph.1.2.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "ASICS Novablast 6",
+    "Saucony Ride 19"
+   ],
+   "pool_size": 28
+  },
+  {
+   "qid": "k5-018",
+   "k": 5,
+   "rule_ids": [
+    "regular_runner",
+    "wide_feet",
+    "lasting_economy",
+    "budget_200",
+    "light_320"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My feet are wide.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $200.",
+    "I want a light shoe, under 320 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L2.FitMorph.1.2.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Glycerin 23",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "Saucony Ride 19",
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 28
+  },
+  {
+   "qid": "k5-019",
+   "k": 5,
+   "rule_ids": [
+    "regular_runner",
+    "wide_feet",
+    "lasting_economy",
+    "budget_160",
+    "light_275"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My feet are wide.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $160.",
+    "I want a light shoe, under 275 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L2.FitMorph.1.2.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "HOKA Clifton 11",
+    "ASICS Novablast 6",
+    "Saucony Ride 19"
+   ],
+   "pool_size": 28
+  },
+  {
+   "qid": "k5-020",
+   "k": 5,
+   "rule_ids": [
+    "regular_runner",
+    "wide_feet",
+    "lasting_economy",
+    "budget_170",
+    "light_275"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My feet are wide.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $170.",
+    "I want a light shoe, under 275 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L2.FitMorph.1.2.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "HOKA Clifton 11",
+    "ASICS Novablast 6",
+    "Saucony Ride 19",
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 28
+  },
+  {
+   "qid": "k5-021",
+   "k": 5,
+   "rule_ids": [
+    "regular_runner",
+    "wide_feet",
+    "lasting_economy",
+    "budget_150",
+    "light_305"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My feet are wide.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $150.",
+    "I want a light shoe, under 305 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L2.FitMorph.1.2.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Saucony Ride 19"
+   ],
+   "pool_size": 28
+  },
+  {
+   "qid": "k5-022",
+   "k": 5,
+   "rule_ids": [
+    "regular_runner",
+    "wide_feet",
+    "lasting_economy",
+    "budget_180",
+    "light_320"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My feet are wide.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $180.",
+    "I want a light shoe, under 320 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L2.FitMorph.1.2.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Glycerin 23",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "Saucony Ride 19",
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 28
+  },
+  {
+   "qid": "k5-023",
+   "k": 5,
+   "rule_ids": [
+    "regular_runner",
+    "wide_feet",
+    "lasting_economy",
+    "budget_150",
+    "light_290"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My feet are wide.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $150.",
+    "I want a light shoe, under 290 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L2.FitMorph.1.2.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Saucony Ride 19"
+   ],
+   "pool_size": 28
+  },
+  {
+   "qid": "k5-024",
+   "k": 5,
+   "rule_ids": [
+    "regular_runner",
+    "wide_feet",
+    "lasting_economy",
+    "budget_200",
+    "light_305"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My feet are wide.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $200.",
+    "I want a light shoe, under 305 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L2.FitMorph.1.2.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "Saucony Ride 19",
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 28
+  },
+  {
+   "qid": "k5-025",
+   "k": 5,
+   "rule_ids": [
+    "regular_runner",
+    "wide_feet",
+    "lasting_economy",
+    "budget_170",
+    "light_260"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My feet are wide.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $170.",
+    "I want a light shoe, under 260 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L2.FitMorph.1.2.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "ASICS Novablast 6",
+    "Saucony Ride 19",
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 28
+  },
+  {
+   "qid": "k5-026",
+   "k": 5,
+   "rule_ids": [
+    "regular_runner",
+    "wide_feet",
+    "lasting_economy",
+    "budget_180",
+    "light_305"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My feet are wide.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $180.",
+    "I want a light shoe, under 305 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L2.FitMorph.1.2.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "Saucony Ride 19",
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 28
+  },
+  {
+   "qid": "k5-027",
+   "k": 5,
+   "rule_ids": [
+    "regular_runner",
+    "wide_feet",
+    "lasting_economy",
+    "budget_170",
+    "light_320"
+   ],
+   "conditions": [
+    "I run regularly, several times a week.",
+    "My feet are wide.",
+    "I log high mileage and want the shoe to keep its efficiency past 450 km.",
+    "My budget is at most $170.",
+    "I want a light shoe, under 320 g in a men's US 9."
+   ],
+   "finding_ids": [
+    "RS.L3.Altra.1.1.RD.1",
+    "RS.L2.FitMorph.1.2.RD.1",
+    "RS.L3.Nike.2.1.RD.1"
+   ],
+   "valid_answers": [
+    "Brooks Ghost 18",
+    "Brooks Adrenaline GTS 26",
+    "HOKA Clifton 11",
+    "HOKA Arahi 9",
+    "ASICS Novablast 6",
+    "Nike Vomero 18",
+    "Saucony Ride 19",
+    "Saucony Triumph 24"
+   ],
+   "pool_size": 28
+  }
+ ]
+}
