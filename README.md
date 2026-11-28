@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://vahit19.github.io/rulegate/"><img alt="Live app" src="https://img.shields.io/badge/live%20app-open-8ea2ff?style=for-the-badge"></a>
-  <a href="https://vahit19.github.io/rulegate/rulegate-tour.mp4"><img alt="60-second tour" src="https://img.shields.io/badge/tour-60%20s-c48bff?style=for-the-badge"></a>
+  <a href="https://vahit19.github.io/rulegate/rulegate-tour.mp4"><img alt="Tour video" src="https://img.shields.io/badge/tour-72%20s-c48bff?style=for-the-badge"></a>
   <img alt="Run" src="https://img.shields.io/badge/run-2026--11--28-3ddc97?style=for-the-badge">
   <img alt="Answers" src="https://img.shields.io/badge/answers-669-555?style=for-the-badge">
 </p>
@@ -34,12 +34,12 @@ Run 2026-11-28: 669 answers from Claude Opus 5.5, GPT-5.6 Sol and Gemini 3.8 Fla
 
 ## The app
 
-| Overview | Replay a real answer | Build your own question |
+| Overview | Replay a real answer | Check a pick |
 |---|---|---|
-| <img src="docs/screen-overview.jpg" alt="Overview" width="280"> | <img src="docs/screen-replay.jpg" alt="Replay" width="280"> | <img src="docs/screen-build.jpg" alt="Build" width="280"> |
-| The drop, the fix and a real broken answer, at a glance. | Every model's pick, condition by condition, with the finding behind each condition. | Tick conditions; every shoe is checked instantly against its published spec. |
+| <img src="docs/screen-overview.jpg" alt="Overview" width="280"> | <img src="docs/screen-replay.jpg" alt="Replay" width="280"> | <img src="docs/screen-build.jpg" alt="Check a pick" width="280"> |
+| The drop, the fix and a real broken answer, at a glance. | Every model's pick, condition by condition, with the finding behind each condition. | Enter the shopper's conditions and the model's picks; the check returns the first pick that fits, or "cannot verify". |
 
-Open it at **[vahit19.github.io/rulegate](https://vahit19.github.io/rulegate/)**. No login, no key; every answer and spec table can be downloaded as CSV.
+Open it at **[vahit19.github.io/rulegate](https://vahit19.github.io/rulegate/)**. No login, no key; every answer and spec table can be downloaded as CSV. The **API** page shows the request and response shape for running the check next to any model.
 
 ## How it works
 

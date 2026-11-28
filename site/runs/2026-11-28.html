@@ -5,199 +5,228 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>RuleGate · Shopping Rule Check</title>
 <meta name="description" content="When a shopper adds conditions, AI picks break them. A rule check grounded in verified findings catches every break.">
-<meta name="theme-color" content="#06080d">
+<meta name="theme-color" content="#0a0b0d">
 <meta property="og:type" content="website">
 <meta property="og:title" content="RuleGate: AI shopping picks, checked condition by condition">
 <meta property="og:description" content="Add conditions and AI picks start breaking them. A rule check grounded in verified findings catches every break.">
 <meta property="og:image" content="../og.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%238ea2ff'/%3E%3Cstop offset='1' stop-color='%23c48bff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Cpath d='M18 33l9 9 19-20' stroke='white' stroke-width='7' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%237381ff'/%3E%3Cpath d='M19 33l9 9 17-19' stroke='white' stroke-width='6' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#06080d;--panel:rgba(16,19,28,.72);--ink:#eef1f7;--muted:#8f98ab;--faint:#5e6679;--line:rgba(255,255,255,.08);--glass:rgba(255,255,255,.04);--glass2:rgba(255,255,255,.07);
---raw:#ff6b6b;--ok:#3ddc97;--warn:#ffc857;--accent:#8ea2ff;--accent2:#c48bff;--chip:rgba(255,255,255,.06);--shadow:0 12px 40px rgba(0,0,0,.45);--r:16px}
-:root[data-theme="light"]{--bg:#eef1f8;--panel:rgba(255,255,255,.72);--ink:#141824;--muted:#5d6577;--faint:#8a92a3;--line:rgba(20,24,36,.09);--glass:rgba(255,255,255,.65);--glass2:rgba(255,255,255,.9);
---raw:#d6453a;--ok:#13875e;--warn:#a46a00;--accent:#3d5afe;--accent2:#8e44ec;--chip:rgba(20,24,36,.05);--shadow:0 10px 30px rgba(20,24,36,.08)}
+:root{--bg:#0a0b0d;--s1:#111215;--s2:#16171b;--s3:#1d1e23;--line:#23252b;--line2:#30323a;--ink:#ececef;--muted:#9a9ca7;--faint:#6c6e79;
+--accent:#7381ff;--accent-soft:rgba(115,129,255,.13);--ok:#3ecf8e;--ok-soft:rgba(62,207,142,.11);--bad:#f2555a;--bad-soft:rgba(242,85,90,.11);--warn:#f5b041;--warn-soft:rgba(245,176,65,.12);
+--raw:var(--bad);--chip:var(--s3);--glass2:var(--s2);--r:10px;color-scheme:dark}
+:root[data-theme="light"]{--bg:#f6f6f8;--s1:#ffffff;--s2:#f6f6f8;--s3:#eeeef1;--line:#e5e5e9;--line2:#d5d6dc;--ink:#17181c;--muted:#5d5f69;--faint:#8b8d97;
+--accent:#4f5eea;--accent-soft:rgba(79,94,234,.09);--ok:#16955a;--ok-soft:rgba(22,149,90,.09);--bad:#d6333a;--bad-soft:rgba(214,51,58,.08);--warn:#a8700f;--warn-soft:rgba(168,112,15,.1);color-scheme:light}
 *{box-sizing:border-box}
-html{background:var(--bg)}html,body{margin:0;height:100%;color:var(--ink);font:14.5px/1.55 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
-body::before{content:"";position:fixed;inset:-20%;z-index:-1;pointer-events:none;
-background:radial-gradient(38% 32% at 18% 8%,rgba(142,162,255,.20),transparent 70%),radial-gradient(32% 30% at 88% 12%,rgba(196,139,255,.16),transparent 70%),radial-gradient(45% 40% at 75% 90%,rgba(61,220,151,.10),transparent 70%),radial-gradient(28% 28% at 8% 85%,rgba(255,107,107,.08),transparent 70%)}
-.app{display:grid;grid-template-columns:248px 1fr;height:100vh}
-.side{border-right:1px solid var(--line);background:var(--panel);backdrop-filter:blur(22px) saturate(150%);-webkit-backdrop-filter:blur(22px) saturate(150%);padding:20px 14px;display:flex;flex-direction:column;gap:6px}
-.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:16px;padding:4px 8px 18px}
-.logo{width:32px;height:32px;border-radius:10px;background:linear-gradient(135deg,var(--accent),var(--accent2));box-shadow:0 0 26px rgba(142,162,255,.5);display:grid;place-items:center;color:#fff}
-.brand small{display:block;font-weight:500;font-size:11.5px;color:var(--muted);letter-spacing:.02em}
-.nav{display:flex;align-items:center;gap:10px;padding:9px 10px;border-radius:10px;color:var(--muted);cursor:pointer;border:1px solid transparent;font-weight:500;user-select:none;white-space:nowrap}
-.nav svg{width:18px;height:18px;flex:none;stroke:currentColor;fill:none;stroke-width:1.8}
-.nav:hover{background:var(--glass);color:var(--ink)}
-.nav.on{background:linear-gradient(135deg,rgba(142,162,255,.16),rgba(196,139,255,.10));border-color:rgba(142,162,255,.25);color:var(--ink)}
-.nav:focus-visible,button:focus-visible,select:focus-visible,.qi:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-.side .grow{flex:1}
-.sidecard{border:1px solid var(--line);border-radius:12px;padding:12px;background:var(--glass);font-size:12.5px;color:var(--muted)}
-.sidecard b{color:var(--ink)}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font:13.5px/1.55 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased;font-feature-settings:"cv11","ss01"}
+.app{display:grid;grid-template-columns:232px 1fr;height:100vh}
+/* sidebar */
+.side{border-right:1px solid var(--line);background:var(--s1);padding:14px 10px;display:flex;flex-direction:column;gap:2px;overflow:auto}
+.brand{display:flex;align-items:center;gap:10px;font-weight:650;font-size:14.5px;padding:4px 8px 14px}
+.logo{width:26px;height:26px;border-radius:7px;background:var(--accent);display:grid;place-items:center;flex:none}
+.logo svg{width:15px;height:15px;stroke:#fff;fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.brand small{display:block;font-weight:500;font-size:11.5px;color:var(--faint)}
+.sec{font-size:11px;font-weight:600;color:var(--faint);padding:14px 10px 6px;letter-spacing:.02em}
+.nav{display:flex;align-items:center;gap:10px;height:32px;padding:0 10px;border-radius:7px;color:var(--muted);cursor:pointer;font-weight:500;user-select:none;white-space:nowrap}
+.nav svg{width:16px;height:16px;flex:none;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.nav:hover{background:var(--s2);color:var(--ink)}
+.nav.on{background:var(--s3);color:var(--ink)}
+.nav .new{margin-left:auto;font-size:10.5px;color:var(--accent);border:1px solid var(--accent-soft);background:var(--accent-soft);border-radius:5px;padding:0 6px;line-height:18px}
+.nav:focus-visible,button:focus-visible,select:focus-visible,.qi:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.side .grow{flex:1;min-height:16px}
+.sidecard{border:1px solid var(--line);border-radius:8px;padding:10px 12px;font-size:12px;color:var(--muted);line-height:1.7}
+.sidecard b{color:var(--ink);font-weight:600;font-variant-numeric:tabular-nums}
+/* top bar */
 main{overflow:auto;position:relative}
-.bar{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 28px;border-bottom:1px solid var(--line);background:var(--panel);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px)}
-.bar h1{font-size:18px;margin:0;font-weight:700;letter-spacing:-.01em}.bar .sub{color:var(--muted);font-size:12.5px}
-.pill{display:inline-flex;align-items:center;gap:7px;font-size:12px;color:var(--muted);padding:6px 11px;border:1px solid var(--line);border-radius:999px;background:var(--glass);white-space:nowrap}
-.dot{width:7px;height:7px;border-radius:50%;background:var(--ok);box-shadow:0 0 10px var(--ok)}
-.content{padding:24px 28px 40px;max-width:1280px}
-.view{display:none;animation:fade .25s ease}.view.on{display:block}
-@keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
-.card{background:var(--glass);border:1px solid var(--line);border-radius:var(--r);padding:18px;backdrop-filter:blur(18px) saturate(140%);-webkit-backdrop-filter:blur(18px) saturate(140%);box-shadow:var(--shadow)}
-.card h3{font-size:14px;margin:0 0 4px;font-weight:650}.card .cap{color:var(--muted);font-size:12.5px;margin:0 0 10px}
-.hero{display:grid;grid-template-columns:1.35fr 1fr;gap:16px;margin-bottom:16px}
-.hero h2{font-size:clamp(22px,2.6vw,30px);line-height:1.15;margin:0 0 10px;letter-spacing:-.02em;font-weight:800}
-.grad{background:linear-gradient(90deg,var(--accent),var(--accent2) 55%,var(--ok));-webkit-background-clip:text;background-clip:text;color:transparent}
-.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:16px}
-.kpi{position:relative;overflow:hidden}.kpi::after{content:"";position:absolute;right:-50px;bottom:-60px;width:150px;height:150px;border-radius:50%;background:radial-gradient(closest-side,var(--glow,rgba(142,162,255,.25)),transparent);pointer-events:none}
-.kpi .n{font-size:30px;font-weight:800;letter-spacing:-.02em;line-height:1.1}.kpi .l{color:var(--muted);font-size:12.5px;margin-top:4px}
-.raw{color:var(--raw)}.ok{color:var(--ok)}.warn{color:var(--warn)}
-.g2{display:grid;grid-template-columns:1fr 1fr;gap:16px}.g3{display:grid;grid-template-columns:2fr 1fr;gap:16px}
+.bar{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:12px;height:56px;padding:0 28px;border-bottom:1px solid var(--line);background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.crumb{font-size:12px;color:var(--faint)}.bar h1{font-size:14.5px;margin:0;font-weight:600}
+.bar .sub{display:none}
+.runpick{display:inline-flex;align-items:center;gap:8px;font-size:12px;color:var(--muted)}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--ok)}
+.iconbtn{width:32px;padding:0;display:grid;place-items:center}.iconbtn svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.8}
+.content{padding:24px 28px 40px;max-width:1240px}
+.view{display:none}.view.on{display:block}
+/* type + surfaces */
+.card{background:var(--s1);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px}
+.card h3{font-size:13.5px;margin:0 0 2px;font-weight:600}.card .cap,.cap{color:var(--muted);font-size:12.5px;margin:0 0 12px}
+.card-h{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:12px}.card-h .cap{margin:0}
+.muted{color:var(--muted)}.faint{color:var(--faint)}
+.raw{color:var(--bad)}.ok{color:var(--ok)}.warn{color:var(--warn)}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:16px}.g3{display:grid;grid-template-columns:1.65fr 1fr;gap:16px}
 .mt{margin-top:16px}
-select,button,input{font:inherit;color:var(--ink);background:var(--glass2);border:1px solid var(--line);border-radius:10px;padding:8px 11px}
-select option{background:#151a26;color:#eef1f7}
-button{cursor:pointer;transition:transform .15s,box-shadow .15s,background .15s}button:hover{transform:translateY(-1px);box-shadow:0 6px 20px rgba(142,162,255,.2)}
-.btn-grad{background:linear-gradient(135deg,var(--accent),var(--accent2));border:0;color:#fff;font-weight:600}
-.seg{display:flex;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--glass)}
-.seg button{flex:1;border:0;border-radius:0;background:transparent;padding:7px 10px;color:var(--muted)}.seg button:hover{transform:none;box-shadow:none;color:var(--ink)}.seg button.on{background:rgba(142,162,255,.18);color:var(--ink)}
-.chips{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}.chip{background:var(--chip);border:1px solid var(--line);border-radius:999px;padding:4px 11px;font-size:13px}
-table{width:100%;border-collapse:collapse;font-size:13.5px}th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top}
-th{color:var(--faint);font-weight:600;font-size:11px;text-transform:uppercase;letter-spacing:.06em}
-th.sort{cursor:pointer}th.sort:hover{color:var(--ink)}th.sort::after{content:" ↕";opacity:.4}
-tbody tr:hover{background:rgba(255,255,255,.025)}
-code{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:12.5px;background:var(--chip);padding:2px 6px;border-radius:6px}
-.v{font-weight:700;white-space:nowrap}.v.pass{color:var(--ok)}.v.fail{color:var(--raw)}.v.unknown{color:var(--warn)}
+.g2>*,.g3>*,.bw>*,.ws>*,.mgrid>*{min-width:0}
+/* controls */
+select,button,input{font:inherit;color:var(--ink)}
+button,.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;height:32px;padding:0 12px;border-radius:7px;border:1px solid var(--line2);background:var(--s2);cursor:pointer;font-weight:500;font-size:13px;white-space:nowrap;text-decoration:none;color:var(--ink)}
+button:hover,.btn:hover{background:var(--s3);text-decoration:none}
+.btn-primary,.btn-grad{background:var(--accent);border-color:var(--accent);color:#fff}.btn-primary:hover,.btn-grad:hover{background:var(--accent);filter:brightness(1.08)}
+select{height:32px;padding:0 28px 0 10px;border-radius:7px;border:1px solid var(--line2);background:var(--s2) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%238b8d97' fill='none' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat right 10px center;-webkit-appearance:none;appearance:none;cursor:pointer;max-width:100%}
+.seg{display:flex;border:1px solid var(--line2);border-radius:7px;overflow:hidden;background:var(--s2);padding:2px;gap:2px}
+.seg button{flex:1;height:26px;border:0;border-radius:5px;background:transparent;color:var(--muted);padding:0 8px}.seg button:hover{color:var(--ink);background:transparent}.seg button.on{background:var(--s1);color:var(--ink);box-shadow:0 0 0 1px var(--line2)}
+:root[data-theme="light"] .seg button.on{box-shadow:0 1px 2px rgba(0,0,0,.08),0 0 0 1px var(--line2)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 12px}.chip{background:var(--s2);border:1px solid var(--line);border-radius:6px;padding:3px 9px;font-size:12.5px}
+/* tables */
+table{width:100%;border-collapse:collapse;font-size:13px}th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--muted);font-weight:500;font-size:12px;white-space:nowrap}
+td{font-variant-numeric:tabular-nums}tbody tr:last-child td{border-bottom:0}
+th.sort{cursor:pointer;user-select:none}th.sort:hover{color:var(--ink)}th.sort::after{content:" ↕";opacity:.45}
+tbody tr:hover{background:var(--s2)}
+code,pre{font-family:"JetBrains Mono",ui-monospace,monospace}
+code{font-size:12px;background:var(--s3);padding:1px 6px;border-radius:5px}
+.v{font-weight:600;white-space:nowrap}.v.pass{color:var(--ok)}.v.fail{color:var(--bad)}.v.unknown{color:var(--warn)}
 a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
-.badge{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:3px 10px;font-size:12px;font-weight:600;border:1px solid transparent;white-space:nowrap}
-.b-ok{background:rgba(61,220,151,.12);color:var(--ok);border-color:rgba(61,220,151,.3)}
-.b-bad{background:rgba(255,107,107,.12);color:var(--raw);border-color:rgba(255,107,107,.3)}
-.b-warn{background:rgba(255,200,87,.12);color:var(--warn);border-color:rgba(255,200,87,.3)}
+.badge{display:inline-flex;align-items:center;gap:6px;border-radius:6px;padding:2px 8px;font-size:12px;font-weight:550;white-space:nowrap;line-height:18px}
+.b-ok{background:var(--ok-soft);color:var(--ok)}.b-bad{background:var(--bad-soft);color:var(--bad)}.b-warn{background:var(--warn-soft);color:var(--warn)}.b-n{background:var(--s3);color:var(--muted)}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:12px;color:var(--muted);padding:2px 8px;border:1px solid var(--line);border-radius:6px;white-space:nowrap}
 .scroll{overflow:auto}
 details summary{cursor:pointer;color:var(--muted)}
-.ws{display:grid;grid-template-columns:340px 1fr;gap:16px;height:calc(100vh - 128px)}
-.qlist{display:flex;flex-direction:column;min-height:0}
-.qtools{display:flex;flex-direction:column;gap:8px;margin-bottom:10px}
+/* overview */
+.intro{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:20px}
+.eyebrow{font-size:12px;color:var(--muted);display:flex;align-items:center;gap:8px;margin-bottom:8px}
+.intro h2{font-size:22px;line-height:1.25;margin:0 0 8px;font-weight:650;letter-spacing:-.015em;max-width:760px}
+.lead{color:var(--muted);margin:0;max-width:760px;font-size:13.5px}
+.actions{display:flex;gap:8px;flex-wrap:wrap;flex:none}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-bottom:16px;border:1px solid var(--line);border-radius:var(--r);background:var(--s1);overflow:hidden}
+.kpi{padding:14px 18px;border-right:1px solid var(--line)}.kpi:last-child{border-right:0}
+.kpi .l{color:var(--muted);font-size:12px}.kpi .n{font-size:24px;font-weight:650;letter-spacing:-.02em;line-height:1.3;margin-top:2px;font-variant-numeric:tabular-nums}.kpi .f{color:var(--faint);font-size:12px}
+.exgrid{display:grid;grid-template-columns:2.1fr 1fr 1.3fr 1fr 1fr;gap:0;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.exgrid>div{padding:10px 12px;border-right:1px solid var(--line)}.exgrid>div:last-child{border-right:0}
+.lbl{font-size:11.5px;color:var(--faint);margin-bottom:3px}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin-top:8px}.legend i{display:inline-block;width:14px;height:2px;border-radius:2px;margin-right:6px;vertical-align:middle}
+.flow,#byModel{display:block;width:100%;max-width:470px;height:auto;margin:0 auto}
+/* replay */
+.ws{display:grid;grid-template-columns:330px 1fr;gap:16px;height:calc(100vh - 104px)}
+.qlist{display:flex;flex-direction:column;min-height:0;padding:0}
+.qtools{display:flex;flex-direction:column;gap:8px;padding:14px;border-bottom:1px solid var(--line)}
 .qcount{font-size:12px;color:var(--muted)}
-.qitems{overflow:auto;flex:1;display:flex;flex-direction:column;gap:6px;padding-right:4px}
-.qi{border:1px solid var(--line);border-radius:12px;padding:10px 12px;cursor:pointer;background:var(--glass);font-size:13px}
-.qi:hover{border-color:rgba(142,162,255,.35)}.qi.on{border-color:var(--accent);background:rgba(142,162,255,.10)}
-.qi .meta{display:flex;justify-content:space-between;align-items:center;margin-bottom:4px;color:var(--faint);font-size:11.5px}
-.dots{display:flex;gap:4px}.dots i{width:8px;height:8px;border-radius:50%;display:block}
+.qitems{overflow:auto;flex:1}
+.qi{padding:10px 14px;cursor:pointer;font-size:12.5px;border-bottom:1px solid var(--line);color:var(--ink);box-shadow:inset 2px 0 0 transparent}
+.qi:hover{background:var(--s2)}.qi.on{background:var(--accent-soft);box-shadow:inset 2px 0 0 var(--accent)}
+.qi .meta{display:flex;justify-content:space-between;align-items:center;margin-bottom:3px;color:var(--faint);font-size:11.5px}
+.dots{display:flex;gap:4px}.dots i{width:7px;height:7px;border-radius:50%;display:block}
 .detail{overflow:auto;min-height:0}
 .mgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(440px,1fr));gap:12px}
-.mcard{border:1px solid var(--line);border-radius:14px;padding:14px;background:var(--glass)}
-.mcard.bad{border-color:rgba(255,107,107,.35)}
+.mcard{border:1px solid var(--line);border-radius:8px;padding:14px;background:var(--s1)}
+.mcard.bad{border-color:color-mix(in srgb,var(--bad) 35%,var(--line))}
 .mhead{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px}
-.mhead strong{font-size:14px}
-.pick{font-size:13px;color:var(--muted);margin-bottom:8px}.pick b{color:var(--ink)}
-.ff{border:1px solid rgba(61,220,151,.35);background:rgba(61,220,151,.07);border-radius:14px;padding:14px;margin-top:12px}
-.flow{width:100%;height:auto}
-.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin-top:6px}.legend i{display:inline-block;width:14px;height:3px;border-radius:2px;margin-right:6px;vertical-align:middle}
+.mhead strong{font-size:13.5px;font-weight:600}
+.pick{font-size:12.5px;color:var(--muted);margin-bottom:6px}.pick b{color:var(--ink);font-weight:600}
+.ff{border:1px solid color-mix(in srgb,var(--ok) 30%,var(--line));background:var(--ok-soft);border-radius:8px;padding:12px 14px;margin-top:12px;font-size:13px}
+.help{font-size:12px;color:var(--muted);display:flex;gap:14px;flex-wrap:wrap;margin:0 0 12px}.help i{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:5px}
 .empty{color:var(--muted);padding:30px;text-align:center}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:16px}
-.step{display:flex;gap:12px;align-items:flex-start}
-.step .num{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-weight:800;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;box-shadow:0 0 18px rgba(142,162,255,.45)}
-@media (max-width:980px){.steps{grid-template-columns:1fr}}
-.bw{display:grid;grid-template-columns:320px 1fr;gap:16px}
-.cond{display:flex;gap:10px;align-items:flex-start;padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--glass);margin-bottom:8px;cursor:pointer}
-.cond.on{border-color:var(--accent);background:rgba(142,162,255,.10)}
-.cond input[type=checkbox]{width:18px;height:18px;accent-color:var(--accent);margin-top:2px;flex:none}
-.cond .t{font-weight:600;font-size:13.5px}.cond .s{font-size:12px;color:var(--muted)}
-input[type=range]{width:100%;accent-color:var(--accent);padding:0;background:none;border:0;margin-top:8px}
-.rv{font-weight:700;color:var(--accent)}
-.result-head{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}
-.big{font-size:28px;font-weight:800;letter-spacing:-.02em}
-tr.fit td:first-child{box-shadow:inset 3px 0 0 var(--ok)}tr.nofit{opacity:.55}
-@media (max-width:980px){.bw{grid-template-columns:1fr}}
-.help{font-size:12.5px;color:var(--muted);display:flex;gap:14px;flex-wrap:wrap;margin:0 0 12px}.help i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px}
-@media (max-width:980px){.app{grid-template-columns:1fr;height:auto}.side::-webkit-scrollbar{display:none}.side{scrollbar-width:none;flex-direction:row;overflow:auto;padding:10px;position:sticky;top:0;z-index:10}.side .grow,.sidecard,.brand small{display:none}.brand{padding:4px 8px}
- main{overflow:visible}.hero,.g2,.g3,.ws,.mgrid{grid-template-columns:1fr}.kpis{grid-template-columns:1fr 1fr}.ws{height:auto}.qitems{max-height:320px}.content{padding:16px}.bar{padding:12px 16px;position:static}.bar .pill{display:none}}
-
-/* ---- frosted glass layer ---- */
-.blobs{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
-.blobs i{position:absolute;border-radius:50%;filter:blur(90px);opacity:.38;animation:drift 26s ease-in-out infinite alternate}
-.blobs i:nth-child(1){width:520px;height:520px;left:-120px;top:-140px;background:#5b6cff}
-.blobs i:nth-child(2){width:460px;height:460px;right:-120px;top:10%;background:#b05cff;animation-duration:32s}
-.blobs i:nth-child(3){width:520px;height:520px;right:18%;bottom:-220px;background:#16c88a;opacity:.38;animation-duration:38s}
-.blobs i:nth-child(4){width:340px;height:340px;left:22%;bottom:8%;background:#ff5e7e;opacity:.28;animation-duration:30s}
-@keyframes drift{0%{transform:translate(0,0) scale(1)}50%{transform:translate(60px,40px) scale(1.08)}100%{transform:translate(-40px,70px) scale(.95)}}
-@media (prefers-reduced-motion:reduce){.blobs i{animation:none}}
-body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.06;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
-.card,.mcard,.qi,.cond,.sidecard{position:relative;background:linear-gradient(145deg,rgba(255,255,255,.085),rgba(255,255,255,.025));border:1px solid rgba(255,255,255,.10);
- box-shadow:inset 0 1px 0 rgba(255,255,255,.12),inset 0 0 0 1px rgba(255,255,255,.02),0 20px 50px rgba(0,0,0,.35);backdrop-filter:blur(26px) saturate(170%);-webkit-backdrop-filter:blur(26px) saturate(170%)}
-.card::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;background:linear-gradient(135deg,rgba(255,255,255,.35),rgba(255,255,255,0) 35%,rgba(255,255,255,0) 65%,rgba(142,162,255,.35));
- -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
-.side,.bar{background:linear-gradient(180deg,rgba(14,17,26,.55),rgba(14,17,26,.35));backdrop-filter:blur(30px) saturate(170%);-webkit-backdrop-filter:blur(30px) saturate(170%)}
-.nav.on{box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 8px 24px rgba(91,108,255,.18)}
-.qi.on,.cond.on{background:linear-gradient(145deg,rgba(142,162,255,.22),rgba(196,139,255,.08));border-color:rgba(142,162,255,.55)}
-.mcard.bad{background:linear-gradient(145deg,rgba(255,107,107,.12),rgba(255,255,255,.02));border-color:rgba(255,107,107,.35)}
-.ff{background:linear-gradient(145deg,rgba(61,220,151,.14),rgba(61,220,151,.03));backdrop-filter:blur(20px)}
-select,button,input:not([type=range]):not([type=checkbox]){background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.12);backdrop-filter:blur(12px)}
-.btn-grad{box-shadow:0 8px 24px rgba(142,162,255,.35),inset 0 1px 0 rgba(255,255,255,.3)}
-:root[data-theme="light"] .card,:root[data-theme="light"] .mcard,:root[data-theme="light"] .qi,:root[data-theme="light"] .cond,:root[data-theme="light"] .sidecard{background:linear-gradient(145deg,rgba(255,255,255,.75),rgba(255,255,255,.45));border-color:rgba(255,255,255,.7);box-shadow:inset 0 1px 0 #fff,0 16px 40px rgba(40,50,90,.10)}
-:root[data-theme="light"] .side,:root[data-theme="light"] .bar{background:linear-gradient(180deg,rgba(255,255,255,.65),rgba(255,255,255,.45))}
-:root[data-theme="light"] .blobs i{opacity:.35}
+/* check a pick */
+.bw{display:grid;grid-template-columns:310px 1fr;gap:16px;align-items:start}
+.cond{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border:1px solid var(--line);border-radius:8px;margin-bottom:6px;cursor:pointer;background:var(--s1)}
+.cond:hover{border-color:var(--line2)}.cond.on{border-color:color-mix(in srgb,var(--accent) 55%,var(--line));background:var(--accent-soft)}
+.cond input[type=checkbox]{width:16px;height:16px;accent-color:var(--accent);margin:2px 0 0;flex:none}
+.cond .t{font-weight:550;font-size:13px}.cond .s{font-size:12px;color:var(--muted)}
+input[type=range]{width:100%;accent-color:var(--accent);margin:8px 0 0}
+.rv{font-weight:600;color:var(--accent);font-variant-numeric:tabular-nums}
+.picks{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.picks label{font-size:12px;color:var(--muted);display:flex;flex-direction:column;gap:4px}
+.verdict{margin-top:14px;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.vhead{display:flex;align-items:center;gap:10px;padding:12px 14px;border-bottom:1px solid var(--line);font-weight:600}
+.vhead.okv{background:var(--ok-soft)}.vhead.warnv{background:var(--warn-soft)}.vhead.nv{color:var(--muted);font-weight:500;border-bottom:0}
+.vrow{display:grid;grid-template-columns:28px 1.2fr 2fr auto;gap:10px;align-items:center;padding:9px 14px;border-bottom:1px solid var(--line);font-size:12.5px}.vrow:last-child{border-bottom:0}
+.rank{width:22px;height:22px;border-radius:6px;background:var(--s3);display:grid;place-items:center;font-size:11.5px;color:var(--muted);font-weight:600}
+.ticks{display:flex;flex-wrap:wrap;gap:4px}
+.result-head{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+.big{font-size:18px;font-weight:600;letter-spacing:-.01em}
+tr.fit td:first-child{box-shadow:inset 2px 0 0 var(--ok)}tr.nofit{opacity:.5}
+/* api */
+.codehead{display:flex;justify-content:space-between;align-items:center;padding:8px 12px;border-bottom:1px solid var(--line);font-size:12px;color:var(--muted)}
+.codebox{border:1px solid var(--line);border-radius:8px;background:var(--s2);overflow:hidden;min-width:0}
+pre{margin:0;padding:12px 14px;font-size:12px;line-height:1.6;overflow:auto;max-height:520px;color:var(--ink)}
+.k{color:var(--accent)}.s{color:var(--ok)}.nn{color:var(--warn)}
+.method{font-family:"JetBrains Mono",monospace;font-size:11.5px;font-weight:600;color:var(--ok);background:var(--ok-soft);padding:1px 6px;border-radius:4px;margin-right:6px}
+.fieldtbl td:first-child{font-family:"JetBrains Mono",monospace;font-size:12px;white-space:nowrap}
+.foot{font-size:12px;margin-top:28px;color:var(--faint)}
+/* modal */
+#tourModal{display:none;position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.7);align-items:center;justify-content:center;padding:16px}
+@media (max-width:1100px){.exgrid{grid-template-columns:1fr 1fr}.exgrid>div{border-bottom:1px solid var(--line)}.exgrid>div:first-child{grid-column:1/-1}}
+@media (max-width:980px){.app{grid-template-columns:1fr;height:auto}.side{flex-direction:row;align-items:center;overflow:auto;padding:8px;position:sticky;top:0;z-index:10;border-right:0;border-bottom:1px solid var(--line);scrollbar-width:none}.side::-webkit-scrollbar{display:none}
+ .side .grow,.sidecard,.brand small,.sec,.nav .new{display:none}.brand{padding:0 8px}
+ main{overflow:visible}.g2,.g3,.ws,.mgrid,.bw,.picks{grid-template-columns:1fr}.kpis{grid-template-columns:1fr 1fr}.kpi:nth-child(2){border-right:0}.kpi:nth-child(-n+2){border-bottom:1px solid var(--line)}
+ .ws{height:auto}.qitems{max-height:340px}.content{padding:16px}.bar{padding:0 16px;position:static}.runpick .lbltxt{display:none}.intro{flex-direction:column;align-items:flex-start}.vrow{grid-template-columns:28px 1fr}.vrow>:nth-child(3),.vrow>:nth-child(4){grid-column:2}}
 </style>
 </head>
 <body>
 <noscript><div style="padding:24px;font:16px system-ui;color:#eee;background:#111">This page needs JavaScript to draw the charts and replay the recorded answers.</div></noscript>
-<div id="tourModal" role="dialog" aria-modal="true" aria-label="RuleGate tour video" style="display:none;position:fixed;inset:0;z-index:50;background:rgba(3,5,10,.72);backdrop-filter:blur(8px);align-items:center;justify-content:center;padding:16px">
-  <div class="card" style="width:min(960px,100%);padding:12px"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px"><h3 style="margin:0">RuleGate in 60 seconds</h3><button id="tourClose" aria-label="Close video">✕</button></div>
-  <video id="tourVid" src="../rulegate-tour.mp4" poster="../rulegate-tour.jpg" controls preload="none" playsinline style="width:100%;border-radius:12px;display:block"></video></div></div>
-<div class="blobs" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<div id="tourModal" role="dialog" aria-modal="true" aria-label="RuleGate tour video">
+  <div class="card" style="width:min(960px,100%);padding:12px"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px"><h3 style="margin:0">RuleGate tour</h3><button id="tourClose" class="iconbtn" aria-label="Close video">✕</button></div>
+  <video id="tourVid" src="../rulegate-tour.mp4" poster="../rulegate-tour.jpg" controls preload="none" playsinline style="width:100%;border-radius:8px;display:block"></video></div></div>
 <div class="app">
   <aside class="side">
-    <div class="brand"><div class="logo">✓</div><div>RuleGate<small>Shopping rule check</small></div></div>
-    <div class="nav on" data-go="overview" tabindex="0" role="button"><svg viewBox="0 0 24 24"><path d="M3 13h8V3H3zM13 21h8V11h-8zM3 21h8v-6H3zM13 3v6h8V3z"/></svg>Overview</div>
-    <div class="nav" data-go="replay" tabindex="0" role="button"><svg viewBox="0 0 24 24"><path d="M5 3l14 9-14 9z"/></svg>Replay answers</div>
-    <div class="nav" data-go="build" tabindex="0" role="button"><svg viewBox="0 0 24 24"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></svg>Build a question</div>
-    <div class="nav" data-go="rules" tabindex="0" role="button"><svg viewBox="0 0 24 24"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg>Rules &amp; evidence</div>
-    <div class="nav" data-go="catalog" tabindex="0" role="button"><svg viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h18"/></svg>Shoe specs</div>
-    <div class="nav" data-go="method" tabindex="0" role="button"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg>Method &amp; limits</div>
+    <div class="brand"><div class="logo"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div><div>RuleGate<small>Shopping rule check</small></div></div>
+    <div class="sec">Workspace</div>
+    <div class="nav on" data-go="overview" tabindex="0" role="button"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg>Overview</div>
+    <div class="nav" data-go="build" tabindex="0" role="button"><svg viewBox="0 0 24 24"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg>Check a pick</div>
+    <div class="nav" data-go="replay" tabindex="0" role="button"><svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg>Replay answers</div>
+    <div class="sec">Evidence</div>
+    <div class="nav" data-go="rules" tabindex="0" role="button"><svg viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg>Rules &amp; evidence</div>
+    <div class="nav" data-go="catalog" tabindex="0" role="button"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg>Shoe specs</div>
+    <div class="sec">Integrate</div>
+    <div class="nav" data-go="api" tabindex="0" role="button"><svg viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg>API<span class="new">spec</span></div>
+    <div class="nav" data-go="method" tabindex="0" role="button"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>Method &amp; limits</div>
     <div class="grow"></div>
     <div class="sidecard" id="sidecard"></div>
   </aside>
   <main>
-    <div class="bar"><div><h1 id="vtitle">Overview</h1><div class="sub" id="vsub"></div></div>
-      <div style="display:flex;gap:8px;align-items:center"><label class="pill" for="runSel" style="padding:3px 6px 3px 11px"><span class="dot"></span>Test run <select id="runSel" aria-label="Choose a recorded run" style="padding:4px 8px;border-radius:999px"></select></label><button id="themeBtn" aria-label="Toggle theme">☀</button></div></div>
+    <div class="bar"><div><div class="crumb">RuleGate / <span id="vcrumb">Workspace</span></div><h1 id="vtitle">Overview</h1><div class="sub" id="vsub"></div></div>
+      <div style="display:flex;gap:8px;align-items:center"><label class="runpick" for="runSel"><span class="dot"></span><span class="lbltxt">Test run</span><select id="runSel" aria-label="Choose a recorded run"></select></label><button id="themeBtn" class="iconbtn" aria-label="Toggle light or dark theme"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button></div></div>
     <div class="content">
 
       <section class="view on" id="v-overview">
-        <div class="hero">
-          <div class="card">
-            <h2>Add conditions to a shopping question and AI picks start breaking them. <span class="grad">A rule check grounded in verified findings catches every break.</span></h2>
-            <p class="cap" style="font-size:13.5px;margin:0">Each condition a shopper types is checked by plain code against the shoe's published spec and the <a id="guideLink" target="_blank" rel="noopener">Product.ai Buying Guide</a> finding behind it. No model grades another model.</p>
-            <button class="btn-grad" id="tourBtn" style="margin:12px 0 2px">▶ Watch the 60-second tour</button>
-            <p class="cap" style="font-size:13.5px;margin:10px 0 0">Each check is one simple row of data tied to a finding, so a rule pack built from the Truth Graph could feed it directly, for any category, without new code.</p>
-          </div>
-          <div class="card" id="hookEx" style="border-color:rgba(255,107,107,.35)"></div>
-        </div>
-        <div class="steps">
-          <div class="card step"><div class="num">1</div><div><h3>The problem</h3><p class="cap" style="margin:0">The more conditions a shopper gives, the more often the AI's first pick breaks one of them.</p></div></div>
-          <div class="card step"><div class="num">2</div><div><h3>The fix</h3><p class="cap" style="margin:0">Plain code checks each pick against the shoe's published spec and the Product.ai finding behind each condition.</p></div></div>
-          <div class="card step"><div class="num">3</div><div><h3>Try it</h3><p class="cap" style="margin:0 0 8px">Tick your own conditions, or replay a real model answer.</p><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn-grad" onclick="go('build')">Build a question</button><button onclick="go('replay')">Replay answers</button></div></div></div>
+        <div class="intro">
+          <div><div class="eyebrow" id="eyebrow"></div>
+            <h2>AI shopping picks, checked condition by condition against verified findings</h2>
+            <p class="lead">When a shopper adds conditions, the model’s first pick starts breaking them. RuleGate checks each condition with plain code, against the product’s published spec and the <a id="guideLink" target="_blank" rel="noopener">Product.ai Buying Guide</a> finding behind it. No model grades another model.</p></div>
+          <div class="actions"><button id="tourBtn">▶ Watch the tour (72 s)</button><button class="btn-primary" onclick="go('build')">Check a pick</button></div>
         </div>
         <div class="kpis" id="kpis"></div>
+        <div class="card" id="hookEx" style="margin-bottom:16px"></div>
         <div class="g3">
-          <div class="card"><h3>Picks that meet every condition</h3><p class="cap">By number of conditions in the question. Thin bars are 95% intervals. “Filter first” hands the model only shoes that pass every condition, so no condition can break for shoes with published specs.</p><svg id="chart" viewBox="0 0 760 300" role="img" aria-label="Accuracy by number of conditions"></svg>
-            <div class="legend"><span><i style="background:var(--raw)"></i>Model's first pick</span><span><i style="background:var(--ok)"></i>Rule check after the model</span><span><i style="background:var(--accent);height:0;border-top:3px dashed var(--accent)"></i>Rule check before the model (filter first)</span></div></div>
+          <div class="card"><h3>Picks that meet every condition</h3><p class="cap">By number of conditions in the question. Thin bars are 95% intervals. Filter first hands the model only shoes that pass every condition.</p><svg id="chart" viewBox="0 0 760 300" role="img" aria-label="Accuracy by number of conditions"></svg>
+            <div class="legend"><span><i style="background:var(--bad)"></i>Model’s first pick</span><span><i style="background:var(--ok)"></i>Rule check after the model</span><span><i style="background:none;border-top:2px dashed var(--accent);height:0"></i>Rule check before the model (filter first)</span></div></div>
           <div class="card"><h3>Which conditions break</h3><p class="cap">Share of questions with that condition where the first pick fails it.</p><svg id="fails" viewBox="0 0 360 250" role="img" aria-label="Condition failure rates"></svg></div>
         </div>
         <div class="g2 mt">
-          <div class="card"><h3>Every model drops as conditions stack up</h3><p class="cap">First pick meets every condition.</p><svg id="byModel" viewBox="0 0 420 230" role="img" aria-label="Accuracy by model"></svg><div class="legend" id="byModelLegend"></div></div>
-          <div class="card"><h3>How the check works</h3><p class="cap">Rules are data: a new finding is a new row, never new code.</p>
-            <svg class="flow" viewBox="0 0 420 230" role="img" aria-label="Flow">
-              <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--muted)"/></marker></defs>
-              <g font-size="12.5" fill="var(--ink)">
-                <rect x="10" y="20" width="120" height="56" rx="12" fill="var(--glass2)" stroke="var(--line)"/><text x="70" y="44" text-anchor="middle" font-weight="700">Shopper</text><text x="70" y="62" text-anchor="middle" fill="var(--muted)">1–5 conditions</text>
-                <rect x="150" y="20" width="120" height="56" rx="12" fill="var(--glass2)" stroke="var(--line)"/><text x="210" y="44" text-anchor="middle" font-weight="700">Any model</text><text x="210" y="62" text-anchor="middle" fill="var(--muted)">ranks 3 shoes</text>
-                <rect x="290" y="12" width="120" height="72" rx="12" fill="rgba(142,162,255,.12)" stroke="var(--accent)"/><text x="350" y="38" text-anchor="middle" font-weight="700">Rule check</text><text x="350" y="56" text-anchor="middle" fill="var(--muted)">finding + spec</text><text x="350" y="72" text-anchor="middle" fill="var(--muted)">pass / fail / ?</text>
-                <rect x="150" y="140" width="120" height="50" rx="12" fill="rgba(61,220,151,.10)" stroke="var(--ok)"/><text x="210" y="170" text-anchor="middle" fill="var(--ok)" font-weight="700">Verified pick</text>
-                <rect x="290" y="140" width="120" height="50" rx="12" fill="rgba(255,200,87,.10)" stroke="var(--warn)"/><text x="350" y="170" text-anchor="middle" fill="var(--warn)" font-weight="700">“Cannot verify”</text>
-                <g stroke="var(--muted)" stroke-width="1.5"><line x1="130" y1="48" x2="146" y2="48" marker-end="url(#ar)"/><line x1="270" y1="48" x2="286" y2="48" marker-end="url(#ar)"/><line x1="330" y1="84" x2="230" y2="136" marker-end="url(#ar)"/><line x1="350" y1="84" x2="350" y2="136" marker-end="url(#ar)"/></g>
+          <div class="card"><h3>Every model drops as conditions stack up</h3><p class="cap">First pick meets every condition, by number of conditions.</p><svg id="byModel" viewBox="0 0 420 230" role="img" aria-label="Accuracy by model"></svg><div class="legend" id="byModelLegend"></div></div>
+          <div class="card"><h3>How the check works</h3><p class="cap">Each check is one row of data tied to a finding, so a rule pack built from the Truth Graph can feed it directly, for any category, without new code.</p>
+            <svg class="flow" viewBox="0 0 420 210" role="img" aria-label="Flow">
+              <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--faint)"/></marker></defs>
+              <g font-size="12" fill="var(--ink)" font-family="Inter,sans-serif">
+                <rect x="10" y="20" width="120" height="56" rx="8" fill="var(--s2)" stroke="var(--line2)"/><text x="70" y="44" text-anchor="middle" font-weight="600">Shopper</text><text x="70" y="62" text-anchor="middle" fill="var(--muted)">1–5 conditions</text>
+                <rect x="150" y="20" width="120" height="56" rx="8" fill="var(--s2)" stroke="var(--line2)"/><text x="210" y="44" text-anchor="middle" font-weight="600">Any model</text><text x="210" y="62" text-anchor="middle" fill="var(--muted)">ranks 3 shoes</text>
+                <rect x="290" y="12" width="120" height="72" rx="8" fill="var(--accent-soft)" stroke="var(--accent)"/><text x="350" y="38" text-anchor="middle" font-weight="600">Rule check</text><text x="350" y="56" text-anchor="middle" fill="var(--muted)">finding + spec</text><text x="350" y="72" text-anchor="middle" fill="var(--muted)">pass / fail / unknown</text>
+                <rect x="150" y="135" width="120" height="46" rx="8" fill="var(--ok-soft)" stroke="var(--ok)"/><text x="210" y="162" text-anchor="middle" fill="var(--ok)" font-weight="600">Verified pick</text>
+                <rect x="290" y="135" width="120" height="46" rx="8" fill="var(--warn-soft)" stroke="var(--warn)"/><text x="350" y="162" text-anchor="middle" fill="var(--warn)" font-weight="600">Cannot verify</text>
+                <g stroke="var(--faint)" stroke-width="1.4"><line x1="130" y1="48" x2="146" y2="48" marker-end="url(#ar)"/><line x1="270" y1="48" x2="286" y2="48" marker-end="url(#ar)"/><line x1="330" y1="84" x2="232" y2="131" marker-end="url(#ar)"/><line x1="350" y1="84" x2="350" y2="131" marker-end="url(#ar)"/></g>
               </g>
             </svg></div>
+        </div>
+      </section>
+
+      <section class="view" id="v-build">
+        <div class="bw">
+          <div class="card">
+            <div class="card-h"><div><h3>Shopper conditions</h3><p class="cap">Tick what the shopper says.</p></div></div>
+            <div id="condBox"></div>
+            <div style="display:flex;gap:8px;margin-top:8px"><button id="exampleBtn" style="flex:1">Load a real answer</button><button id="resetBtn" style="flex:1">Clear all</button></div>
+          </div>
+          <div>
+            <div class="card">
+              <div class="card-h"><div><h3>Model’s ranked picks</h3><p class="cap">Choose up to three picks in the model’s order. The check runs in your browser; no model is called.</p></div></div>
+              <div class="picks" id="picks"></div>
+              <div class="verdict" id="verdict"></div>
+            </div>
+            <div class="card mt">
+              <div class="result-head"><div><div class="big" id="fitCount"></div><div class="cap" style="margin:0" id="fitCap"></div></div><div id="recLink"></div></div>
+              <div class="scroll"><table id="buildTbl"><thead></thead><tbody></tbody></table></div>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -216,27 +245,37 @@ select,button,input:not([type=range]):not([type=checkbox]){background:rgba(255,2
         </div>
       </section>
 
-      <section class="view" id="v-build">
-        <div class="bw">
-          <div class="card">
-            <h3>Your conditions</h3><p class="cap">Tick what the shopper says. The check runs instantly in your browser; no model is called.</p>
-            <div id="condBox"></div>
-            <button id="resetBtn" style="width:100%;margin-top:6px">Clear all</button>
-          </div>
-          <div class="card">
-            <div class="result-head"><div><div class="big" id="fitCount"></div><div class="cap" style="margin:0" id="fitCap"></div></div><div id="recLink"></div></div>
-            <div class="scroll"><table id="buildTbl"><thead></thead><tbody></tbody></table></div>
-          </div>
-        </div>
-      </section>
-
       <section class="view" id="v-rules">
         <div class="card scroll"><table id="rulesTbl"><thead><tr><th>Shopper says</th><th>What the check requires</th><th>Why (evidence)</th></tr></thead><tbody></tbody></table></div>
         <div class="card mt"><h3>From findings to rules</h3><p class="cap" style="margin:0">Each finding becomes a rule row, and every proposed rule is checked against the finding’s own text before it is used. The engine never changes; only the rule data grows.</p></div>
       </section>
 
       <section class="view" id="v-catalog">
-        <div class="card scroll"><div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap"><p class="cap" style="margin:0">Click a column to sort. Every number links to the page it was read from.</p><span style="display:flex;gap:8px;flex-wrap:wrap"><button id="csvShoes">⬇ Download specs (CSV)</button><a href="brand_check_2026-11-28.csv" download style="display:inline-flex;align-items:center;padding:8px 11px;border:1px solid var(--line);border-radius:10px;background:var(--glass2)">⬇ Brand-page check (CSV)</a></span></div><table id="shoeTbl"><thead><tr><th class="sort" data-k="name">Shoe</th><th class="sort" data-k="type">Type</th><th class="sort" data-k="heel_to_toe_drop_mm">Drop</th><th>Widths</th><th class="sort" data-k="midsole_foam_family">Foam</th><th class="sort" data-k="list_price_usd">Price</th><th class="sort" data-k="weight_g_mens9">Weight (M9)</th><th>Source</th></tr></thead><tbody></tbody></table></div>
+        <div class="card"><div class="card-h"><p class="cap">Click a column to sort. Every number links to the page it was read from.</p><span style="display:flex;gap:8px;flex-wrap:wrap"><button id="csvShoes">⬇ Download specs (CSV)</button><a class="btn" href="brand_check_2026-11-28.csv" download>⬇ Brand-page check (CSV)</a></span></div>
+          <div class="scroll"><table id="shoeTbl"><thead><tr><th class="sort" data-k="name">Shoe</th><th class="sort" data-k="type">Type</th><th class="sort" data-k="heel_to_toe_drop_mm">Drop</th><th>Widths</th><th class="sort" data-k="midsole_foam_family">Foam</th><th class="sort" data-k="list_price_usd">Price</th><th class="sort" data-k="weight_g_mens9">Weight (M9)</th><th>Source</th></tr></thead><tbody></tbody></table></div></div>
+      </section>
+
+      <section class="view" id="v-api">
+        <div class="card" style="margin-bottom:16px">
+          <div class="card-h"><div><h3>Integration</h3><p class="cap" style="max-width:780px">RuleGate sits next to any model. Your service sends the shopper’s conditions and the model’s ranked picks; RuleGate returns the first pick that meets every condition, or <code>cannot_verify</code>. In filter-first mode it returns the products that meet every condition before the model ranks them. This page shows the request and response shape; it is not a public endpoint, the check is delivered inside your own stack.</p></div></div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center"><span class="cap" style="margin:0">Example built from a recorded answer:</span><select id="apiQ" aria-label="Recorded answer used for the example"></select></div>
+        </div>
+        <div class="g2">
+          <div class="codebox"><div class="codehead"><span><span class="method">POST</span>/v1/check</span><button class="copy" data-for="apiReq" style="height:26px">Copy</button></div><pre id="apiReq"></pre></div>
+          <div class="codebox"><div class="codehead"><span>Response · 200</span><button class="copy" data-for="apiRes" style="height:26px">Copy</button></div><pre id="apiRes"></pre></div>
+        </div>
+        <div class="g2 mt">
+          <div class="codebox"><div class="codehead"><span><span class="method">POST</span>/v1/filter</span><span class="faint">filter first</span></div><pre id="apiFilter"></pre></div>
+          <div class="codebox"><div class="codehead"><span>Rule pack row</span><span class="faint">one row per condition</span></div><pre id="apiRule"></pre></div>
+        </div>
+        <div class="card mt"><h3>Response fields</h3><p class="cap">Every decision can be traced to a spec value, a rule and a finding.</p>
+          <div class="scroll"><table class="fieldtbl"><tbody>
+            <tr><td>result</td><td><code>verified</code> when a pick meets every condition; <code>cannot_verify</code> when none of the picks does.</td></tr>
+            <tr><td>product, rank_used</td><td>The first pick that meets every condition, and its place in the model’s ranking.</td></tr>
+            <tr><td>checks[]</td><td>Each pick in order, with the conditions it fails or cannot be checked on (spec not published).</td></tr>
+            <tr><td>evidence_id</td><td>The Product.ai finding behind the condition; empty for a shopper preference such as budget.</td></tr>
+            <tr><td>rules_version, specs_version</td><td>Fingerprints of the rule and spec files used, so any result can be reproduced later.</td></tr>
+          </tbody></table></div></div>
       </section>
 
       <section class="view" id="v-method">
@@ -250,7 +289,7 @@ select,button,input:not([type=range]):not([type=checkbox]){background:rgba(255,2
         </div>
       </section>
 
-      <div class="muted" style="font-size:12px;margin-top:28px">Built by Vahit FERYAD · <a href="mailto:vahit.feryat@gmail.com">vahit.feryat@gmail.com</a></div>
+      <div class="foot">Built by Vahit FERYAD · <a href="mailto:vahit.feryat@gmail.com">vahit.feryat@gmail.com</a></div>
     </div>
   </main>
 </div>
@@ -260,66 +299,76 @@ const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAl
 const pct = x => (x*100).toFixed(0)+'%';
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 $('#guideLink').href = D.guide_url;
-const COLS=['#7f9cff','#c48bff','#ffb454','#3fd0d4'];
+const COLS=['#7381ff','#3fb8c9','#e0a84a','#c27be0'];
 const MODEL_KEYS=Object.keys(D.models);
 const P = Object.fromEntries(D.products.map(p=>[p.brand+' '+p.model,p]));
+const NAMES = Object.keys(P).sort();
 const Q = Object.fromEntries(D.questions.map(q=>[q.qid,q]));
 const A = {}; D.answers.forEach(a=>(A[a.qid]=A[a.qid]||[]).push(a));
-const OPS={'<':(a,b)=>a<b,'<=':(a,b)=>a<=b,'>':(a,b)=>a>b,'>=':(a,b)=>a>=b,'==':(a,b)=>a===b,'!=':(a,b)=>a!==b,'any_of':(a,b)=>a.some(x=>b.includes(x)),'all_of':(a,b)=>b.every(x=>a.includes(x))};
-function check(rid,p){const r=D.rules[rid],v=p?.[r.field];if(v==null||(Array.isArray(v)&&!v.length))return'unknown';return OPS[r.op](v,r.value)?'pass':'fail'}
+const OPS={'<':(a,b)=>a<b,'<=':(a,b)=>a<=b,'>':(a,b)=>a>b,'>=':(a,b)=>a>=b,'==':(a,b)=>a===b,'!=':(a,b)=>a!==b,'any_of':(a,b)=>a.some(x=>b.includes(x)),'all_of':(a,b)=>b.every(x=>a.includes(x)),'in':(a,b)=>b.includes(a),'not_in':(a,b)=>!b.includes(a)};
+function checkRule(r,p){const v=p?.[r.field];if(v==null||(Array.isArray(v)&&!v.length))return'unknown';return OPS[r.op](v,r.value)?'pass':'fail'}
+function check(rid,p){return checkRule(D.rules[rid],p)}
 const UNIT={heel_to_toe_drop_mm:v=>v+' mm',list_price_usd:v=>'$'+v,weight_g_mens9:v=>v+' g'};
 function fieldText(rid,p){const r=D.rules[rid],v=p?.[r.field];if(v==null)return'not published';return Array.isArray(v)?v.join(', '):(UNIT[r.field]?UNIT[r.field](v):v)}
-const FNAME={heel_to_toe_drop_mm:'heel-to-toe drop',widths:'widths sold',midsole_foam_family:'midsole foam',list_price_usd:'price',weight_g_mens9:'weight (men\u2019s US 9)',carbon_plate:'carbon plate',type:'shoe type'};
+const FNAME={heel_to_toe_drop_mm:'heel-to-toe drop',widths:'widths sold',midsole_foam_family:'midsole foam',list_price_usd:'price',weight_g_mens9:'weight (men’s US 9)',carbon_plate:'carbon plate',type:'shoe type'};
 function need(r){const u=UNIT[r.field]||(v=>v);const v=r.value;
  switch(r.op){case'>':return `more than ${u(v)}`;case'>=':return `at least ${u(v)}`;case'<':return `under ${u(v)}`;case'<=':return `at most ${u(v)}`;
   case'!=':return `not ${v}`;case'==':return `${v}`;case'any_of':return `${v.join(' or ')} available`.replace(/_/g,' ');case'all_of':return `includes ${v.join(', ')}`.replace(/_/g,' ');default:return `${r.op} ${v}`}}
 function plainRule(r){if(r.op==='any_of')return `Must come in ${r.value.join(' or ')}`.replace(/_/g,' ')+' width';return `${(FNAME[r.field]||r.field).replace(/^./,c=>c.toUpperCase())} must be ${need(r)}`.replace('must be includes','must include').replace('must be not','must not be')}
 function evidenceLink(r){if(!r.evidence_id)return'<span class="muted">shopper preference</span>';return `<a href="${D.guide_url}#${encodeURIComponent(r.evidence_id)}" target="_blank" rel="noopener">${esc(r.evidence_id)}</a>`}
+const baseOf=rid=>rid.replace(/_\d+$/,'');
 
 const all = D.summary.by_level.filter(s=>s.model==='ALL').sort((a,b)=>a.k-b.k);
 const first=all[0], last=all[all.length-1];
 const nAns=D.answers.length, wrongAfter=D.answers.filter(a=>!a.gated_ok&&!a.gated_abstain).length;
 const nModels=MODEL_KEYS.filter(m=>D.answers.some(a=>a.model===m)).length;
+const RUN=D.runs.find(r=>r.id===D.run_id)||{};
+$('#eyebrow').innerHTML=`<span class="dot"></span>Run ${esc(D.run_id)} · ${nAns} answers · ${nModels} models · ${D.questions.length} questions · ${D.products.length} real shoes`;
 $('#kpis').innerHTML=`
- <div class="card kpi" style="--glow:rgba(255,107,107,.3)"><div class="n raw">${pct(first.raw)} → ${pct(last.raw)}</div><div class="l">first picks meeting every condition, 1 vs 5 conditions</div></div>
- <div class="card kpi" style="--glow:rgba(61,220,151,.28)"><div class="n ok">${pct(last.gated)}</div><div class="l">correct after the rule check at 5 conditions</div></div>
- <div class="card kpi" style="--glow:rgba(142,162,255,.3)"><div class="n ok">${wrongAfter} / ${nAns}</div><div class="l">answers where the check let a broken condition through</div></div>
- <div class="card kpi" style="--glow:rgba(196,139,255,.3)"><div class="n" style="color:var(--accent)">100%</div><div class="l">with the check before the model (filter first), at every condition count</div></div>`;
+ <div class="kpi"><div class="l">First pick meets every condition</div><div class="n"><span class="muted">${pct(first.raw)}</span> → <span class="raw">${pct(last.raw)}</span></div><div class="f">1 vs 5 conditions, ${nModels} models</div></div>
+ <div class="kpi"><div class="l">After the rule check</div><div class="n ok">${pct(last.gated)}</div><div class="f">at 5 conditions; the rest say “cannot verify”</div></div>
+ <div class="kpi"><div class="l">Broken conditions let through</div><div class="n ok">${wrongAfter} / ${nAns}</div><div class="f">answers checked</div></div>
+ <div class="kpi"><div class="l">Filter first</div><div class="n" style="color:var(--accent)">100%</div><div class="f">check before the model, every condition count</div></div>`;
 $('#sidecard').innerHTML=`<b>${D.questions.length}</b> shopper questions<br><b>${nAns}</b> recorded model answers<br><b>${new Set(Object.values(D.rules).map(r=>r.evidence_id).filter(Boolean)).size}</b> Product.ai findings behind the rules`;
 
 (function chart(){const W=760,H=300,L=48,R=48,T=28,B=30,svg=$("#chart");const x=k=>L+(k-1)*(W-L-R)/4,y=v=>T+(1-v)*(H-T-B);let g='';
  for(let v=0;v<=1.0001;v+=0.25){g+=`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text x="${L-8}" y="${y(v)+4}" text-anchor="end" font-size="11" fill="var(--faint)">${Math.round(v*100)}%</text>`}
  all.forEach(s=>{g+=`<text x="${x(s.k)}" y="${H-8}" text-anchor="middle" font-size="11" fill="var(--faint)">${s.k} condition${s.k>1?'s':''}</text>`});
- g+=`<defs><linearGradient id="gOk" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#3ddc97" stop-opacity=".25"/><stop offset="1" stop-color="#3ddc97" stop-opacity="0"/></linearGradient><linearGradient id="gRaw" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#ff6b6b" stop-opacity=".2"/><stop offset="1" stop-color="#ff6b6b" stop-opacity="0"/></linearGradient></defs>`;
- [['raw','var(--raw)','url(#gRaw)'],['gated','var(--ok)','url(#gOk)']].forEach(([key,col,fill])=>{
-  const pts=all.map(s=>[x(s.k),y(s[key])]);g+=`<path d="M${pts.map(p=>p.join(',')).join('L')}L${x(last.k)},${y(0)}L${x(first.k)},${y(0)}Z" fill="${fill}"/>`;
-  all.forEach(s=>{g+=`<line x1="${x(s.k)}" x2="${x(s.k)}" y1="${y(s[key+'_lo'])}" y2="${y(s[key+'_hi'])}" stroke="${col}" stroke-width="2" opacity=".45"/>`});
-  g+=`<polyline points="${pts.map(p=>p.join(',')).join(' ')}" fill="none" stroke="${col}" stroke-width="3" stroke-linejoin="round"/>`;
-  all.forEach(s=>{g+=`<circle cx="${x(s.k)}" cy="${y(s[key])}" r="5" fill="var(--bg)" stroke="${col}" stroke-width="2.5"><title>${s.k} conditions: ${pct(s[key])} (n=${s.n})</title></circle><text x="${x(s.k)+9}" y="${y(s[key])+(key==='raw'?17:-9)}" font-size="12" font-weight="600" fill="${col}">${pct(s[key])}</text>`});});
- g+=`<polyline points="${all.map(s=>x(s.k)+','+y(1)).join(' ')}" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-dasharray="7 6"/><text x="${x(3)}" y="${y(1)-10}" text-anchor="middle" font-size="11.5" font-weight="600" fill="var(--accent)">filter first: 100%</text>`;
+ [['raw','var(--bad)'],['gated','var(--ok)']].forEach(([key,col])=>{
+  const pts=all.map(s=>[x(s.k),y(s[key])]);
+  all.forEach(s=>{g+=`<line x1="${x(s.k)}" x2="${x(s.k)}" y1="${y(s[key+'_lo'])}" y2="${y(s[key+'_hi'])}" stroke="${col}" stroke-width="2" opacity=".35"/>`});
+  g+=`<polyline points="${pts.map(p=>p.join(',')).join(' ')}" fill="none" stroke="${col}" stroke-width="2.25" stroke-linejoin="round"/>`;
+  all.forEach(s=>{g+=`<circle cx="${x(s.k)}" cy="${y(s[key])}" r="4" fill="var(--s1)" stroke="${col}" stroke-width="2"><title>${s.k} conditions: ${pct(s[key])} (n=${s.n})</title></circle><text x="${x(s.k)+9}" y="${y(s[key])+(key==='raw'?17:-9)}" font-size="11.5" font-weight="600" fill="${col}">${pct(s[key])}</text>`});});
+ g+=`<polyline points="${all.map(s=>x(s.k)+','+y(1)).join(' ')}" fill="none" stroke="var(--accent)" stroke-width="1.75" stroke-dasharray="6 5"/><text x="${x(3)}" y="${y(1)-10}" text-anchor="middle" font-size="11" font-weight="600" fill="var(--accent)">filter first: 100%</text>`;
  svg.innerHTML=g})();
 
 (function byModel(){const W=420,H=230,L=38,R=12,T=8,B=24,svg=$('#byModel');const x=k=>L+(k-1)*(W-L-R)/4,y=v=>T+(1-v)*(H-T-B);let g='';
  for(let v=0;v<=1.0001;v+=0.25)g+=`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text x="${L-6}" y="${y(v)+4}" text-anchor="end" font-size="10.5" fill="var(--faint)">${Math.round(v*100)}%</text>`;
  for(let k=1;k<=5;k++)g+=`<text x="${x(k)}" y="${H-6}" text-anchor="middle" font-size="10.5" fill="var(--faint)">${k}</text>`;
  const leg=[];MODEL_KEYS.forEach((m,i)=>{const rows=D.summary.by_level.filter(s=>s.model===m).sort((a,b)=>a.k-b.k);if(!rows.length)return;
-  g+=`<polyline points="${rows.map(s=>x(s.k)+','+y(s.raw)).join(' ')}" fill="none" stroke="${COLS[i]}" stroke-width="2.5"/>`+rows.map(s=>`<circle cx="${x(s.k)}" cy="${y(s.raw)}" r="3.5" fill="${COLS[i]}"><title>${D.models[m]}, ${s.k}: ${pct(s.raw)} (n=${s.n})</title></circle>`).join('');
+  g+=`<polyline points="${rows.map(s=>x(s.k)+','+y(s.raw)).join(' ')}" fill="none" stroke="${COLS[i]}" stroke-width="2"/>`+rows.map(s=>`<circle cx="${x(s.k)}" cy="${y(s.raw)}" r="3.2" fill="${COLS[i]}"><title>${D.models[m]}, ${s.k}: ${pct(s.raw)} (n=${s.n})</title></circle>`).join('');
   leg.push(`<span><i style="background:${COLS[i]}"></i>${esc(D.models[m])}</span>`)});
  svg.innerHTML=g;$('#byModelLegend').innerHTML=leg.join('')})();
 
-(function fails(){const asked={},broke={};D.answers.forEach(a=>{Q[a.qid].rule_ids.forEach(rid=>{const b=rid.replace(/_\d+$/,'');asked[b]=(asked[b]||0)+1;if(a.raw_failed_rules.includes(rid))broke[b]=(broke[b]||0)+1})});
+(function fails(){const asked={},broke={};D.answers.forEach(a=>{Q[a.qid].rule_ids.forEach(rid=>{const b=baseOf(rid);asked[b]=(asked[b]||0)+1;if(a.raw_failed_rules.includes(rid))broke[b]=(broke[b]||0)+1})});
  const lab={regular_runner:'Runs regularly',wide_feet:'Wide feet',lasting_economy:'Efficient past 450 km',budget:'Budget cap',light:'Weight cap'};
- const ks=Object.keys(asked).sort((a,b)=>(broke[b]||0)/asked[b]-(broke[a]||0)/asked[a]);const W=360,L=130,R=40,bh=26,gap=16;const mx=Math.max(...ks.map(k=>(broke[k]||0)/asked[k]),.01);
- $('#fails').innerHTML=`<defs><linearGradient id="gBar" x1="0" x2="1"><stop offset="0" stop-color="#ff6b6b"/><stop offset="1" stop-color="#ff9a6b"/></linearGradient></defs>`+ks.map((k,i)=>{const v=(broke[k]||0)/asked[k],w=(W-L-R)*v/mx,yy=12+i*(bh+gap);
-  return `<text x="${L-10}" y="${yy+bh/2+4}" text-anchor="end" font-size="12" fill="var(--ink)">${lab[k]||k}</text><rect x="${L}" y="${yy}" width="${W-L-R}" height="${bh}" rx="7" fill="var(--chip)"/><rect x="${L}" y="${yy}" width="${Math.max(w,2)}" height="${bh}" rx="7" fill="url(#gBar)"/><text x="${L+w+6}" y="${yy+bh/2+4}" font-size="12" font-weight="600" fill="var(--ink)">${pct(v)}</text>`}).join('')})();
+ const ks=Object.keys(asked).sort((a,b)=>(broke[b]||0)/asked[b]-(broke[a]||0)/asked[a]);const W=360,L=130,R=40,bh=22,gap=20;const mx=Math.max(...ks.map(k=>(broke[k]||0)/asked[k]),.01);
+ $('#fails').innerHTML=ks.map((k,i)=>{const v=(broke[k]||0)/asked[k],w=(W-L-R)*v/mx,yy=14+i*(bh+gap);
+  return `<text x="${L-10}" y="${yy+bh/2+4}" text-anchor="end" font-size="12" fill="var(--ink)">${lab[k]||k}</text><rect x="${L}" y="${yy}" width="${W-L-R}" height="${bh}" rx="4" fill="var(--s3)"/><rect x="${L}" y="${yy}" width="${Math.max(w,2)}" height="${bh}" rx="4" fill="var(--bad)" opacity="${i===0?1:.6}"/><text x="${L+w+6}" y="${yy+bh/2+4}" font-size="12" font-weight="600" fill="var(--ink)">${pct(v)}</text>`}).join('')})();
 
-(function hook(){const cand=D.answers.filter(a=>!a.raw_ok&&a.first&&P[a.first]).filter(a=>{const q=Q[a.qid];return q.k>=3&&q.rule_ids.some(r=>D.rules[r].evidence_id&&check(r,P[a.first])==='fail')});
- if(!cand.length){$('#hookEx').style.display='none';return}
- const a=cand.sort((x,y)=>Q[y.qid].k-Q[x.qid].k)[0],q=Q[a.qid],p=P[a.first];const broken=q.rule_ids.filter(r=>check(r,p)==='fail');
- $('#hookEx').innerHTML=`<h3 class="raw">A real answer from this study</h3><p class="cap">The shopper said: “${esc(q.conditions.join(' '))}”</p>
-  <p style="margin:0 0 12px">${esc(D.models[a.model])} picked the <b>${esc(a.first)}</b>. It breaks <b class="raw">${broken.map(r=>esc(D.rules[r].says.replace(/\.$/,''))+' ('+esc(fieldText(r,p))+')').join('; ')}</b>${broken.some(r=>D.rules[r].evidence_id)?', the condition backed by Product.ai finding '+broken.filter(r=>D.rules[r].evidence_id).map(r=>evidenceLink(D.rules[r])).join(', '):''}.</p>
-  <button class="btn-grad" onclick="go('replay','${q.qid}')">Replay this question →</button>`})();
+/* the real answer used on the overview, in "Check a pick" and in the API example */
+const HOOK=(function(){const cand=D.answers.filter(a=>!a.raw_ok&&a.first&&P[a.first]).filter(a=>{const q=Q[a.qid];return q.k>=3&&q.rule_ids.some(r=>D.rules[r].evidence_id&&check(r,P[a.first])==='fail')});
+ return cand.sort((x,y)=>Q[y.qid].k-Q[x.qid].k)[0]||null})();
+(function hook(){if(!HOOK){$('#hookEx').style.display='none';return}
+ const a=HOOK,q=Q[a.qid],p=P[a.first];const broken=q.rule_ids.filter(r=>check(r,p)==='fail');const ev=broken.filter(r=>D.rules[r].evidence_id);
+ $('#hookEx').innerHTML=`<div class="card-h"><div><h3>A real answer from this study</h3><p class="cap">Question ${esc(q.qid)} · ${q.k} conditions · ${q.valid_answers.length} of ${D.products.length} shoes on the list meet them all</p></div><button class="btn-primary" onclick="go('replay','${q.qid}')">Replay this question →</button></div>
+  <div class="exgrid"><div><div class="lbl">The shopper said</div>“${esc(q.conditions.join(' '))}”</div>
+  <div><div class="lbl">${esc(D.models[a.model])} picked</div><b>${esc(a.first)}</b></div>
+  <div><div class="lbl">It breaks</div><span class="raw">${broken.map(r=>esc(D.rules[r].says.replace(/\.$/,''))+' ('+esc(fieldText(r,p))+')').join('; ')}</span></div>
+  <div><div class="lbl">Evidence</div>${ev.length?ev.map(r=>evidenceLink(D.rules[r])).join('<br>'):'<span class="muted">shopper preference</span>'}</div>
+  <div><div class="lbl">Rule check returns</div>${a.gated_abstain?'<span class="warn">Cannot verify a fit</span>':'<b class="ok">'+esc(a.gated_answer)+'</b>'}</div></div>`})();
 
+/* ---------- replay ---------- */
 let curK='all', curQ=null;
 const ks=[...new Set(D.questions.map(q=>q.k))].sort();
 $('#kSeg').innerHTML=['all',...ks].map(k=>`<button role="tab" data-k="${k}" class="${k==='all'?'on':''}">${k==='all'?'All':k}</button>`).join('');
@@ -328,28 +377,29 @@ $('#onlySel').onchange=renderList;
 function qStatus(qid){const as=A[qid]||[];return{miss:as.some(a=>!a.raw_ok),abstain:as.some(a=>a.gated_abstain)}}
 function renderList(){const only=$('#onlySel').value;
  const qs=D.questions.filter(q=>(curK==='all'||String(q.k)===curK)&&(only==='all'||qStatus(q.qid)[only]));
- $('#qcount').textContent=`${qs.length} question${qs.length===1?'':'s'} · dots: one per model, green meets all, red breaks a condition`;
- $('#qitems').innerHTML=qs.map(q=>{const as=A[q.qid]||[];const dots=MODEL_KEYS.map(m=>{const a=as.find(x=>x.model===m);return a?`<i title="${esc(D.models[m])}: ${a.raw_ok?'meets all':'breaks a condition'}" style="background:${a.raw_ok?'var(--ok)':'var(--raw)'}"></i>`:''}).join('');
-  return `<div class="qi ${q.qid===curQ?'on':''}" data-q="${q.qid}" tabindex="0" role="button"><div class="meta"><span>${q.k} condition${q.k>1?'s':''} · ${q.valid_answers.length} shoe${q.valid_answers.length>1?'s':''} fit</span><span class="dots">${dots}</span></div>${esc(q.conditions.join(' '))}</div>`}).join('')||'<div class="empty">No questions match this filter.</div>';
+ $('#qcount').textContent=`${qs.length} question${qs.length===1?'':'s'} · one dot per model: green meets all, red breaks a condition`;
+ $('#qitems').innerHTML=qs.map(q=>{const as=A[q.qid]||[];const dots=MODEL_KEYS.map(m=>{const a=as.find(x=>x.model===m);return a?`<i title="${esc(D.models[m])}: ${a.raw_ok?'meets all':'breaks a condition'}" style="background:${a.raw_ok?'var(--ok)':'var(--bad)'}"></i>`:''}).join('');
+  return `<div class="qi ${q.qid===curQ?'on':''}" data-q="${q.qid}" tabindex="0" role="button"><div class="meta"><span>${esc(q.qid)} · ${q.k} condition${q.k>1?'s':''} · ${q.valid_answers.length} shoe${q.valid_answers.length>1?'s':''} fit</span><span class="dots">${dots}</span></div>${esc(q.conditions.join(' '))}</div>`}).join('')||'<div class="empty">No questions match this filter.</div>';
  $$('.qi').forEach(el=>{el.onclick=()=>showQ(el.dataset.q);el.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();showQ(el.dataset.q)}}});}
 function showQ(qid){curQ=qid;const q=Q[qid];if(!q)return;$$('.qi').forEach(el=>el.classList.toggle('on',el.dataset.q===qid));
  const as=(A[qid]||[]).slice().sort((x,y)=>MODEL_KEYS.indexOf(x.model)-MODEL_KEYS.indexOf(y.model));
  const cards=as.map(a=>{const p=P[a.first];const rows=q.rule_ids.map(rid=>{const v=check(rid,p),r=D.rules[rid];return `<tr><td>${esc(r.says)}</td><td><b>${esc(fieldText(rid,p))}</b><div class="cap" style="margin:0">needs ${esc(need(r))}</div></td><td class="v ${v}" title="${v}">${v==='pass'?'✓ yes':v==='fail'?'✗ no':'? unknown'}</td><td>${evidenceLink(r)}</td></tr>`}).join('');
   const verdict=a.gated_abstain?'<span class="badge b-warn">Rule check: cannot verify a fit</span>':`<span class="badge b-ok">Rule check returns ${esc(a.gated_answer)}</span>`;
   return `<div class="mcard ${a.raw_ok?'':'bad'}"><div class="mhead"><strong>${esc(D.models[a.model]||a.model)}</strong>${a.raw_ok?'<span class="badge b-ok">meets all</span>':'<span class="badge b-bad">breaks a condition</span>'}</div>
-   <div class="pick">First pick <b>${esc(a.first||'none')}</b><br>Ranked: ${a.picks.map(esc).join(' · ')}</div>
-   <div class="scroll"><table><thead><tr><th>Shopper said</th><th>This shoe</th><th style="white-space:nowrap">Meets it?</th><th>Why it matters</th></tr></thead><tbody>${rows}</tbody></table></div><div style="margin-top:10px">${verdict}</div></div>`}).join('');
- $('#detail').innerHTML=`<div class="card"><div class="mhead"><h3 style="margin:0">Shopper question</h3><span class="pill">${q.k} condition${q.k>1?'s':''} · ${q.valid_answers.length} of ${D.products.length} shoes fit</span></div><div class="chips">${q.conditions.map(c=>`<span class="chip">${esc(c)}</span>`).join('')}</div>
-  <div class="help"><span><i style="background:var(--ok)"></i>✓ meets the condition</span><span><i style="background:var(--raw)"></i>✗ breaks it</span><span><i style="background:var(--warn)"></i>? spec not published</span></div>
+   <div class="pick">First pick <b>${esc(a.first||'none')}</b> · Ranked: ${a.picks.map(esc).join(' · ')}</div>
+   <div class="scroll"><table><thead><tr><th>Shopper said</th><th>This shoe</th><th>Meets it?</th><th>Why it matters</th></tr></thead><tbody>${rows}</tbody></table></div><div style="margin-top:10px">${verdict}</div></div>`}).join('');
+ $('#detail').innerHTML=`<div class="card"><div class="mhead"><h3 style="margin:0">Shopper question <span class="faint" style="font-weight:500">${esc(q.qid)}</span></h3><span class="pill">${q.k} condition${q.k>1?'s':''} · ${q.valid_answers.length} of ${D.products.length} shoes fit</span></div><div class="chips">${q.conditions.map(c=>`<span class="chip">${esc(c)}</span>`).join('')}</div>
+  <div class="help"><span><i style="background:var(--ok)"></i>✓ meets the condition</span><span><i style="background:var(--bad)"></i>✗ breaks it</span><span><i style="background:var(--warn)"></i>? spec not published</span></div>
   <div class="mgrid">${cards||'<div class="empty">No recorded answers.</div>'}</div>
   <div class="ff"><b class="ok">Filter first, then rank.</b> The rule check keeps only shoes that meet every condition before any model sees the list: <b>${q.valid_answers.map(esc).join(', ')}</b>. A model ranking only these cannot break a condition.</div></div>`;
  $('#detail').scrollTop=0;
  try{history.replaceState(null,'','#replay/'+qid)}catch(e){}}
 
-const groups={};Object.entries(D.rules).forEach(([rid,r])=>{const base=rid.replace(/_\d+$/,'');(groups[base]=groups[base]||[]).push(r)});
+/* ---------- rules + specs + method ---------- */
+const groups={};Object.entries(D.rules).forEach(([rid,r])=>{(groups[baseOf(rid)]=groups[baseOf(rid)]||[]).push(r)});
 $('#rulesTbl tbody').innerHTML=Object.keys(groups).sort((a,b)=>(groups[b][0].evidence_id?1:0)-(groups[a][0].evidence_id?1:0)).map(base=>{const g=groups[base],r=g[0];
  const vals=g.map(x=>x.value).sort((a,b)=>a-b);const says=g.length>1?esc(r.says.replace(/(\$?)\d+/,'$1'+vals[0]+'–'+vals[vals.length-1])):esc(r.says);
- return `<tr><td>${says}${g.length>1?'<div class="cap" style="margin:2px 0 0">threshold varies by question</div>':''}</td><td>${esc(g.length>1?plainRule({...r,value:vals[0]}).replace(/\$?\d+( (g|mm))?$/,'the shopper\u2019s limit'):plainRule(r))}<details class="cap"><summary>as data</summary><code>${esc(r.field)} ${esc(r.op)} ${esc(g.length>1?vals.join(' / '):JSON.stringify(r.value))}</code></details></td><td>${evidenceLink(r)}${r.evidence_source?'<div class="cap" style="margin:2px 0 0">'+esc(r.evidence_source)+'</div>':''}${r.evidence_id?'<details class="cap"><summary>finding text</summary>'+esc(r.evidence)+'</details>':''}</td></tr>`}).join('');
+ return `<tr><td>${says}${g.length>1?'<div class="cap" style="margin:2px 0 0">threshold varies by question</div>':''}</td><td>${esc(g.length>1?plainRule({...r,value:vals[0]}).replace(/\$?\d+( (g|mm))?$/,'the shopper’s limit'):plainRule(r))}<details class="cap"><summary>as data</summary><code>${esc(r.field)} ${esc(r.op)} ${esc(g.length>1?vals.join(' / '):JSON.stringify(r.value))}</code></details></td><td>${evidenceLink(r)}${r.evidence_source?'<div class="cap" style="margin:2px 0 0">'+esc(r.evidence_source)+'</div>':''}${r.evidence_id?'<details class="cap"><summary>finding text</summary>'+esc(r.evidence)+'</details>':''}</td></tr>`}).join('');
 
 let sortK='name',sortDir=1;
 function renderShoes(){const rows=D.products.map(p=>({...p,name:p.brand+' '+p.model})).sort((a,b)=>{const x=a[sortK],y=b[sortK];return (x>y?1:x<y?-1:0)*sortDir});
@@ -359,41 +409,70 @@ renderShoes();
 const CB=D.summary.cost_by_model||{};$('#costTbl tbody').innerHTML=Object.entries(CB).map(([m,c])=>`<tr><td>${esc(D.models[m]||m)}</td><td>${c.calls}</td><td>${(c.usd_per_answer*100).toFixed(2)}¢</td><td>$${c.usd.toFixed(2)}</td></tr>`).join('')+`<tr><td><b>Rule check</b></td><td>all</td><td class="ok">0¢</td><td class="ok">$0.00</td></tr><tr><td><b>Total</b></td><td>${D.summary.calls}</td><td></td><td><b>$${(D.summary.spend_usd||0).toFixed(2)}</b></td></tr>`;
 $('#spend').textContent=`${D.summary.calls} model calls in total. ${D.summary.failed_calls} of them failed (a network error or an answer cut off by the length limit) and were asked again, so every question has a complete answer from every model (${D.answers.length} answers).`;
 
-
-/* ---------- build a question ---------- */
-const BASE={};Object.entries(D.rules).forEach(([rid,r])=>{const b=rid.replace(/_\d+$/,'');if(!BASE[b])BASE[b]={...r,variants:[]};if(rid!==b)BASE[b].variants.push(r.value)});
-const LABEL={regular_runner:['I run regularly','several times a week'],wide_feet:['My feet are wide','needs a wide width'],lasting_economy:['High mileage','keep efficiency past 450 km'],budget:['Budget cap','list price at most'],light:['Light shoe','men\u2019s US 9 under']};
+/* ---------- check a pick ---------- */
+const BASE={};Object.entries(D.rules).forEach(([rid,r])=>{const b=baseOf(rid);if(!BASE[b])BASE[b]={...r,variants:[]};if(rid!==b)BASE[b].variants.push(r.value)});
+const LABEL={regular_runner:['I run regularly','several times a week'],wide_feet:['My feet are wide','needs a wide width'],lasting_economy:['High mileage','keep efficiency past 450 km'],budget:['Budget cap','list price at most'],light:['Light shoe','men’s US 9 under']};
 const RANGE={budget:{min:100,max:260,step:5,def:150,fmt:v=>'$'+v},light:{min:200,max:340,step:5,def:280,fmt:v=>v+' g'}};
 const state={};
-function bRule(b){const base=BASE[b];const v=RANGE[b]?state[b].v:base.value;return{...base,value:v,says:RANGE[b]?base.says.replace(/(\$?)\d+/,'$1'+v):base.says}}
-function bCheck(r,p){const v=p[r.field];if(v==null||(Array.isArray(v)&&!v.length))return'unknown';return OPS[r.op](v,r.value)?'pass':'fail'}
+function bRule(b){const base=BASE[b];const v=RANGE[b]?state[b].v:base.value;return{...base,key:b,value:v,says:RANGE[b]?base.says.replace(/(\$?)\d+/,'$1'+v):base.says}}
 function bText(r,p){const v=p[r.field];if(v==null)return'—';return Array.isArray(v)?v.join(', '):(UNIT[r.field]?UNIT[r.field](v):v)}
 const PREF=['regular_runner','wide_feet','lasting_economy','budget','light'];const rank=b=>{const i=PREF.indexOf(b);return i<0?99:i};const order=Object.keys(BASE).sort((a,b)=>rank(a)-rank(b));
 order.forEach(b=>state[b]={on:false,v:RANGE[b]?RANGE[b].def:null});
+const short=b=>(LABEL[b]||[BASE[b].says])[0];
 function renderConds(){$('#condBox').innerHTML=order.map(b=>{const L=LABEL[b]||[BASE[b].says,''];const R=RANGE[b];const st=state[b];
   return `<label class="cond ${st.on?'on':''}" data-b="${b}"><input type="checkbox" ${st.on?'checked':''} data-b="${b}"><div style="flex:1"><div class="t">${esc(L[0])}${R?` <span class="rv">${R.fmt(st.v)}</span>`:''}</div><div class="s">${esc(L[1])}${BASE[b].evidence_id?' · <span style="color:var(--accent)">'+esc(BASE[b].evidence_id)+'</span>':''}</div>${R?`<input type="range" min="${R.min}" max="${R.max}" step="${R.step}" value="${st.v}" data-r="${b}" aria-label="${esc(L[0])}">`:''}</div></label>`}).join('');
  $$('#condBox input[type=checkbox]').forEach(cb=>cb.onchange=()=>{state[cb.dataset.b].on=cb.checked;cb.closest('.cond').classList.toggle('on',cb.checked);renderBuild()});
  $$('#condBox input[type=range]').forEach(rg=>{rg.oninput=()=>{const b=rg.dataset.r;state[b].v=+rg.value;state[b].on=true;rg.closest('.cond').classList.add('on');rg.closest('.cond').querySelector('input[type=checkbox]').checked=true;rg.closest('.cond').querySelector('.rv').textContent=RANGE[b].fmt(state[b].v);renderBuild()};rg.onclick=e=>e.stopPropagation()});}
+$('#picks').innerHTML=[1,2,3].map(i=>`<label>Pick ${i}<select id="pick${i}" aria-label="Model pick ${i}"><option value="">—</option>${NAMES.map(n=>`<option>${esc(n)}</option>`).join('')}</select></label>`).join('');
+[1,2,3].forEach(i=>$('#pick'+i).onchange=renderVerdict);
+function renderVerdict(){const active=order.filter(b=>state[b].on).map(bRule);const picks=[1,2,3].map(i=>$('#pick'+i).value).filter(Boolean);const box=$('#verdict');
+ if(!active.length||!picks.length){box.innerHTML=`<div class="vhead nv">${!active.length?'Tick at least one condition':'Choose the model’s picks'}, or load a real answer.</div>`;return}
+ const res=picks.map(n=>{const p=P[n];const v=active.map(r=>checkRule(r,p));return{n,p,v,ok:v.every(x=>x==='pass')}});const win=res.find(r=>r.ok);
+ box.innerHTML=(win?`<div class="vhead okv"><span class="badge b-ok">verified</span>Rule check returns <span class="ok">${esc(win.n)}</span><span class="faint" style="font-weight:500;margin-left:auto">pick ${res.indexOf(win)+1} of ${res.length}</span></div>`
+  :`<div class="vhead warnv"><span class="badge b-warn">cannot verify</span>None of the picks meets every condition</div>`)+
+  res.map((r,i)=>`<div class="vrow"><span class="rank">${i+1}</span><b>${esc(r.n)}</b><span class="ticks">${active.map((c,j)=>r.v[j]==='pass'?'':`<span class="badge ${r.v[j]==='fail'?'b-bad':'b-warn'}" title="${esc(c.says)}">${r.v[j]==='fail'?'✗':'?'} ${esc(short(c.key))} · ${esc(bText(c,r.p))}, needs ${esc(need(c))}</span>`).join('')}<span class="faint" style="font-size:12px;align-self:center">${r.v.filter(x=>x==='pass').length} of ${active.length} conditions met</span></span>${r.ok?'<span class="badge b-ok">meets all</span>':'<span class="badge b-bad">breaks a condition</span>'}</div>`).join('')}
 function renderBuild(){const active=order.filter(b=>state[b].on).map(bRule);
- const rows=D.products.map(p=>{const v=active.map(r=>bCheck(r,p));return{p,v,fit:v.every(x=>x==='pass')}}).sort((a,b)=>(b.fit-a.fit)||(a.p.brand+a.p.model).localeCompare(b.p.brand+b.p.model));
+ const rows=D.products.map(p=>{const v=active.map(r=>checkRule(r,p));return{p,v,fit:v.every(x=>x==='pass')}}).sort((a,b)=>(b.fit-a.fit)||(a.p.brand+a.p.model).localeCompare(b.p.brand+b.p.model));
  const n=rows.filter(r=>r.fit).length;
- $('#fitCount').innerHTML=active.length?`<span class="${n?'ok':'raw'}">${n}</span> of ${D.products.length} shoes meet every condition`:`${D.products.length} shoes`;
- $('#fitCap').textContent=active.length?active.map(r=>r.says).join(' '):'Tick a condition on the left to start.';
- $('#buildTbl thead').innerHTML=`<tr><th>Shoe</th>${active.map(r=>`<th title="${esc(r.says)}">${esc((LABEL[Object.keys(BASE).find(b=>BASE[b].field===r.field)]||[r.field])[0])}<div style="text-transform:none;letter-spacing:0;font-weight:500">${esc(need(r))}</div></th>`).join('')}<th>Fits</th></tr>`;
+ $('#fitCount').innerHTML=active.length?`<span class="${n?'ok':'raw'}">${n}</span> of ${D.products.length} shoes meet every condition`:`All ${D.products.length} shoes`;
+ $('#fitCap').textContent=active.length?'Filter first: these are the only shoes a model would be allowed to rank.':'Tick a condition on the left to start.';
+ $('#buildTbl thead').innerHTML=`<tr><th>Shoe</th>${active.map(r=>`<th title="${esc(r.says)}">${esc(short(r.key))}<div class="faint" style="font-weight:400">${esc(need(r))}</div></th>`).join('')}<th>Fits</th></tr>`;
  $('#buildTbl tbody').innerHTML=rows.map(({p,v,fit})=>`<tr class="${active.length?(fit?'fit':'nofit'):''}"><td><b>${esc(p.brand+' '+p.model)}</b><div class="cap" style="margin:0">${esc((p.type||'').replace('_',' '))}</div></td>${active.map((r,i)=>`<td><span class="v ${v[i]}">${v[i]==='pass'?'✓':v[i]==='fail'?'✗':'?'}</span> <span class="muted">${esc(bText(r,p))}</span></td>`).join('')}<td>${active.length?(fit?'<span class="badge b-ok">fits</span>':'<span class="badge b-bad">no</span>'):''}</td></tr>`).join('');
- const ids=new Set(active.map(r=>RANGE[Object.keys(BASE).find(b=>BASE[b].field===r.field)]?(Object.keys(BASE).find(b=>BASE[b].field===r.field)+'_'+r.value):Object.keys(BASE).find(b=>BASE[b].field===r.field)));
+ const ids=new Set(active.map(r=>RANGE[r.key]?r.key+'_'+r.value:r.key));
  const match=active.length?D.questions.find(q=>q.rule_ids.length===ids.size&&q.rule_ids.every(id=>ids.has(id))):null;
- $('#recLink').innerHTML=match?`<button class="btn-grad" onclick="go('replay','${match.qid}')">See how the models answered →</button>`:(active.length?'<span class="pill">No recorded model answers for this exact set</span>':'');}
-$('#resetBtn').onclick=()=>{order.forEach(b=>{state[b].on=false;if(RANGE[b])state[b].v=RANGE[b].def});renderConds();renderBuild()};
+ $('#recLink').innerHTML=match?`<button class="btn-primary" onclick="go('replay','${match.qid}')">See how the models answered →</button>`:(active.length?'<span class="pill">No recorded model answers for this exact set</span>':'');
+ renderVerdict()}
+function loadAnswer(a){const q=Q[a.qid];order.forEach(b=>{state[b].on=false;if(RANGE[b])state[b].v=RANGE[b].def});
+ q.rule_ids.forEach(rid=>{const b=baseOf(rid);if(!state[b])return;state[b].on=true;if(RANGE[b])state[b].v=D.rules[rid].value});
+ [1,2,3].forEach(i=>{$('#pick'+i).value=a.picks[i-1]&&P[a.picks[i-1]]?a.picks[i-1]:''});renderConds();renderBuild();$('main').scrollTop=0;window.scrollTo(0,0)}
+$('#exampleBtn').onclick=()=>HOOK&&loadAnswer(HOOK);
+$('#resetBtn').onclick=()=>{order.forEach(b=>{state[b].on=false;if(RANGE[b])state[b].v=RANGE[b].def});[1,2,3].forEach(i=>$('#pick'+i).value='');renderConds();renderBuild()};
 renderConds();renderBuild();
 
+/* ---------- API example, computed from recorded answers ---------- */
+const hl=o=>JSON.stringify(o,null,2).replace(/("(?:\\.|[^"\\])*")(\s*:)?|\b(?:true|false|null)\b|-?\d+(?:\.\d+)?/g,(m,str,colon)=>str?(colon?`<span class="k">${esc(str)}</span>${colon}`:`<span class="s">${esc(str)}</span>`):`<span class="nn">${m}</span>`);
+const apiList=D.answers.filter(a=>a.picks&&a.picks.length).sort((x,y)=>(y===HOOK)-(x===HOOK)||Q[y.qid].k-Q[x.qid].k).slice(0,60);
+$('#apiQ').innerHTML=apiList.map((a,i)=>`<option value="${i}">${esc(a.qid)} · ${esc(D.models[a.model]||a.model)} · ${a.gated_abstain?'cannot verify':a.raw_ok?'first pick verified':'later pick verified'}</option>`).join('');
+function renderApi(){const a=apiList[+$('#apiQ').value||0];if(!a)return;const q=Q[a.qid];
+ const req={category:'running_shoes',conditions:q.rule_ids,picks:a.picks};
+ const checks=a.picks.map(n=>{const p=P[n];const out={product:n,meets_every_condition:false,failed:[],unknown:[]};
+  q.rule_ids.forEach(rid=>{const r=D.rules[rid],v=checkRule(r,p);if(v==='pass')return;const row={condition:rid,field:r.field,value:p?p[r.field]??null:null,requires:r.op+' '+(Array.isArray(r.value)?r.value.join(' | '):r.value),evidence_id:r.evidence_id||null};(v==='fail'?out.failed:out.unknown).push(row)});
+  out.meets_every_condition=!out.failed.length&&!out.unknown.length;if(!out.unknown.length)delete out.unknown;return out});
+ const win=checks.findIndex(c=>c.meets_every_condition);
+ const res={result:win>=0?'verified':'cannot_verify',product:win>=0?checks[win].product:null,rank_used:win>=0?win+1:null,checks,rules_version:RUN.rules_sha||null,specs_version:RUN.products_sha||null};
+ $('#apiReq').innerHTML=hl(req);$('#apiRes').innerHTML=hl(res);
+ $('#apiFilter').innerHTML=hl({request:{category:'running_shoes',conditions:q.rule_ids},response:{products_meeting_every_condition:q.valid_answers,checked:D.products.length}});
+ const rr=q.rule_ids.map(rid=>D.rules[rid]).find(r=>r.evidence_id)||D.rules[q.rule_ids[0]];const rid=Object.keys(D.rules).find(k=>D.rules[k]===rr);
+ $('#apiRule').innerHTML=hl({id:rid,shopper_says:rr.says,field:rr.field,op:rr.op,value:rr.value,evidence_id:rr.evidence_id||null});}
+$('#apiQ').onchange=renderApi;renderApi();
+$$('.copy').forEach(b=>b.onclick=async()=>{try{await navigator.clipboard.writeText($('#'+b.dataset.for).textContent);b.textContent='Copied';setTimeout(()=>b.textContent='Copy',1200)}catch(e){b.textContent='Select and copy'}});
 
 /* ---------- runs ---------- */
 const inRuns=/\/runs\/[^/]*$/.test(location.pathname);
 const runHref=id=>(inRuns?'':'runs/')+encodeURIComponent(id)+'.html';
 $('#runSel').innerHTML=D.runs.slice().reverse().map((r,i)=>`<option value="${esc(r.id)}" ${r.id===D.run_id?'selected':''}>${esc(r.id)}${i===0?' (latest)':''}</option>`).join('');
 $('#runSel').onchange=e=>{location.href=runHref(e.target.value)+location.hash};
-$('#runTbl tbody').innerHTML=D.runs.slice().reverse().map(r=>`<tr${r.id===D.run_id?' style="background:rgba(142,162,255,.08)"':''}><td><a href="${runHref(r.id)}">${esc(r.id)}</a></td><td>${r.models.map(m=>esc(D.models[m]||m)).join(', ')}</td><td>${r.questions}</td><td>${r.answers}</td><td><span class="raw">${pct(r.raw_first)} → ${pct(r.raw_last)}</span></td><td class="ok">${pct(r.gated_last)}</td><td>$${(r.spend_usd||0).toFixed(2)}</td><td><details class="cap"><summary>versions</summary>rules <code>${esc(r.rules_sha)}</code><br>specs <code>${esc(r.products_sha)}</code></details></td></tr>`).join('');
+$('#runTbl tbody').innerHTML=D.runs.slice().reverse().map(r=>`<tr${r.id===D.run_id?' style="background:var(--accent-soft)"':''}><td><a href="${runHref(r.id)}">${esc(r.id)}</a></td><td>${r.models.map(m=>esc(D.models[m]||m)).join(', ')}</td><td>${r.questions}</td><td>${r.answers}</td><td><span class="raw">${pct(r.raw_first)} → ${pct(r.raw_last)}</span></td><td class="ok">${pct(r.gated_last)}</td><td>$${(r.spend_usd||0).toFixed(2)}</td><td><details class="cap"><summary>versions</summary>rules <code>${esc(r.rules_sha)}</code><br>specs <code>${esc(r.products_sha)}</code></details></td></tr>`).join('');
 
 const tm=$('#tourModal'),tv=$('#tourVid');
 $('#tourBtn').onclick=()=>{tm.style.display='flex';tv.play().catch(()=>{})};
@@ -402,7 +481,7 @@ const closeTour=()=>{tv.pause();tm.style.display='none'};$('#tourClose').onclick
 /* ---------- CSV export (opens in Excel or Google Sheets) ---------- */
 function csvCell(v){v=Array.isArray(v)?v.join('; '):(v==null?'':String(v));return /[",\n;]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v}
 function downloadCsv(name,header,rows){const body=[header,...rows].map(r=>r.map(csvCell).join(',')).join('\r\n');
- const blob=new Blob(['\ufeff'+body],{type:'text/csv;charset=utf-8'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500)}
+ const blob=new Blob(['﻿'+body],{type:'text/csv;charset=utf-8'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500)}
 $('#csvAnswers').onclick=()=>downloadCsv(`rulegate_answers_${D.run_id}.csv`,
  ['question_id','number_of_conditions','what_the_shopper_said','model','model_first_pick','first_pick_meets_every_condition','conditions_the_first_pick_breaks','product_ai_findings_behind_broken_conditions','rule_check_answer','shoes_on_the_list_that_meet_every_condition'],
  D.answers.map(a=>{const q=Q[a.qid];const br=a.raw_failed_rules;return [a.qid,q.k,q.conditions.join(' '),D.models[a.model]||a.model,a.first||'(no answer)',a.raw_ok?'yes':'no',
@@ -411,15 +490,18 @@ $('#csvShoes').onclick=()=>downloadCsv(`rulegate_shoe_specs_${D.run_id}.csv`,
  ['brand','model','type','heel_to_toe_drop_mm','widths','midsole_foam','list_price_usd','weight_g_mens_us9','carbon_plate','sources'],
  D.products.map(p=>[p.brand,p.model,p.type,p.heel_to_toe_drop_mm,p.widths,p.midsole_foam_family,p.list_price_usd,p.weight_g_mens9,p.carbon_plate,p.sources]));
 
-const TITLES={overview:['Overview','Conditions vs. correct picks, with and without the rule check'],build:['Build a question','Tick conditions; every shoe is checked against its published spec and the finding behind each condition'],replay:['Replay answers','Pick a question on the left; every model’s answer is checked condition by condition'],rules:['Rules & evidence','Each condition, how code checks it, and the finding behind it'],catalog:['Shoe specs','The shoes and the published specs the check reads'],method:['Method & limits','What was measured and what it does not claim']};
+/* ---------- routing + theme ---------- */
+const TITLES={overview:['Overview','Workspace'],build:['Check a pick','Workspace'],replay:['Replay answers','Workspace'],rules:['Rules & evidence','Evidence'],catalog:['Shoe specs','Evidence'],api:['API','Integrate'],method:['Method & limits','Integrate']};
 function go(v,qid){$$('.view').forEach(s=>s.classList.toggle('on',s.id==='v-'+v));$$('.nav').forEach(n=>n.classList.toggle('on',n.dataset.go===v));
- $('#vtitle').textContent=TITLES[v][0];$('#vsub').textContent=TITLES[v][1];
+ $('#vtitle').textContent=TITLES[v][0];$('#vcrumb').textContent=TITLES[v][1];document.title=TITLES[v][0]+' · RuleGate';
  if(v==='replay'){renderList();showQ(qid||curQ||(D.answers.find(a=>!a.raw_ok&&Q[a.qid].k>=4)||D.answers[0]).qid);setTimeout(()=>{const el=$('.qi.on');el&&el.scrollIntoView({block:'nearest'})},30)}
  else{try{history.replaceState(null,'','#'+v)}catch(e){}}
- $('main').scrollTop=0}
+ $('main').scrollTop=0;window.scrollTo(0,0)}
 $$('.nav').forEach(n=>{n.onclick=()=>go(n.dataset.go);n.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go(n.dataset.go)}}});
 function route(){const h=(location.hash||'').slice(1).split('/');go(TITLES[h[0]]?h[0]:'overview',h[1])}route();window.addEventListener('hashchange',route);
-$('#themeBtn').onclick=()=>{const r=document.documentElement;const l=r.dataset.theme!=='light';r.dataset.theme=l?'light':'dark';$('#themeBtn').textContent=l?'☾':'☀'};
+function setTheme(t){document.documentElement.dataset.theme=t;try{localStorage.setItem('rg-theme',t)}catch(e){}}
+try{const t=localStorage.getItem('rg-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}
+$('#themeBtn').onclick=()=>setTheme(document.documentElement.dataset.theme==='light'?'dark':'light');
 </script>
 </body>
 </html>
